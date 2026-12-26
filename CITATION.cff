@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use these tables, please cite them as below."
+type: dataset
+title: "Humidity and dew point by month and hour at 14 Georgia (US) stations, from NOAA 1991-2020 climate normals"
+authors:
+  - name: "Newnan Mold Remediation"
+    website: "https://moldremediationnewnanga.com"
+date-released: 2026-12-26
+version: "1.0.0"
+license: CC-BY-4.0
+url: "https://moldremediationnewnanga.com/research/georgia-humidity-by-month-mold-risk"
+doi: 10.5281/zenodo.25650556
+keywords:
+  - relative humidity
+  - dew point
+  - climate normals
+  - Georgia

@@ -1,0 +1,4033 @@
+station_id,station,month,hour,avg_temp_F,avg_dew_point_F,avg_rh_pct
+USW00013874,"Atlanta, Hartsfield-Jackson",1,0,42.3,32.3,68
+USW00013874,"Atlanta, Hartsfield-Jackson",1,1,41.6,32.3,69
+USW00013874,"Atlanta, Hartsfield-Jackson",1,2,40.9,32.2,71
+USW00013874,"Atlanta, Hartsfield-Jackson",1,3,40.3,32.1,72
+USW00013874,"Atlanta, Hartsfield-Jackson",1,4,39.8,32.0,74
+USW00013874,"Atlanta, Hartsfield-Jackson",1,5,39.3,31.9,75
+USW00013874,"Atlanta, Hartsfield-Jackson",1,6,38.9,31.8,76
+USW00013874,"Atlanta, Hartsfield-Jackson",1,7,38.6,31.8,76
+USW00013874,"Atlanta, Hartsfield-Jackson",1,8,38.5,31.7,76
+USW00013874,"Atlanta, Hartsfield-Jackson",1,9,40.1,32.3,73
+USW00013874,"Atlanta, Hartsfield-Jackson",1,10,42.5,32.6,68
+USW00013874,"Atlanta, Hartsfield-Jackson",1,11,45.1,32.9,62
+USW00013874,"Atlanta, Hartsfield-Jackson",1,12,47.4,32.9,57
+USW00013874,"Atlanta, Hartsfield-Jackson",1,13,49.3,32.9,53
+USW00013874,"Atlanta, Hartsfield-Jackson",1,14,50.7,32.8,50
+USW00013874,"Atlanta, Hartsfield-Jackson",1,15,51.5,32.6,48
+USW00013874,"Atlanta, Hartsfield-Jackson",1,16,51.6,32.4,48
+USW00013874,"Atlanta, Hartsfield-Jackson",1,17,50.9,32.4,49
+USW00013874,"Atlanta, Hartsfield-Jackson",1,18,48.9,32.3,53
+USW00013874,"Atlanta, Hartsfield-Jackson",1,19,47.1,32.4,56
+USW00013874,"Atlanta, Hartsfield-Jackson",1,20,45.9,32.6,59
+USW00013874,"Atlanta, Hartsfield-Jackson",1,21,44.8,32.5,62
+USW00013874,"Atlanta, Hartsfield-Jackson",1,22,43.9,32.4,64
+USW00013874,"Atlanta, Hartsfield-Jackson",1,23,43.0,32.4,66
+USW00013874,"Atlanta, Hartsfield-Jackson",2,0,45.6,34.8,66
+USW00013874,"Atlanta, Hartsfield-Jackson",2,1,44.9,34.8,68
+USW00013874,"Atlanta, Hartsfield-Jackson",2,2,44.1,34.7,69
+USW00013874,"Atlanta, Hartsfield-Jackson",2,3,43.5,34.7,71
+USW00013874,"Atlanta, Hartsfield-Jackson",2,4,42.9,34.7,73
+USW00013874,"Atlanta, Hartsfield-Jackson",2,5,42.4,34.7,74
+USW00013874,"Atlanta, Hartsfield-Jackson",2,6,42.0,34.6,75
+USW00013874,"Atlanta, Hartsfield-Jackson",2,7,41.6,34.5,76
+USW00013874,"Atlanta, Hartsfield-Jackson",2,8,41.8,34.7,76
+USW00013874,"Atlanta, Hartsfield-Jackson",2,9,43.8,35.2,72
+USW00013874,"Atlanta, Hartsfield-Jackson",2,10,46.2,35.4,66
+USW00013874,"Atlanta, Hartsfield-Jackson",2,11,48.8,35.6,60
+USW00013874,"Atlanta, Hartsfield-Jackson",2,12,51.1,35.7,55
+USW00013874,"Atlanta, Hartsfield-Jackson",2,13,53.0,35.7,52
+USW00013874,"Atlanta, Hartsfield-Jackson",2,14,54.5,35.6,49
+USW00013874,"Atlanta, Hartsfield-Jackson",2,15,55.4,35.4,47
+USW00013874,"Atlanta, Hartsfield-Jackson",2,16,55.8,35.1,46
+USW00013874,"Atlanta, Hartsfield-Jackson",2,17,55.3,34.9,46
+USW00013874,"Atlanta, Hartsfield-Jackson",2,18,53.8,34.7,48
+USW00013874,"Atlanta, Hartsfield-Jackson",2,19,51.5,35.0,53
+USW00013874,"Atlanta, Hartsfield-Jackson",2,20,50.1,35.1,56
+USW00013874,"Atlanta, Hartsfield-Jackson",2,21,48.8,35.1,59
+USW00013874,"Atlanta, Hartsfield-Jackson",2,22,47.7,35.2,62
+USW00013874,"Atlanta, Hartsfield-Jackson",2,23,46.8,35.1,64
+USW00013874,"Atlanta, Hartsfield-Jackson",3,0,52.5,39.9,62
+USW00013874,"Atlanta, Hartsfield-Jackson",3,1,51.4,39.8,64
+USW00013874,"Atlanta, Hartsfield-Jackson",3,2,50.5,39.8,67
+USW00013874,"Atlanta, Hartsfield-Jackson",3,3,49.7,39.9,69
+USW00013874,"Atlanta, Hartsfield-Jackson",3,4,48.9,39.9,71
+USW00013874,"Atlanta, Hartsfield-Jackson",3,5,48.3,39.9,73
+USW00013874,"Atlanta, Hartsfield-Jackson",3,6,47.7,39.8,74
+USW00013874,"Atlanta, Hartsfield-Jackson",3,7,47.3,39.8,75
+USW00013874,"Atlanta, Hartsfield-Jackson",3,8,48.8,40.4,73
+USW00013874,"Atlanta, Hartsfield-Jackson",3,9,51.4,40.7,67
+USW00013874,"Atlanta, Hartsfield-Jackson",3,10,54.2,40.7,60
+USW00013874,"Atlanta, Hartsfield-Jackson",3,11,56.8,40.7,55
+USW00013874,"Atlanta, Hartsfield-Jackson",3,12,59.0,40.5,50
+USW00013874,"Atlanta, Hartsfield-Jackson",3,13,60.9,40.5,47
+USW00013874,"Atlanta, Hartsfield-Jackson",3,14,62.3,40.3,44
+USW00013874,"Atlanta, Hartsfield-Jackson",3,15,63.2,40.0,43
+USW00013874,"Atlanta, Hartsfield-Jackson",3,16,63.5,39.8,42
+USW00013874,"Atlanta, Hartsfield-Jackson",3,17,63.2,39.5,42
+USW00013874,"Atlanta, Hartsfield-Jackson",3,18,62.0,39.3,43
+USW00013874,"Atlanta, Hartsfield-Jackson",3,19,59.7,39.4,47
+USW00013874,"Atlanta, Hartsfield-Jackson",3,20,57.8,39.8,51
+USW00013874,"Atlanta, Hartsfield-Jackson",3,21,56.3,40.0,54
+USW00013874,"Atlanta, Hartsfield-Jackson",3,22,55.0,39.9,57
+USW00013874,"Atlanta, Hartsfield-Jackson",3,23,53.9,40.0,59
+USW00013874,"Atlanta, Hartsfield-Jackson",4,0,59.4,48.1,66
+USW00013874,"Atlanta, Hartsfield-Jackson",4,1,58.4,48.0,69
+USW00013874,"Atlanta, Hartsfield-Jackson",4,2,57.4,48.0,71
+USW00013874,"Atlanta, Hartsfield-Jackson",4,3,56.6,48.0,73
+USW00013874,"Atlanta, Hartsfield-Jackson",4,4,55.7,48.0,75
+USW00013874,"Atlanta, Hartsfield-Jackson",4,5,55.1,47.9,77
+USW00013874,"Atlanta, Hartsfield-Jackson",4,6,54.6,47.9,78
+USW00013874,"Atlanta, Hartsfield-Jackson",4,7,55.1,48.3,78
+USW00013874,"Atlanta, Hartsfield-Jackson",4,8,57.8,49.0,72
+USW00013874,"Atlanta, Hartsfield-Jackson",4,9,60.8,49.1,65
+USW00013874,"Atlanta, Hartsfield-Jackson",4,10,63.6,49.1,59
+USW00013874,"Atlanta, Hartsfield-Jackson",4,11,65.9,48.9,54
+USW00013874,"Atlanta, Hartsfield-Jackson",4,12,67.7,48.5,50
+USW00013874,"Atlanta, Hartsfield-Jackson",4,13,69.3,48.3,47
+USW00013874,"Atlanta, Hartsfield-Jackson",4,14,70.5,48.0,45
+USW00013874,"Atlanta, Hartsfield-Jackson",4,15,71.2,47.7,43
+USW00013874,"Atlanta, Hartsfield-Jackson",4,16,71.4,47.4,43
+USW00013874,"Atlanta, Hartsfield-Jackson",4,17,71.0,47.2,43
+USW00013874,"Atlanta, Hartsfield-Jackson",4,18,69.9,47.1,44
+USW00013874,"Atlanta, Hartsfield-Jackson",4,19,67.8,47.2,48
+USW00013874,"Atlanta, Hartsfield-Jackson",4,20,65.4,47.8,53
+USW00013874,"Atlanta, Hartsfield-Jackson",4,21,63.7,48.1,57
+USW00013874,"Atlanta, Hartsfield-Jackson",4,22,62.2,48.3,60
+USW00013874,"Atlanta, Hartsfield-Jackson",4,23,60.9,48.3,63
+USW00013874,"Atlanta, Hartsfield-Jackson",5,0,66.9,57.5,72
+USW00013874,"Atlanta, Hartsfield-Jackson",5,1,65.9,57.4,74
+USW00013874,"Atlanta, Hartsfield-Jackson",5,2,64.9,57.3,76
+USW00013874,"Atlanta, Hartsfield-Jackson",5,3,64.1,57.2,78
+USW00013874,"Atlanta, Hartsfield-Jackson",5,4,63.4,57.2,80
+USW00013874,"Atlanta, Hartsfield-Jackson",5,5,62.9,57.2,82
+USW00013874,"Atlanta, Hartsfield-Jackson",5,6,62.6,57.2,83
+USW00013874,"Atlanta, Hartsfield-Jackson",5,7,64.1,57.8,80
+USW00013874,"Atlanta, Hartsfield-Jackson",5,8,66.7,58.3,74
+USW00013874,"Atlanta, Hartsfield-Jackson",5,9,69.6,58.5,68
+USW00013874,"Atlanta, Hartsfield-Jackson",5,10,72.2,58.5,62
+USW00013874,"Atlanta, Hartsfield-Jackson",5,11,74.4,58.3,57
+USW00013874,"Atlanta, Hartsfield-Jackson",5,12,76.0,57.9,54
+USW00013874,"Atlanta, Hartsfield-Jackson",5,13,77.3,57.6,51
+USW00013874,"Atlanta, Hartsfield-Jackson",5,14,78.2,57.4,49
+USW00013874,"Atlanta, Hartsfield-Jackson",5,15,78.7,57.1,48
+USW00013874,"Atlanta, Hartsfield-Jackson",5,16,78.6,57.0,47
+USW00013874,"Atlanta, Hartsfield-Jackson",5,17,78.0,56.8,48
+USW00013874,"Atlanta, Hartsfield-Jackson",5,18,76.8,56.8,50
+USW00013874,"Atlanta, Hartsfield-Jackson",5,19,74.9,57.0,54
+USW00013874,"Atlanta, Hartsfield-Jackson",5,20,72.6,57.4,59
+USW00013874,"Atlanta, Hartsfield-Jackson",5,21,70.9,57.7,63
+USW00013874,"Atlanta, Hartsfield-Jackson",5,22,69.5,57.8,66
+USW00013874,"Atlanta, Hartsfield-Jackson",5,23,68.3,57.9,69
+USW00013874,"Atlanta, Hartsfield-Jackson",6,0,73.3,65.1,75
+USW00013874,"Atlanta, Hartsfield-Jackson",6,1,72.4,65.0,78
+USW00013874,"Atlanta, Hartsfield-Jackson",6,2,71.5,65.0,80
+USW00013874,"Atlanta, Hartsfield-Jackson",6,3,70.8,64.9,81
+USW00013874,"Atlanta, Hartsfield-Jackson",6,4,70.2,64.8,83
+USW00013874,"Atlanta, Hartsfield-Jackson",6,5,69.8,64.8,84
+USW00013874,"Atlanta, Hartsfield-Jackson",6,6,69.6,64.8,85
+USW00013874,"Atlanta, Hartsfield-Jackson",6,7,71.2,65.4,82
+USW00013874,"Atlanta, Hartsfield-Jackson",6,8,73.7,65.8,76
+USW00013874,"Atlanta, Hartsfield-Jackson",6,9,76.4,66.1,71
+USW00013874,"Atlanta, Hartsfield-Jackson",6,10,78.9,66.1,65
+USW00013874,"Atlanta, Hartsfield-Jackson",6,11,80.9,65.7,60
+USW00013874,"Atlanta, Hartsfield-Jackson",6,12,82.4,65.3,56
+USW00013874,"Atlanta, Hartsfield-Jackson",6,13,83.5,65.0,54
+USW00013874,"Atlanta, Hartsfield-Jackson",6,14,84.1,64.5,52
+USW00013874,"Atlanta, Hartsfield-Jackson",6,15,84.4,64.3,51
+USW00013874,"Atlanta, Hartsfield-Jackson",6,16,84.1,64.1,51
+USW00013874,"Atlanta, Hartsfield-Jackson",6,17,83.5,64.0,52
+USW00013874,"Atlanta, Hartsfield-Jackson",6,18,82.4,64.1,54
+USW00013874,"Atlanta, Hartsfield-Jackson",6,19,80.6,64.3,58
+USW00013874,"Atlanta, Hartsfield-Jackson",6,20,78.4,64.6,63
+USW00013874,"Atlanta, Hartsfield-Jackson",6,21,76.9,64.9,67
+USW00013874,"Atlanta, Hartsfield-Jackson",6,22,75.6,65.1,70
+USW00013874,"Atlanta, Hartsfield-Jackson",6,23,74.5,65.2,73
+USW00013874,"Atlanta, Hartsfield-Jackson",7,0,75.9,68.6,78
+USW00013874,"Atlanta, Hartsfield-Jackson",7,1,75.0,68.7,81
+USW00013874,"Atlanta, Hartsfield-Jackson",7,2,74.3,68.6,82
+USW00013874,"Atlanta, Hartsfield-Jackson",7,3,73.6,68.5,84
+USW00013874,"Atlanta, Hartsfield-Jackson",7,4,73.1,68.4,85
+USW00013874,"Atlanta, Hartsfield-Jackson",7,5,72.7,68.3,86
+USW00013874,"Atlanta, Hartsfield-Jackson",7,6,72.5,68.3,87
+USW00013874,"Atlanta, Hartsfield-Jackson",7,7,73.7,68.8,85
+USW00013874,"Atlanta, Hartsfield-Jackson",7,8,76.2,69.2,79
+USW00013874,"Atlanta, Hartsfield-Jackson",7,9,78.9,69.5,73
+USW00013874,"Atlanta, Hartsfield-Jackson",7,10,81.4,69.5,67
+USW00013874,"Atlanta, Hartsfield-Jackson",7,11,83.5,69.2,62
+USW00013874,"Atlanta, Hartsfield-Jackson",7,12,85.1,68.7,58
+USW00013874,"Atlanta, Hartsfield-Jackson",7,13,86.1,68.3,55
+USW00013874,"Atlanta, Hartsfield-Jackson",7,14,86.8,67.9,54
+USW00013874,"Atlanta, Hartsfield-Jackson",7,15,87.0,67.6,53
+USW00013874,"Atlanta, Hartsfield-Jackson",7,16,86.8,67.5,53
+USW00013874,"Atlanta, Hartsfield-Jackson",7,17,86.0,67.4,54
+USW00013874,"Atlanta, Hartsfield-Jackson",7,18,84.7,67.5,57
+USW00013874,"Atlanta, Hartsfield-Jackson",7,19,82.9,67.8,61
+USW00013874,"Atlanta, Hartsfield-Jackson",7,20,80.7,68.2,66
+USW00013874,"Atlanta, Hartsfield-Jackson",7,21,79.2,68.4,70
+USW00013874,"Atlanta, Hartsfield-Jackson",7,22,78.1,68.6,73
+USW00013874,"Atlanta, Hartsfield-Jackson",7,23,77.0,68.7,76
+USW00013874,"Atlanta, Hartsfield-Jackson",8,0,75.4,68.1,78
+USW00013874,"Atlanta, Hartsfield-Jackson",8,1,74.6,68.1,80
+USW00013874,"Atlanta, Hartsfield-Jackson",8,2,73.8,68.0,82
+USW00013874,"Atlanta, Hartsfield-Jackson",8,3,73.2,68.0,84
+USW00013874,"Atlanta, Hartsfield-Jackson",8,4,72.7,67.9,85
+USW00013874,"Atlanta, Hartsfield-Jackson",8,5,72.3,67.8,86
+USW00013874,"Atlanta, Hartsfield-Jackson",8,6,72.0,67.7,86
+USW00013874,"Atlanta, Hartsfield-Jackson",8,7,72.7,68.1,85
+USW00013874,"Atlanta, Hartsfield-Jackson",8,8,75.0,68.5,80
+USW00013874,"Atlanta, Hartsfield-Jackson",8,9,77.6,68.8,75
+USW00013874,"Atlanta, Hartsfield-Jackson",8,10,80.2,68.9,69
+USW00013874,"Atlanta, Hartsfield-Jackson",8,11,82.4,68.6,63
+USW00013874,"Atlanta, Hartsfield-Jackson",8,12,84.0,68.1,59
+USW00013874,"Atlanta, Hartsfield-Jackson",8,13,85.2,67.6,56
+USW00013874,"Atlanta, Hartsfield-Jackson",8,14,85.9,67.2,54
+USW00013874,"Atlanta, Hartsfield-Jackson",8,15,86.3,66.9,52
+USW00013874,"Atlanta, Hartsfield-Jackson",8,16,86.1,66.7,52
+USW00013874,"Atlanta, Hartsfield-Jackson",8,17,85.4,66.7,54
+USW00013874,"Atlanta, Hartsfield-Jackson",8,18,84.0,66.7,56
+USW00013874,"Atlanta, Hartsfield-Jackson",8,19,82.0,67.1,61
+USW00013874,"Atlanta, Hartsfield-Jackson",8,20,80.0,67.5,66
+USW00013874,"Atlanta, Hartsfield-Jackson",8,21,78.7,67.7,69
+USW00013874,"Atlanta, Hartsfield-Jackson",8,22,77.5,67.9,72
+USW00013874,"Atlanta, Hartsfield-Jackson",8,23,76.4,68.0,75
+USW00013874,"Atlanta, Hartsfield-Jackson",9,0,70.7,62.5,75
+USW00013874,"Atlanta, Hartsfield-Jackson",9,1,69.8,62.4,77
+USW00013874,"Atlanta, Hartsfield-Jackson",9,2,69.0,62.3,79
+USW00013874,"Atlanta, Hartsfield-Jackson",9,3,68.3,62.2,81
+USW00013874,"Atlanta, Hartsfield-Jackson",9,4,67.8,62.1,82
+USW00013874,"Atlanta, Hartsfield-Jackson",9,5,67.4,62.0,83
+USW00013874,"Atlanta, Hartsfield-Jackson",9,6,67.1,61.9,84
+USW00013874,"Atlanta, Hartsfield-Jackson",9,7,67.2,62.1,84
+USW00013874,"Atlanta, Hartsfield-Jackson",9,8,69.4,62.7,79
+USW00013874,"Atlanta, Hartsfield-Jackson",9,9,72.2,63.0,73
+USW00013874,"Atlanta, Hartsfield-Jackson",9,10,75.1,63.0,66
+USW00013874,"Atlanta, Hartsfield-Jackson",9,11,77.4,62.7,61
+USW00013874,"Atlanta, Hartsfield-Jackson",9,12,79.1,62.3,57
+USW00013874,"Atlanta, Hartsfield-Jackson",9,13,80.4,62.0,54
+USW00013874,"Atlanta, Hartsfield-Jackson",9,14,81.2,61.6,51
+USW00013874,"Atlanta, Hartsfield-Jackson",9,15,81.5,61.3,50
+USW00013874,"Atlanta, Hartsfield-Jackson",9,16,81.4,61.1,50
+USW00013874,"Atlanta, Hartsfield-Jackson",9,17,80.7,61.1,51
+USW00013874,"Atlanta, Hartsfield-Jackson",9,18,79.0,61.2,54
+USW00013874,"Atlanta, Hartsfield-Jackson",9,19,76.7,61.6,60
+USW00013874,"Atlanta, Hartsfield-Jackson",9,20,75.0,62.0,64
+USW00013874,"Atlanta, Hartsfield-Jackson",9,21,73.8,62.2,67
+USW00013874,"Atlanta, Hartsfield-Jackson",9,22,72.5,62.2,70
+USW00013874,"Atlanta, Hartsfield-Jackson",9,23,71.4,62.2,73
+USW00013874,"Atlanta, Hartsfield-Jackson",10,0,60.4,52.4,75
+USW00013874,"Atlanta, Hartsfield-Jackson",10,1,59.5,52.4,77
+USW00013874,"Atlanta, Hartsfield-Jackson",10,2,58.9,52.2,79
+USW00013874,"Atlanta, Hartsfield-Jackson",10,3,58.2,52.1,80
+USW00013874,"Atlanta, Hartsfield-Jackson",10,4,57.6,52.0,81
+USW00013874,"Atlanta, Hartsfield-Jackson",10,5,57.2,51.8,82
+USW00013874,"Atlanta, Hartsfield-Jackson",10,6,56.9,51.7,83
+USW00013874,"Atlanta, Hartsfield-Jackson",10,7,56.6,51.5,83
+USW00013874,"Atlanta, Hartsfield-Jackson",10,8,58.5,52.3,80
+USW00013874,"Atlanta, Hartsfield-Jackson",10,9,61.4,52.7,73
+USW00013874,"Atlanta, Hartsfield-Jackson",10,10,64.6,52.7,65
+USW00013874,"Atlanta, Hartsfield-Jackson",10,11,67.3,52.6,59
+USW00013874,"Atlanta, Hartsfield-Jackson",10,12,69.3,52.3,55
+USW00013874,"Atlanta, Hartsfield-Jackson",10,13,70.8,52.0,52
+USW00013874,"Atlanta, Hartsfield-Jackson",10,14,71.8,51.7,49
+USW00013874,"Atlanta, Hartsfield-Jackson",10,15,72.3,51.5,48
+USW00013874,"Atlanta, Hartsfield-Jackson",10,16,72.1,51.3,48
+USW00013874,"Atlanta, Hartsfield-Jackson",10,17,71.0,51.3,50
+USW00013874,"Atlanta, Hartsfield-Jackson",10,18,68.5,51.7,55
+USW00013874,"Atlanta, Hartsfield-Jackson",10,19,66.2,52.3,61
+USW00013874,"Atlanta, Hartsfield-Jackson",10,20,64.6,52.5,65
+USW00013874,"Atlanta, Hartsfield-Jackson",10,21,63.2,52.4,68
+USW00013874,"Atlanta, Hartsfield-Jackson",10,22,62.1,52.3,70
+USW00013874,"Atlanta, Hartsfield-Jackson",10,23,61.0,52.3,73
+USW00013874,"Atlanta, Hartsfield-Jackson",11,0,50.6,41.6,71
+USW00013874,"Atlanta, Hartsfield-Jackson",11,1,49.8,41.5,73
+USW00013874,"Atlanta, Hartsfield-Jackson",11,2,49.1,41.4,75
+USW00013874,"Atlanta, Hartsfield-Jackson",11,3,48.4,41.2,76
+USW00013874,"Atlanta, Hartsfield-Jackson",11,4,47.8,41.1,77
+USW00013874,"Atlanta, Hartsfield-Jackson",11,5,47.4,40.9,78
+USW00013874,"Atlanta, Hartsfield-Jackson",11,6,47.0,40.8,79
+USW00013874,"Atlanta, Hartsfield-Jackson",11,7,46.7,40.6,79
+USW00013874,"Atlanta, Hartsfield-Jackson",11,8,47.4,41.0,78
+USW00013874,"Atlanta, Hartsfield-Jackson",11,9,50.3,41.6,72
+USW00013874,"Atlanta, Hartsfield-Jackson",11,10,53.4,41.8,65
+USW00013874,"Atlanta, Hartsfield-Jackson",11,11,56.3,41.8,58
+USW00013874,"Atlanta, Hartsfield-Jackson",11,12,58.5,41.7,53
+USW00013874,"Atlanta, Hartsfield-Jackson",11,13,60.3,41.5,50
+USW00013874,"Atlanta, Hartsfield-Jackson",11,14,61.4,41.3,48
+USW00013874,"Atlanta, Hartsfield-Jackson",11,15,61.9,41.1,46
+USW00013874,"Atlanta, Hartsfield-Jackson",11,16,61.6,41.0,47
+USW00013874,"Atlanta, Hartsfield-Jackson",11,17,60.2,41.0,49
+USW00013874,"Atlanta, Hartsfield-Jackson",11,18,57.8,41.3,54
+USW00013874,"Atlanta, Hartsfield-Jackson",11,19,55.8,41.6,59
+USW00013874,"Atlanta, Hartsfield-Jackson",11,20,54.5,41.6,62
+USW00013874,"Atlanta, Hartsfield-Jackson",11,21,53.2,41.6,65
+USW00013874,"Atlanta, Hartsfield-Jackson",11,22,52.2,41.4,67
+USW00013874,"Atlanta, Hartsfield-Jackson",11,23,51.3,41.4,69
+USW00013874,"Atlanta, Hartsfield-Jackson",12,0,44.5,36.0,72
+USW00013874,"Atlanta, Hartsfield-Jackson",12,1,43.8,35.9,74
+USW00013874,"Atlanta, Hartsfield-Jackson",12,2,43.3,35.8,75
+USW00013874,"Atlanta, Hartsfield-Jackson",12,3,42.8,35.8,76
+USW00013874,"Atlanta, Hartsfield-Jackson",12,4,42.4,35.7,77
+USW00013874,"Atlanta, Hartsfield-Jackson",12,5,42.0,35.5,78
+USW00013874,"Atlanta, Hartsfield-Jackson",12,6,41.6,35.4,79
+USW00013874,"Atlanta, Hartsfield-Jackson",12,7,41.3,35.3,79
+USW00013874,"Atlanta, Hartsfield-Jackson",12,8,41.3,35.3,79
+USW00013874,"Atlanta, Hartsfield-Jackson",12,9,43.2,36.0,76
+USW00013874,"Atlanta, Hartsfield-Jackson",12,10,45.6,36.2,70
+USW00013874,"Atlanta, Hartsfield-Jackson",12,11,48.0,36.4,64
+USW00013874,"Atlanta, Hartsfield-Jackson",12,12,50.2,36.5,59
+USW00013874,"Atlanta, Hartsfield-Jackson",12,13,51.9,36.4,55
+USW00013874,"Atlanta, Hartsfield-Jackson",12,14,53.1,36.3,53
+USW00013874,"Atlanta, Hartsfield-Jackson",12,15,53.6,36.2,52
+USW00013874,"Atlanta, Hartsfield-Jackson",12,16,53.5,36.0,51
+USW00013874,"Atlanta, Hartsfield-Jackson",12,17,52.3,36.0,54
+USW00013874,"Atlanta, Hartsfield-Jackson",12,18,50.3,36.0,58
+USW00013874,"Atlanta, Hartsfield-Jackson",12,19,48.8,36.2,62
+USW00013874,"Atlanta, Hartsfield-Jackson",12,20,47.7,36.2,64
+USW00013874,"Atlanta, Hartsfield-Jackson",12,21,46.7,36.2,67
+USW00013874,"Atlanta, Hartsfield-Jackson",12,22,45.9,36.1,68
+USW00013874,"Atlanta, Hartsfield-Jackson",12,23,45.1,36.0,70
+USW00003888,"Atlanta, Fulton County Airport",1,0,40.5,32.3,72
+USW00003888,"Atlanta, Fulton County Airport",1,1,39.8,32.1,74
+USW00003888,"Atlanta, Fulton County Airport",1,2,39.3,32.0,75
+USW00003888,"Atlanta, Fulton County Airport",1,3,38.7,31.8,76
+USW00003888,"Atlanta, Fulton County Airport",1,4,38.3,31.8,77
+USW00003888,"Atlanta, Fulton County Airport",1,5,37.9,31.6,78
+USW00003888,"Atlanta, Fulton County Airport",1,6,37.5,31.3,78
+USW00003888,"Atlanta, Fulton County Airport",1,7,37.2,31.1,79
+USW00003888,"Atlanta, Fulton County Airport",1,8,37.0,31.0,79
+USW00003888,"Atlanta, Fulton County Airport",1,9,38.7,31.7,76
+USW00003888,"Atlanta, Fulton County Airport",1,10,41.5,32.3,69
+USW00003888,"Atlanta, Fulton County Airport",1,11,44.6,32.2,62
+USW00003888,"Atlanta, Fulton County Airport",1,12,47.3,32.2,56
+USW00003888,"Atlanta, Fulton County Airport",1,13,49.2,32.0,51
+USW00003888,"Atlanta, Fulton County Airport",1,14,50.8,31.8,48
+USW00003888,"Atlanta, Fulton County Airport",1,15,51.6,31.5,46
+USW00003888,"Atlanta, Fulton County Airport",1,16,51.8,31.4,46
+USW00003888,"Atlanta, Fulton County Airport",1,17,51.2,31.4,47
+USW00003888,"Atlanta, Fulton County Airport",1,18,49.1,31.5,51
+USW00003888,"Atlanta, Fulton County Airport",1,19,46.7,32.1,57
+USW00003888,"Atlanta, Fulton County Airport",1,20,44.8,32.5,62
+USW00003888,"Atlanta, Fulton County Airport",1,21,43.3,32.5,65
+USW00003888,"Atlanta, Fulton County Airport",1,22,42.2,32.5,68
+USW00003888,"Atlanta, Fulton County Airport",1,23,41.2,32.4,71
+USW00003888,"Atlanta, Fulton County Airport",2,0,43.8,34.8,70
+USW00003888,"Atlanta, Fulton County Airport",2,1,42.9,34.6,72
+USW00003888,"Atlanta, Fulton County Airport",2,2,42.4,34.6,74
+USW00003888,"Atlanta, Fulton County Airport",2,3,41.7,34.4,75
+USW00003888,"Atlanta, Fulton County Airport",2,4,41.2,34.3,76
+USW00003888,"Atlanta, Fulton County Airport",2,5,40.7,34.2,77
+USW00003888,"Atlanta, Fulton County Airport",2,6,40.2,34.0,78
+USW00003888,"Atlanta, Fulton County Airport",2,7,39.8,33.8,79
+USW00003888,"Atlanta, Fulton County Airport",2,8,40.1,34.0,79
+USW00003888,"Atlanta, Fulton County Airport",2,9,42.3,34.6,74
+USW00003888,"Atlanta, Fulton County Airport",2,10,45.3,34.7,66
+USW00003888,"Atlanta, Fulton County Airport",2,11,48.4,34.6,59
+USW00003888,"Atlanta, Fulton County Airport",2,12,50.9,34.6,54
+USW00003888,"Atlanta, Fulton County Airport",2,13,53.0,34.5,49
+USW00003888,"Atlanta, Fulton County Airport",2,14,54.5,34.4,46
+USW00003888,"Atlanta, Fulton County Airport",2,15,55.5,34.1,44
+USW00003888,"Atlanta, Fulton County Airport",2,16,55.9,33.9,43
+USW00003888,"Atlanta, Fulton County Airport",2,17,55.5,33.7,44
+USW00003888,"Atlanta, Fulton County Airport",2,18,54.0,33.8,46
+USW00003888,"Atlanta, Fulton County Airport",2,19,51.6,34.3,52
+USW00003888,"Atlanta, Fulton County Airport",2,20,49.3,34.8,57
+USW00003888,"Atlanta, Fulton County Airport",2,21,47.6,35.1,62
+USW00003888,"Atlanta, Fulton County Airport",2,22,46.3,35.1,65
+USW00003888,"Atlanta, Fulton County Airport",2,23,45.0,35.1,68
+USW00003888,"Atlanta, Fulton County Airport",3,0,50.3,40.8,70
+USW00003888,"Atlanta, Fulton County Airport",3,1,49.1,40.6,72
+USW00003888,"Atlanta, Fulton County Airport",3,2,48.4,40.6,74
+USW00003888,"Atlanta, Fulton County Airport",3,3,47.6,40.5,76
+USW00003888,"Atlanta, Fulton County Airport",3,4,46.8,40.1,77
+USW00003888,"Atlanta, Fulton County Airport",3,5,46.2,40.0,79
+USW00003888,"Atlanta, Fulton County Airport",3,6,45.6,39.7,80
+USW00003888,"Atlanta, Fulton County Airport",3,7,45.2,39.5,80
+USW00003888,"Atlanta, Fulton County Airport",3,8,46.9,40.2,77
+USW00003888,"Atlanta, Fulton County Airport",3,9,50.4,40.8,70
+USW00003888,"Atlanta, Fulton County Airport",3,10,53.9,40.6,61
+USW00003888,"Atlanta, Fulton County Airport",3,11,56.9,40.1,53
+USW00003888,"Atlanta, Fulton County Airport",3,12,59.3,40.0,49
+USW00003888,"Atlanta, Fulton County Airport",3,13,61.0,39.6,45
+USW00003888,"Atlanta, Fulton County Airport",3,14,62.6,39.6,43
+USW00003888,"Atlanta, Fulton County Airport",3,15,63.5,39.5,41
+USW00003888,"Atlanta, Fulton County Airport",3,16,63.9,39.2,40
+USW00003888,"Atlanta, Fulton County Airport",3,17,63.6,39.0,40
+USW00003888,"Atlanta, Fulton County Airport",3,18,62.4,39.0,42
+USW00003888,"Atlanta, Fulton County Airport",3,19,60.0,39.4,46
+USW00003888,"Atlanta, Fulton County Airport",3,20,57.2,40.3,53
+USW00003888,"Atlanta, Fulton County Airport",3,21,55.0,40.8,59
+USW00003888,"Atlanta, Fulton County Airport",3,22,53.3,41.0,63
+USW00003888,"Atlanta, Fulton County Airport",3,23,51.8,41.0,67
+USW00003888,"Atlanta, Fulton County Airport",4,0,57.2,49.5,75
+USW00003888,"Atlanta, Fulton County Airport",4,1,55.9,49.1,78
+USW00003888,"Atlanta, Fulton County Airport",4,2,55.1,48.9,79
+USW00003888,"Atlanta, Fulton County Airport",4,3,54.3,48.8,81
+USW00003888,"Atlanta, Fulton County Airport",4,4,53.6,48.6,83
+USW00003888,"Atlanta, Fulton County Airport",4,5,52.9,48.3,84
+USW00003888,"Atlanta, Fulton County Airport",4,6,52.4,48.0,85
+USW00003888,"Atlanta, Fulton County Airport",4,7,52.9,48.4,84
+USW00003888,"Atlanta, Fulton County Airport",4,8,56.4,49.5,78
+USW00003888,"Atlanta, Fulton County Airport",4,9,60.3,49.5,68
+USW00003888,"Atlanta, Fulton County Airport",4,10,63.9,49.2,59
+USW00003888,"Atlanta, Fulton County Airport",4,11,66.3,48.4,52
+USW00003888,"Atlanta, Fulton County Airport",4,12,68.3,48.0,48
+USW00003888,"Atlanta, Fulton County Airport",4,13,70.0,47.7,45
+USW00003888,"Atlanta, Fulton County Airport",4,14,71.2,47.5,43
+USW00003888,"Atlanta, Fulton County Airport",4,15,71.8,47.3,42
+USW00003888,"Atlanta, Fulton County Airport",4,16,72.2,47.1,41
+USW00003888,"Atlanta, Fulton County Airport",4,17,71.9,47.0,41
+USW00003888,"Atlanta, Fulton County Airport",4,18,70.9,47.0,43
+USW00003888,"Atlanta, Fulton County Airport",4,19,68.6,47.5,47
+USW00003888,"Atlanta, Fulton County Airport",4,20,65.2,48.9,56
+USW00003888,"Atlanta, Fulton County Airport",4,21,62.3,49.7,63
+USW00003888,"Atlanta, Fulton County Airport",4,22,60.2,49.9,69
+USW00003888,"Atlanta, Fulton County Airport",4,23,58.7,49.9,73
+USW00003888,"Atlanta, Fulton County Airport",5,0,64.4,58.5,81
+USW00003888,"Atlanta, Fulton County Airport",5,1,63.5,58.3,83
+USW00003888,"Atlanta, Fulton County Airport",5,2,62.5,57.8,85
+USW00003888,"Atlanta, Fulton County Airport",5,3,61.8,57.7,86
+USW00003888,"Atlanta, Fulton County Airport",5,4,61.2,57.5,88
+USW00003888,"Atlanta, Fulton County Airport",5,5,60.6,57.2,88
+USW00003888,"Atlanta, Fulton County Airport",5,6,60.3,57.1,89
+USW00003888,"Atlanta, Fulton County Airport",5,7,62.2,58.0,86
+USW00003888,"Atlanta, Fulton County Airport",5,8,65.6,58.9,79
+USW00003888,"Atlanta, Fulton County Airport",5,9,69.4,59.1,70
+USW00003888,"Atlanta, Fulton County Airport",5,10,72.3,58.7,62
+USW00003888,"Atlanta, Fulton County Airport",5,11,74.6,58.2,57
+USW00003888,"Atlanta, Fulton County Airport",5,12,76.3,57.9,53
+USW00003888,"Atlanta, Fulton County Airport",5,13,77.7,57.5,50
+USW00003888,"Atlanta, Fulton County Airport",5,14,78.6,57.2,48
+USW00003888,"Atlanta, Fulton County Airport",5,15,79.1,57.0,47
+USW00003888,"Atlanta, Fulton County Airport",5,16,79.1,56.9,47
+USW00003888,"Atlanta, Fulton County Airport",5,17,78.6,57.1,48
+USW00003888,"Atlanta, Fulton County Airport",5,18,77.4,57.2,50
+USW00003888,"Atlanta, Fulton County Airport",5,19,75.5,57.6,54
+USW00003888,"Atlanta, Fulton County Airport",5,20,72.4,58.5,62
+USW00003888,"Atlanta, Fulton County Airport",5,21,69.4,59.3,70
+USW00003888,"Atlanta, Fulton County Airport",5,22,67.4,59.5,76
+USW00003888,"Atlanta, Fulton County Airport",5,23,65.9,59.2,79
+USW00003888,"Atlanta, Fulton County Airport",6,0,71.5,66.0,83
+USW00003888,"Atlanta, Fulton County Airport",6,1,70.6,65.7,85
+USW00003888,"Atlanta, Fulton County Airport",6,2,69.8,65.6,86
+USW00003888,"Atlanta, Fulton County Airport",6,3,69.1,65.3,88
+USW00003888,"Atlanta, Fulton County Airport",6,4,68.5,65.1,89
+USW00003888,"Atlanta, Fulton County Airport",6,5,68.0,64.9,90
+USW00003888,"Atlanta, Fulton County Airport",6,6,68.0,64.9,90
+USW00003888,"Atlanta, Fulton County Airport",6,7,70.0,65.7,86
+USW00003888,"Atlanta, Fulton County Airport",6,8,73.1,66.3,79
+USW00003888,"Atlanta, Fulton County Airport",6,9,76.4,66.5,72
+USW00003888,"Atlanta, Fulton County Airport",6,10,79.1,66.3,65
+USW00003888,"Atlanta, Fulton County Airport",6,11,81.2,65.8,59
+USW00003888,"Atlanta, Fulton County Airport",6,12,82.7,65.4,56
+USW00003888,"Atlanta, Fulton County Airport",6,13,83.8,64.9,53
+USW00003888,"Atlanta, Fulton County Airport",6,14,84.6,64.6,51
+USW00003888,"Atlanta, Fulton County Airport",6,15,84.8,64.2,50
+USW00003888,"Atlanta, Fulton County Airport",6,16,84.6,64.3,51
+USW00003888,"Atlanta, Fulton County Airport",6,17,84.0,64.3,52
+USW00003888,"Atlanta, Fulton County Airport",6,18,83.0,64.4,54
+USW00003888,"Atlanta, Fulton County Airport",6,19,81.2,64.9,58
+USW00003888,"Atlanta, Fulton County Airport",6,20,78.5,65.6,65
+USW00003888,"Atlanta, Fulton County Airport",6,21,75.8,66.2,72
+USW00003888,"Atlanta, Fulton County Airport",6,22,74.0,66.4,77
+USW00003888,"Atlanta, Fulton County Airport",6,23,72.7,66.3,80
+USW00003888,"Atlanta, Fulton County Airport",7,0,74.7,69.3,83
+USW00003888,"Atlanta, Fulton County Airport",7,1,73.9,69.1,85
+USW00003888,"Atlanta, Fulton County Airport",7,2,73.1,69.0,87
+USW00003888,"Atlanta, Fulton County Airport",7,3,72.5,68.7,88
+USW00003888,"Atlanta, Fulton County Airport",7,4,72.0,68.5,89
+USW00003888,"Atlanta, Fulton County Airport",7,5,71.5,68.3,90
+USW00003888,"Atlanta, Fulton County Airport",7,6,71.3,68.2,90
+USW00003888,"Atlanta, Fulton County Airport",7,7,72.8,68.8,87
+USW00003888,"Atlanta, Fulton County Airport",7,8,75.6,69.3,81
+USW00003888,"Atlanta, Fulton County Airport",7,9,78.7,69.6,74
+USW00003888,"Atlanta, Fulton County Airport",7,10,81.4,69.5,67
+USW00003888,"Atlanta, Fulton County Airport",7,11,83.7,69.0,61
+USW00003888,"Atlanta, Fulton County Airport",7,12,85.2,68.5,57
+USW00003888,"Atlanta, Fulton County Airport",7,13,86.3,68.0,55
+USW00003888,"Atlanta, Fulton County Airport",7,14,87.2,67.6,52
+USW00003888,"Atlanta, Fulton County Airport",7,15,87.4,67.4,52
+USW00003888,"Atlanta, Fulton County Airport",7,16,87.1,67.4,52
+USW00003888,"Atlanta, Fulton County Airport",7,17,86.4,67.3,53
+USW00003888,"Atlanta, Fulton County Airport",7,18,85.2,67.6,56
+USW00003888,"Atlanta, Fulton County Airport",7,19,83.3,68.1,60
+USW00003888,"Atlanta, Fulton County Airport",7,20,80.5,68.9,68
+USW00003888,"Atlanta, Fulton County Airport",7,21,78.3,69.4,74
+USW00003888,"Atlanta, Fulton County Airport",7,22,76.7,69.6,79
+USW00003888,"Atlanta, Fulton County Airport",7,23,75.6,69.4,81
+USW00003888,"Atlanta, Fulton County Airport",8,0,73.9,68.8,84
+USW00003888,"Atlanta, Fulton County Airport",8,1,73.0,68.6,86
+USW00003888,"Atlanta, Fulton County Airport",8,2,72.3,68.4,87
+USW00003888,"Atlanta, Fulton County Airport",8,3,71.8,68.2,88
+USW00003888,"Atlanta, Fulton County Airport",8,4,71.3,68.0,89
+USW00003888,"Atlanta, Fulton County Airport",8,5,71.0,67.8,90
+USW00003888,"Atlanta, Fulton County Airport",8,6,70.7,67.7,90
+USW00003888,"Atlanta, Fulton County Airport",8,7,71.5,68.0,89
+USW00003888,"Atlanta, Fulton County Airport",8,8,74.2,68.8,83
+USW00003888,"Atlanta, Fulton County Airport",8,9,77.4,69.1,76
+USW00003888,"Atlanta, Fulton County Airport",8,10,80.3,69.1,69
+USW00003888,"Atlanta, Fulton County Airport",8,11,82.6,68.6,63
+USW00003888,"Atlanta, Fulton County Airport",8,12,84.3,67.9,58
+USW00003888,"Atlanta, Fulton County Airport",8,13,85.6,67.5,55
+USW00003888,"Atlanta, Fulton County Airport",8,14,86.4,67.1,53
+USW00003888,"Atlanta, Fulton County Airport",8,15,86.9,66.8,51
+USW00003888,"Atlanta, Fulton County Airport",8,16,86.7,66.7,52
+USW00003888,"Atlanta, Fulton County Airport",8,17,86.1,66.6,52
+USW00003888,"Atlanta, Fulton County Airport",8,18,84.7,66.9,55
+USW00003888,"Atlanta, Fulton County Airport",8,19,82.3,67.6,61
+USW00003888,"Atlanta, Fulton County Airport",8,20,79.3,68.6,70
+USW00003888,"Atlanta, Fulton County Airport",8,21,77.3,69.0,76
+USW00003888,"Atlanta, Fulton County Airport",8,22,75.7,69.0,80
+USW00003888,"Atlanta, Fulton County Airport",8,23,74.7,69.0,82
+USW00003888,"Atlanta, Fulton County Airport",9,0,68.1,63.3,85
+USW00003888,"Atlanta, Fulton County Airport",9,1,67.3,62.9,86
+USW00003888,"Atlanta, Fulton County Airport",9,2,66.6,62.6,87
+USW00003888,"Atlanta, Fulton County Airport",9,3,66.0,62.4,88
+USW00003888,"Atlanta, Fulton County Airport",9,4,65.5,62.1,89
+USW00003888,"Atlanta, Fulton County Airport",9,5,65.1,61.8,89
+USW00003888,"Atlanta, Fulton County Airport",9,6,64.8,61.7,90
+USW00003888,"Atlanta, Fulton County Airport",9,7,65.1,61.9,89
+USW00003888,"Atlanta, Fulton County Airport",9,8,68.1,63.0,84
+USW00003888,"Atlanta, Fulton County Airport",9,9,71.6,63.4,75
+USW00003888,"Atlanta, Fulton County Airport",9,10,75.1,63.3,67
+USW00003888,"Atlanta, Fulton County Airport",9,11,77.6,62.9,60
+USW00003888,"Atlanta, Fulton County Airport",9,12,79.3,62.3,56
+USW00003888,"Atlanta, Fulton County Airport",9,13,80.7,61.9,53
+USW00003888,"Atlanta, Fulton County Airport",9,14,81.6,61.5,51
+USW00003888,"Atlanta, Fulton County Airport",9,15,82.0,61.3,50
+USW00003888,"Atlanta, Fulton County Airport",9,16,82.0,61.1,49
+USW00003888,"Atlanta, Fulton County Airport",9,17,81.3,61.3,51
+USW00003888,"Atlanta, Fulton County Airport",9,18,79.6,61.8,55
+USW00003888,"Atlanta, Fulton County Airport",9,19,76.1,63.0,64
+USW00003888,"Atlanta, Fulton County Airport",9,20,72.9,63.7,73
+USW00003888,"Atlanta, Fulton County Airport",9,21,70.9,63.8,78
+USW00003888,"Atlanta, Fulton County Airport",9,22,69.7,63.6,81
+USW00003888,"Atlanta, Fulton County Airport",9,23,68.7,63.3,83
+USW00003888,"Atlanta, Fulton County Airport",10,0,57.7,52.9,84
+USW00003888,"Atlanta, Fulton County Airport",10,1,57.0,52.5,85
+USW00003888,"Atlanta, Fulton County Airport",10,2,56.3,52.2,86
+USW00003888,"Atlanta, Fulton County Airport",10,3,55.7,51.9,87
+USW00003888,"Atlanta, Fulton County Airport",10,4,55.2,51.5,87
+USW00003888,"Atlanta, Fulton County Airport",10,5,54.7,51.1,88
+USW00003888,"Atlanta, Fulton County Airport",10,6,54.3,50.9,88
+USW00003888,"Atlanta, Fulton County Airport",10,7,54.1,50.7,88
+USW00003888,"Atlanta, Fulton County Airport",10,8,56.4,51.8,85
+USW00003888,"Atlanta, Fulton County Airport",10,9,60.2,52.8,77
+USW00003888,"Atlanta, Fulton County Airport",10,10,64.2,52.9,67
+USW00003888,"Atlanta, Fulton County Airport",10,11,67.4,52.3,58
+USW00003888,"Atlanta, Fulton County Airport",10,12,69.7,52.1,53
+USW00003888,"Atlanta, Fulton County Airport",10,13,71.2,51.7,50
+USW00003888,"Atlanta, Fulton County Airport",10,14,72.1,51.4,48
+USW00003888,"Atlanta, Fulton County Airport",10,15,72.7,51.2,47
+USW00003888,"Atlanta, Fulton County Airport",10,16,72.7,51.2,47
+USW00003888,"Atlanta, Fulton County Airport",10,17,71.7,51.3,49
+USW00003888,"Atlanta, Fulton County Airport",10,18,68.7,52.5,56
+USW00003888,"Atlanta, Fulton County Airport",10,19,64.5,53.7,68
+USW00003888,"Atlanta, Fulton County Airport",10,20,61.9,53.9,75
+USW00003888,"Atlanta, Fulton County Airport",10,21,60.4,53.6,78
+USW00003888,"Atlanta, Fulton County Airport",10,22,59.2,53.3,81
+USW00003888,"Atlanta, Fulton County Airport",10,23,58.2,52.9,83
+USW00003888,"Atlanta, Fulton County Airport",11,0,47.8,41.6,79
+USW00003888,"Atlanta, Fulton County Airport",11,1,47.1,41.3,80
+USW00003888,"Atlanta, Fulton County Airport",11,2,46.5,41.1,81
+USW00003888,"Atlanta, Fulton County Airport",11,3,46.0,40.9,82
+USW00003888,"Atlanta, Fulton County Airport",11,4,45.4,40.5,83
+USW00003888,"Atlanta, Fulton County Airport",11,5,44.9,40.1,83
+USW00003888,"Atlanta, Fulton County Airport",11,6,44.5,40.0,84
+USW00003888,"Atlanta, Fulton County Airport",11,7,44.4,39.9,84
+USW00003888,"Atlanta, Fulton County Airport",11,8,45.1,40.4,83
+USW00003888,"Atlanta, Fulton County Airport",11,9,48.6,41.6,77
+USW00003888,"Atlanta, Fulton County Airport",11,10,52.7,41.8,67
+USW00003888,"Atlanta, Fulton County Airport",11,11,56.2,41.3,57
+USW00003888,"Atlanta, Fulton County Airport",11,12,59.0,41.2,52
+USW00003888,"Atlanta, Fulton County Airport",11,13,60.7,40.8,48
+USW00003888,"Atlanta, Fulton County Airport",11,14,62.0,40.7,45
+USW00003888,"Atlanta, Fulton County Airport",11,15,62.5,40.3,44
+USW00003888,"Atlanta, Fulton County Airport",11,16,62.3,40.2,44
+USW00003888,"Atlanta, Fulton County Airport",11,17,61.0,40.4,47
+USW00003888,"Atlanta, Fulton County Airport",11,18,57.8,41.6,55
+USW00003888,"Atlanta, Fulton County Airport",11,19,54.5,42.2,63
+USW00003888,"Atlanta, Fulton County Airport",11,20,52.4,42.4,69
+USW00003888,"Atlanta, Fulton County Airport",11,21,50.9,42.3,72
+USW00003888,"Atlanta, Fulton County Airport",11,22,49.6,42.0,75
+USW00003888,"Atlanta, Fulton County Airport",11,23,48.6,41.8,77
+USW00003888,"Atlanta, Fulton County Airport",12,0,42.6,35.7,76
+USW00003888,"Atlanta, Fulton County Airport",12,1,42.1,35.5,77
+USW00003888,"Atlanta, Fulton County Airport",12,2,41.6,35.4,79
+USW00003888,"Atlanta, Fulton County Airport",12,3,41.1,35.2,79
+USW00003888,"Atlanta, Fulton County Airport",12,4,40.8,35.0,80
+USW00003888,"Atlanta, Fulton County Airport",12,5,40.6,34.9,80
+USW00003888,"Atlanta, Fulton County Airport",12,6,40.2,34.7,81
+USW00003888,"Atlanta, Fulton County Airport",12,7,39.9,34.6,81
+USW00003888,"Atlanta, Fulton County Airport",12,8,39.9,34.7,81
+USW00003888,"Atlanta, Fulton County Airport",12,9,41.8,35.3,77
+USW00003888,"Atlanta, Fulton County Airport",12,10,44.7,35.8,71
+USW00003888,"Atlanta, Fulton County Airport",12,11,47.7,35.8,63
+USW00003888,"Atlanta, Fulton County Airport",12,12,50.2,35.7,57
+USW00003888,"Atlanta, Fulton County Airport",12,13,52.0,35.5,53
+USW00003888,"Atlanta, Fulton County Airport",12,14,53.2,35.3,51
+USW00003888,"Atlanta, Fulton County Airport",12,15,53.8,35.2,49
+USW00003888,"Atlanta, Fulton County Airport",12,16,53.8,35.0,49
+USW00003888,"Atlanta, Fulton County Airport",12,17,52.7,35.2,51
+USW00003888,"Atlanta, Fulton County Airport",12,18,50.2,35.7,58
+USW00003888,"Atlanta, Fulton County Airport",12,19,47.8,36.0,64
+USW00003888,"Atlanta, Fulton County Airport",12,20,46.2,36.4,68
+USW00003888,"Atlanta, Fulton County Airport",12,21,45.0,36.3,71
+USW00003888,"Atlanta, Fulton County Airport",12,22,44.1,36.1,73
+USW00003888,"Atlanta, Fulton County Airport",12,23,43.2,35.8,75
+USW00013873,Athens,1,0,41.2,31.8,69
+USW00013873,Athens,1,1,40.5,31.8,71
+USW00013873,Athens,1,2,39.8,31.7,73
+USW00013873,Athens,1,3,39.2,31.7,74
+USW00013873,Athens,1,4,38.6,31.6,76
+USW00013873,Athens,1,5,38.1,31.4,77
+USW00013873,Athens,1,6,37.7,31.3,78
+USW00013873,Athens,1,7,37.3,31.2,78
+USW00013873,Athens,1,8,37.1,31.1,79
+USW00013873,Athens,1,9,39.6,32.1,74
+USW00013873,Athens,1,10,42.7,32.3,67
+USW00013873,Athens,1,11,45.9,32.5,59
+USW00013873,Athens,1,12,48.4,32.3,54
+USW00013873,Athens,1,13,50.3,32.2,50
+USW00013873,Athens,1,14,51.7,31.9,47
+USW00013873,Athens,1,15,52.4,31.7,45
+USW00013873,Athens,1,16,52.4,31.5,45
+USW00013873,Athens,1,17,51.2,31.5,47
+USW00013873,Athens,1,18,48.5,31.6,52
+USW00013873,Athens,1,19,46.3,31.8,57
+USW00013873,Athens,1,20,45.0,31.8,60
+USW00013873,Athens,1,21,43.9,31.9,62
+USW00013873,Athens,1,22,42.9,31.8,65
+USW00013873,Athens,1,23,42.0,31.8,67
+USW00013873,Athens,2,0,44.5,34.1,67
+USW00013873,Athens,2,1,43.6,34.1,69
+USW00013873,Athens,2,2,42.8,34.1,71
+USW00013873,Athens,2,3,42.1,34.0,73
+USW00013873,Athens,2,4,41.5,34.0,74
+USW00013873,Athens,2,5,40.9,33.9,76
+USW00013873,Athens,2,6,40.4,33.8,77
+USW00013873,Athens,2,7,40.0,33.7,78
+USW00013873,Athens,2,8,40.3,34.0,78
+USW00013873,Athens,2,9,43.2,34.6,71
+USW00013873,Athens,2,10,46.4,34.8,64
+USW00013873,Athens,2,11,49.4,34.8,57
+USW00013873,Athens,2,12,51.9,34.6,52
+USW00013873,Athens,2,13,53.9,34.5,48
+USW00013873,Athens,2,14,55.3,34.3,45
+USW00013873,Athens,2,15,56.2,34.1,43
+USW00013873,Athens,2,16,56.2,33.9,43
+USW00013873,Athens,2,17,55.5,33.8,44
+USW00013873,Athens,2,18,53.4,33.9,47
+USW00013873,Athens,2,19,50.6,34.1,53
+USW00013873,Athens,2,20,48.9,34.3,57
+USW00013873,Athens,2,21,47.6,34.3,60
+USW00013873,Athens,2,22,46.5,34.3,62
+USW00013873,Athens,2,23,45.6,34.3,65
+USW00013873,Athens,3,0,50.9,39.3,64
+USW00013873,Athens,3,1,49.9,39.4,67
+USW00013873,Athens,3,2,48.9,39.4,70
+USW00013873,Athens,3,3,48.0,39.4,72
+USW00013873,Athens,3,4,47.2,39.3,74
+USW00013873,Athens,3,5,46.4,39.4,76
+USW00013873,Athens,3,6,45.7,39.3,78
+USW00013873,Athens,3,7,45.3,39.3,79
+USW00013873,Athens,3,8,47.6,40.3,76
+USW00013873,Athens,3,9,51.1,40.5,67
+USW00013873,Athens,3,10,54.6,40.5,59
+USW00013873,Athens,3,11,57.5,40.4,53
+USW00013873,Athens,3,12,60.0,40.1,48
+USW00013873,Athens,3,13,61.8,39.9,44
+USW00013873,Athens,3,14,63.2,39.7,42
+USW00013873,Athens,3,15,64.1,39.4,40
+USW00013873,Athens,3,16,64.2,39.1,40
+USW00013873,Athens,3,17,63.5,38.8,40
+USW00013873,Athens,3,18,61.8,38.9,43
+USW00013873,Athens,3,19,58.5,39.1,48
+USW00013873,Athens,3,20,56.2,39.5,53
+USW00013873,Athens,3,21,54.6,39.5,57
+USW00013873,Athens,3,22,53.4,39.5,59
+USW00013873,Athens,3,23,52.2,39.5,62
+USW00013873,Athens,4,0,57.6,47.8,70
+USW00013873,Athens,4,1,56.6,47.9,73
+USW00013873,Athens,4,2,55.6,47.9,75
+USW00013873,Athens,4,3,54.7,47.9,78
+USW00013873,Athens,4,4,53.7,47.8,80
+USW00013873,Athens,4,5,52.9,47.7,82
+USW00013873,Athens,4,6,52.3,47.5,84
+USW00013873,Athens,4,7,53.4,48.2,83
+USW00013873,Athens,4,8,57.0,49.1,75
+USW00013873,Athens,4,9,60.8,49.4,66
+USW00013873,Athens,4,10,64.2,49.2,58
+USW00013873,Athens,4,11,66.7,48.9,53
+USW00013873,Athens,4,12,68.8,48.5,48
+USW00013873,Athens,4,13,70.3,48.1,45
+USW00013873,Athens,4,14,71.4,47.8,43
+USW00013873,Athens,4,15,72.0,47.5,42
+USW00013873,Athens,4,16,72.0,47.4,42
+USW00013873,Athens,4,17,71.4,47.2,42
+USW00013873,Athens,4,18,69.9,47.2,44
+USW00013873,Athens,4,19,66.7,47.7,50
+USW00013873,Athens,4,20,63.6,48.0,57
+USW00013873,Athens,4,21,61.7,48.1,61
+USW00013873,Athens,4,22,60.3,48.1,64
+USW00013873,Athens,4,23,59.0,48.1,67
+USW00013873,Athens,5,0,64.6,57.6,78
+USW00013873,Athens,5,1,63.6,57.5,81
+USW00013873,Athens,5,2,62.7,57.4,83
+USW00013873,Athens,5,3,61.8,57.2,85
+USW00013873,Athens,5,4,61.0,57.1,87
+USW00013873,Athens,5,5,60.4,56.9,88
+USW00013873,Athens,5,6,60.1,56.9,89
+USW00013873,Athens,5,7,62.5,58.0,85
+USW00013873,Athens,5,8,66.0,58.7,77
+USW00013873,Athens,5,9,69.6,59.0,69
+USW00013873,Athens,5,10,72.6,59.0,62
+USW00013873,Athens,5,11,75.0,58.7,57
+USW00013873,Athens,5,12,76.8,58.3,53
+USW00013873,Athens,5,13,78.1,58.0,50
+USW00013873,Athens,5,14,78.9,57.7,48
+USW00013873,Athens,5,15,79.4,57.5,47
+USW00013873,Athens,5,16,79.3,57.4,47
+USW00013873,Athens,5,17,78.4,57.3,48
+USW00013873,Athens,5,18,76.8,57.3,51
+USW00013873,Athens,5,19,74.2,57.9,57
+USW00013873,Athens,5,20,70.7,58.2,65
+USW00013873,Athens,5,21,68.7,58.3,69
+USW00013873,Athens,5,22,67.2,58.2,73
+USW00013873,Athens,5,23,65.9,58.1,76
+USW00013873,Athens,6,0,71.1,65.6,83
+USW00013873,Athens,6,1,70.3,65.5,85
+USW00013873,Athens,6,2,69.5,65.3,87
+USW00013873,Athens,6,3,68.8,65.1,88
+USW00013873,Athens,6,4,68.1,65.0,90
+USW00013873,Athens,6,5,67.7,64.8,91
+USW00013873,Athens,6,6,67.7,64.9,91
+USW00013873,Athens,6,7,70.1,65.8,86
+USW00013873,Athens,6,8,73.3,66.4,79
+USW00013873,Athens,6,9,76.7,66.7,71
+USW00013873,Athens,6,10,79.5,66.6,65
+USW00013873,Athens,6,11,81.9,66.3,59
+USW00013873,Athens,6,12,83.6,65.8,55
+USW00013873,Athens,6,13,84.8,65.5,52
+USW00013873,Athens,6,14,85.4,65.2,51
+USW00013873,Athens,6,15,85.4,64.9,50
+USW00013873,Athens,6,16,85.2,64.9,51
+USW00013873,Athens,6,17,84.1,64.9,52
+USW00013873,Athens,6,18,82.5,65.0,56
+USW00013873,Athens,6,19,80.1,65.5,61
+USW00013873,Athens,6,20,76.8,65.8,69
+USW00013873,Athens,6,21,74.8,66.0,74
+USW00013873,Athens,6,22,73.3,65.9,78
+USW00013873,Athens,6,23,72.3,65.8,80
+USW00013873,Athens,7,0,74.2,69.0,84
+USW00013873,Athens,7,1,73.4,68.9,86
+USW00013873,Athens,7,2,72.6,68.8,88
+USW00013873,Athens,7,3,72.0,68.7,89
+USW00013873,Athens,7,4,71.5,68.6,90
+USW00013873,Athens,7,5,71.1,68.4,91
+USW00013873,Athens,7,6,70.8,68.4,92
+USW00013873,Athens,7,7,72.8,69.2,88
+USW00013873,Athens,7,8,76.0,69.7,81
+USW00013873,Athens,7,9,79.3,70.0,73
+USW00013873,Athens,7,10,82.2,70.0,67
+USW00013873,Athens,7,11,84.7,69.6,61
+USW00013873,Athens,7,12,86.4,69.1,56
+USW00013873,Athens,7,13,87.5,68.6,54
+USW00013873,Athens,7,14,88.1,68.3,52
+USW00013873,Athens,7,15,88.2,68.0,51
+USW00013873,Athens,7,16,87.8,67.9,52
+USW00013873,Athens,7,17,86.8,68.0,54
+USW00013873,Athens,7,18,85.3,68.2,57
+USW00013873,Athens,7,19,82.8,68.7,63
+USW00013873,Athens,7,20,79.6,69.1,70
+USW00013873,Athens,7,21,77.6,69.2,75
+USW00013873,Athens,7,22,76.3,69.2,79
+USW00013873,Athens,7,23,75.2,69.1,81
+USW00013873,Athens,8,0,73.4,68.6,85
+USW00013873,Athens,8,1,72.6,68.5,87
+USW00013873,Athens,8,2,71.9,68.4,89
+USW00013873,Athens,8,3,71.3,68.2,90
+USW00013873,Athens,8,4,70.9,68.1,91
+USW00013873,Athens,8,5,70.4,67.9,92
+USW00013873,Athens,8,6,70.1,67.8,92
+USW00013873,Athens,8,7,71.2,68.4,91
+USW00013873,Athens,8,8,74.2,69.1,84
+USW00013873,Athens,8,9,77.5,69.5,76
+USW00013873,Athens,8,10,80.5,69.5,69
+USW00013873,Athens,8,11,83.0,69.2,63
+USW00013873,Athens,8,12,84.9,68.7,58
+USW00013873,Athens,8,13,86.2,68.2,55
+USW00013873,Athens,8,14,87.0,67.9,53
+USW00013873,Athens,8,15,87.2,67.5,52
+USW00013873,Athens,8,16,86.8,67.5,53
+USW00013873,Athens,8,17,85.8,67.5,55
+USW00013873,Athens,8,18,83.9,67.8,59
+USW00013873,Athens,8,19,80.9,68.6,66
+USW00013873,Athens,8,20,77.9,68.7,74
+USW00013873,Athens,8,21,76.3,68.8,78
+USW00013873,Athens,8,22,75.1,68.7,81
+USW00013873,Athens,8,23,74.1,68.6,83
+USW00013873,Athens,9,0,68.1,63.0,84
+USW00013873,Athens,9,1,67.3,62.8,85
+USW00013873,Athens,9,2,66.6,62.6,87
+USW00013873,Athens,9,3,66.0,62.5,88
+USW00013873,Athens,9,4,65.5,62.3,89
+USW00013873,Athens,9,5,65.0,62.0,90
+USW00013873,Athens,9,6,64.7,61.9,91
+USW00013873,Athens,9,7,65.1,62.1,90
+USW00013873,Athens,9,8,68.2,63.3,84
+USW00013873,Athens,9,9,71.7,63.7,76
+USW00013873,Athens,9,10,75.1,63.8,68
+USW00013873,Athens,9,11,77.7,63.5,62
+USW00013873,Athens,9,12,79.7,63.0,57
+USW00013873,Athens,9,13,81.1,62.6,53
+USW00013873,Athens,9,14,81.9,62.2,51
+USW00013873,Athens,9,15,82.3,62.0,50
+USW00013873,Athens,9,16,81.9,61.9,51
+USW00013873,Athens,9,17,80.9,62.0,53
+USW00013873,Athens,9,18,78.4,62.7,59
+USW00013873,Athens,9,19,74.4,63.3,68
+USW00013873,Athens,9,20,72.1,63.4,74
+USW00013873,Athens,9,21,70.7,63.3,77
+USW00013873,Athens,9,22,69.6,63.1,80
+USW00013873,Athens,9,23,68.7,62.9,82
+USW00013873,Athens,10,0,58.1,52.7,82
+USW00013873,Athens,10,1,57.3,52.5,84
+USW00013873,Athens,10,2,56.6,52.3,85
+USW00013873,Athens,10,3,55.9,52.0,87
+USW00013873,Athens,10,4,55.4,51.8,88
+USW00013873,Athens,10,5,54.8,51.5,89
+USW00013873,Athens,10,6,54.4,51.3,89
+USW00013873,Athens,10,7,54.2,51.2,90
+USW00013873,Athens,10,8,56.9,52.5,85
+USW00013873,Athens,10,9,60.8,53.3,76
+USW00013873,Athens,10,10,64.6,53.3,67
+USW00013873,Athens,10,11,67.8,53.1,59
+USW00013873,Athens,10,12,70.0,52.8,54
+USW00013873,Athens,10,13,71.6,52.4,51
+USW00013873,Athens,10,14,72.6,52.1,49
+USW00013873,Athens,10,15,72.9,52.0,48
+USW00013873,Athens,10,16,72.5,51.9,48
+USW00013873,Athens,10,17,70.9,52.2,52
+USW00013873,Athens,10,18,67.0,53.1,61
+USW00013873,Athens,10,19,63.8,53.2,69
+USW00013873,Athens,10,20,62.0,53.1,72
+USW00013873,Athens,10,21,60.7,52.8,75
+USW00013873,Athens,10,22,59.6,52.7,78
+USW00013873,Athens,10,23,58.6,52.5,80
+USW00013873,Athens,11,0,48.8,41.4,75
+USW00013873,Athens,11,1,48.0,41.3,77
+USW00013873,Athens,11,2,47.2,41.1,79
+USW00013873,Athens,11,3,46.6,41.0,81
+USW00013873,Athens,11,4,45.9,40.7,82
+USW00013873,Athens,11,5,45.4,40.5,83
+USW00013873,Athens,11,6,45.0,40.3,84
+USW00013873,Athens,11,7,44.5,40.0,84
+USW00013873,Athens,11,8,45.6,40.7,83
+USW00013873,Athens,11,9,49.7,41.9,75
+USW00013873,Athens,11,10,53.5,41.9,65
+USW00013873,Athens,11,11,56.9,41.9,57
+USW00013873,Athens,11,12,59.5,41.7,52
+USW00013873,Athens,11,13,61.3,41.4,48
+USW00013873,Athens,11,14,62.5,41.1,45
+USW00013873,Athens,11,15,62.9,40.8,44
+USW00013873,Athens,11,16,62.3,40.8,45
+USW00013873,Athens,11,17,60.3,41.1,49
+USW00013873,Athens,11,18,56.4,41.6,58
+USW00013873,Athens,11,19,54.1,41.7,63
+USW00013873,Athens,11,20,52.6,41.6,66
+USW00013873,Athens,11,21,51.4,41.4,69
+USW00013873,Athens,11,22,50.4,41.4,71
+USW00013873,Athens,11,23,49.4,41.2,73
+USW00013873,Athens,12,0,43.2,35.5,74
+USW00013873,Athens,12,1,42.5,35.4,76
+USW00013873,Athens,12,2,41.9,35.3,77
+USW00013873,Athens,12,3,41.3,35.2,79
+USW00013873,Athens,12,4,40.8,35.0,80
+USW00013873,Athens,12,5,40.4,34.8,80
+USW00013873,Athens,12,6,40.0,34.7,81
+USW00013873,Athens,12,7,39.7,34.6,82
+USW00013873,Athens,12,8,39.7,34.6,82
+USW00013873,Athens,12,9,42.4,35.6,77
+USW00013873,Athens,12,10,45.6,36.0,69
+USW00013873,Athens,12,11,48.7,36.0,62
+USW00013873,Athens,12,12,51.1,36.0,56
+USW00013873,Athens,12,13,52.8,35.8,52
+USW00013873,Athens,12,14,54.0,35.7,50
+USW00013873,Athens,12,15,54.5,35.5,48
+USW00013873,Athens,12,16,54.2,35.4,49
+USW00013873,Athens,12,17,52.5,35.5,52
+USW00013873,Athens,12,18,49.5,35.6,59
+USW00013873,Athens,12,19,47.7,35.7,63
+USW00013873,Athens,12,20,46.5,35.6,66
+USW00013873,Athens,12,21,45.4,35.6,68
+USW00013873,Athens,12,22,44.6,35.5,70
+USW00013873,Athens,12,23,43.8,35.4,72
+USW00093801,Rome,1,0,38.6,30.5,72
+USW00093801,Rome,1,1,38.0,30.4,74
+USW00093801,Rome,1,2,37.4,30.0,74
+USW00093801,Rome,1,3,36.9,29.8,75
+USW00093801,Rome,1,4,36.5,29.7,76
+USW00093801,Rome,1,5,36.2,29.5,77
+USW00093801,Rome,1,6,35.9,29.4,77
+USW00093801,Rome,1,7,35.6,29.3,77
+USW00093801,Rome,1,8,35.2,29.1,78
+USW00093801,Rome,1,9,37.2,30.1,75
+USW00093801,Rome,1,10,40.3,31.0,69
+USW00093801,Rome,1,11,43.3,31.4,63
+USW00093801,Rome,1,12,45.8,31.5,57
+USW00093801,Rome,1,13,48.1,31.8,53
+USW00093801,Rome,1,14,49.6,31.6,50
+USW00093801,Rome,1,15,50.5,31.4,48
+USW00093801,Rome,1,16,50.7,31.1,47
+USW00093801,Rome,1,17,50.0,30.9,48
+USW00093801,Rome,1,18,47.4,30.9,53
+USW00093801,Rome,1,19,44.8,31.5,60
+USW00093801,Rome,1,20,42.9,31.4,64
+USW00093801,Rome,1,21,41.4,31.3,67
+USW00093801,Rome,1,22,40.3,31.1,69
+USW00093801,Rome,1,23,39.5,30.9,71
+USW00093801,Rome,2,0,42.1,33.2,71
+USW00093801,Rome,2,1,41.3,33.1,72
+USW00093801,Rome,2,2,40.7,33.0,74
+USW00093801,Rome,2,3,40.1,32.7,75
+USW00093801,Rome,2,4,39.5,32.4,75
+USW00093801,Rome,2,5,38.9,32.2,77
+USW00093801,Rome,2,6,38.5,31.9,77
+USW00093801,Rome,2,7,38.2,31.9,78
+USW00093801,Rome,2,8,38.1,31.8,78
+USW00093801,Rome,2,9,40.7,33.0,74
+USW00093801,Rome,2,10,44.0,33.6,67
+USW00093801,Rome,2,11,47.2,33.9,60
+USW00093801,Rome,2,12,49.7,33.8,54
+USW00093801,Rome,2,13,51.9,34.1,50
+USW00093801,Rome,2,14,53.4,33.8,47
+USW00093801,Rome,2,15,54.6,33.6,45
+USW00093801,Rome,2,16,55.1,33.3,44
+USW00093801,Rome,2,17,54.7,33.2,44
+USW00093801,Rome,2,18,53.0,33.2,47
+USW00093801,Rome,2,19,49.8,33.7,54
+USW00093801,Rome,2,20,47.5,34.0,59
+USW00093801,Rome,2,21,45.7,33.9,63
+USW00093801,Rome,2,22,44.3,33.8,66
+USW00093801,Rome,2,23,43.0,33.6,69
+USW00093801,Rome,3,0,48.5,39.2,70
+USW00093801,Rome,3,1,47.5,39.0,72
+USW00093801,Rome,3,2,46.6,38.7,74
+USW00093801,Rome,3,3,45.8,38.3,75
+USW00093801,Rome,3,4,45.2,38.1,76
+USW00093801,Rome,3,5,44.5,37.7,77
+USW00093801,Rome,3,6,44.0,37.5,77
+USW00093801,Rome,3,7,43.8,37.6,78
+USW00093801,Rome,3,8,45.6,38.5,76
+USW00093801,Rome,3,9,49.3,39.5,69
+USW00093801,Rome,3,10,52.9,39.7,61
+USW00093801,Rome,3,11,56.1,39.6,54
+USW00093801,Rome,3,12,58.6,39.5,49
+USW00093801,Rome,3,13,60.6,39.5,46
+USW00093801,Rome,3,14,62.1,39.2,43
+USW00093801,Rome,3,15,63.3,39.0,41
+USW00093801,Rome,3,16,63.6,38.6,40
+USW00093801,Rome,3,17,63.4,38.5,40
+USW00093801,Rome,3,18,62.0,38.4,42
+USW00093801,Rome,3,19,58.8,38.9,48
+USW00093801,Rome,3,20,55.5,39.5,55
+USW00093801,Rome,3,21,53.3,39.8,60
+USW00093801,Rome,3,22,51.6,39.9,64
+USW00093801,Rome,3,23,50.0,39.6,67
+USW00093801,Rome,4,0,55.6,47.9,75
+USW00093801,Rome,4,1,54.5,47.5,77
+USW00093801,Rome,4,2,53.7,47.2,79
+USW00093801,Rome,4,3,52.8,46.8,80
+USW00093801,Rome,4,4,52.1,46.3,81
+USW00093801,Rome,4,5,51.4,46.1,82
+USW00093801,Rome,4,6,50.9,45.8,83
+USW00093801,Rome,4,7,51.7,46.4,82
+USW00093801,Rome,4,8,55.3,48.0,76
+USW00093801,Rome,4,9,59.2,48.6,68
+USW00093801,Rome,4,10,62.9,48.6,59
+USW00093801,Rome,4,11,66.0,48.4,53
+USW00093801,Rome,4,12,68.4,47.9,48
+USW00093801,Rome,4,13,69.9,47.4,45
+USW00093801,Rome,4,14,71.4,47.2,42
+USW00093801,Rome,4,15,72.3,46.9,40
+USW00093801,Rome,4,16,72.5,46.5,40
+USW00093801,Rome,4,17,72.1,46.3,40
+USW00093801,Rome,4,18,70.8,46.4,42
+USW00093801,Rome,4,19,67.6,47.3,48
+USW00093801,Rome,4,20,63.4,48.0,57
+USW00093801,Rome,4,21,60.7,48.7,65
+USW00093801,Rome,4,22,58.7,48.7,70
+USW00093801,Rome,4,23,57.1,48.5,73
+USW00093801,Rome,5,0,62.9,57.6,83
+USW00093801,Rome,5,1,61.9,57.2,84
+USW00093801,Rome,5,2,61.0,56.6,85
+USW00093801,Rome,5,3,60.4,56.2,86
+USW00093801,Rome,5,4,59.7,55.8,87
+USW00093801,Rome,5,5,59.2,55.5,87
+USW00093801,Rome,5,6,58.8,55.2,88
+USW00093801,Rome,5,7,61.2,56.6,85
+USW00093801,Rome,5,8,64.7,57.9,78
+USW00093801,Rome,5,9,68.5,58.5,70
+USW00093801,Rome,5,10,71.9,58.6,63
+USW00093801,Rome,5,11,74.7,58.3,57
+USW00093801,Rome,5,12,76.6,57.9,52
+USW00093801,Rome,5,13,78.0,57.6,50
+USW00093801,Rome,5,14,79.1,57.3,47
+USW00093801,Rome,5,15,79.7,57.1,46
+USW00093801,Rome,5,16,79.7,56.9,46
+USW00093801,Rome,5,17,79.0,56.8,47
+USW00093801,Rome,5,18,77.7,57.1,49
+USW00093801,Rome,5,19,75.1,58.3,56
+USW00093801,Rome,5,20,70.6,59.0,67
+USW00093801,Rome,5,21,67.8,59.2,74
+USW00093801,Rome,5,22,66.0,58.9,78
+USW00093801,Rome,5,23,64.5,58.5,81
+USW00093801,Rome,6,0,70.4,65.4,84
+USW00093801,Rome,6,1,69.4,65.1,86
+USW00093801,Rome,6,2,68.6,64.6,87
+USW00093801,Rome,6,3,67.9,64.4,88
+USW00093801,Rome,6,4,67.4,64.1,89
+USW00093801,Rome,6,5,67.0,63.8,89
+USW00093801,Rome,6,6,66.8,63.7,90
+USW00093801,Rome,6,7,69.1,64.8,86
+USW00093801,Rome,6,8,72.3,65.8,80
+USW00093801,Rome,6,9,75.8,66.1,72
+USW00093801,Rome,6,10,79.0,66.3,65
+USW00093801,Rome,6,11,81.6,66.2,60
+USW00093801,Rome,6,12,83.5,65.7,55
+USW00093801,Rome,6,13,84.7,65.2,52
+USW00093801,Rome,6,14,85.5,64.8,50
+USW00093801,Rome,6,15,85.8,64.5,49
+USW00093801,Rome,6,16,85.4,64.5,50
+USW00093801,Rome,6,17,84.7,64.5,51
+USW00093801,Rome,6,18,83.4,64.7,53
+USW00093801,Rome,6,19,81.4,65.5,59
+USW00093801,Rome,6,20,77.4,66.3,69
+USW00093801,Rome,6,21,74.6,66.3,75
+USW00093801,Rome,6,22,72.9,66.3,80
+USW00093801,Rome,6,23,71.6,66.0,83
+USW00093801,Rome,7,0,73.6,69.1,86
+USW00093801,Rome,7,1,72.8,68.8,87
+USW00093801,Rome,7,2,72.1,68.5,88
+USW00093801,Rome,7,3,71.4,68.1,89
+USW00093801,Rome,7,4,70.9,67.8,90
+USW00093801,Rome,7,5,70.5,67.6,91
+USW00093801,Rome,7,6,70.2,67.5,91
+USW00093801,Rome,7,7,71.9,68.3,88
+USW00093801,Rome,7,8,75.0,69.2,82
+USW00093801,Rome,7,9,78.4,69.7,75
+USW00093801,Rome,7,10,81.5,69.9,68
+USW00093801,Rome,7,11,84.2,69.7,62
+USW00093801,Rome,7,12,86.1,69.2,57
+USW00093801,Rome,7,13,87.2,68.7,54
+USW00093801,Rome,7,14,88.0,68.3,52
+USW00093801,Rome,7,15,88.3,68.0,51
+USW00093801,Rome,7,16,88.0,67.8,51
+USW00093801,Rome,7,17,87.3,67.9,53
+USW00093801,Rome,7,18,86.0,68.2,55
+USW00093801,Rome,7,19,83.8,68.9,61
+USW00093801,Rome,7,20,79.9,69.5,71
+USW00093801,Rome,7,21,77.5,69.7,77
+USW00093801,Rome,7,22,75.9,69.7,81
+USW00093801,Rome,7,23,74.7,69.5,84
+USW00093801,Rome,8,0,73.0,68.2,85
+USW00093801,Rome,8,1,72.2,67.9,86
+USW00093801,Rome,8,2,71.4,67.5,88
+USW00093801,Rome,8,3,70.9,67.3,88
+USW00093801,Rome,8,4,70.3,66.9,89
+USW00093801,Rome,8,5,69.8,66.5,89
+USW00093801,Rome,8,6,69.5,66.4,90
+USW00093801,Rome,8,7,70.4,67.0,89
+USW00093801,Rome,8,8,73.5,67.9,83
+USW00093801,Rome,8,9,77.1,68.6,75
+USW00093801,Rome,8,10,80.5,68.8,68
+USW00093801,Rome,8,11,83.3,68.6,61
+USW00093801,Rome,8,12,85.5,68.2,56
+USW00093801,Rome,8,13,86.9,67.6,53
+USW00093801,Rome,8,14,87.8,67.1,50
+USW00093801,Rome,8,15,88.0,66.8,49
+USW00093801,Rome,8,16,87.9,66.6,49
+USW00093801,Rome,8,17,87.2,66.6,51
+USW00093801,Rome,8,18,85.9,67.0,53
+USW00093801,Rome,8,19,82.8,68.0,61
+USW00093801,Rome,8,20,78.9,68.4,70
+USW00093801,Rome,8,21,76.7,68.7,77
+USW00093801,Rome,8,22,75.2,68.7,80
+USW00093801,Rome,8,23,73.9,68.4,83
+USW00093801,Rome,9,0,67.3,62.0,83
+USW00093801,Rome,9,1,66.5,61.6,84
+USW00093801,Rome,9,2,65.6,61.2,86
+USW00093801,Rome,9,3,64.9,60.8,86
+USW00093801,Rome,9,4,64.4,60.4,87
+USW00093801,Rome,9,5,63.9,60.2,88
+USW00093801,Rome,9,6,63.4,59.9,88
+USW00093801,Rome,9,7,63.6,59.9,88
+USW00093801,Rome,9,8,67.0,61.5,83
+USW00093801,Rome,9,9,70.9,62.4,74
+USW00093801,Rome,9,10,75.0,62.7,66
+USW00093801,Rome,9,11,78.2,62.5,59
+USW00093801,Rome,9,12,80.6,62.0,53
+USW00093801,Rome,9,13,82.2,61.5,50
+USW00093801,Rome,9,14,83.3,61.0,47
+USW00093801,Rome,9,15,83.8,60.6,46
+USW00093801,Rome,9,16,83.5,60.4,46
+USW00093801,Rome,9,17,82.8,60.4,47
+USW00093801,Rome,9,18,80.7,61.1,51
+USW00093801,Rome,9,19,76.1,62.1,62
+USW00093801,Rome,9,20,72.9,62.5,70
+USW00093801,Rome,9,21,70.8,62.6,75
+USW00093801,Rome,9,22,69.3,62.4,79
+USW00093801,Rome,9,23,68.0,62.1,81
+USW00093801,Rome,10,0,56.4,50.8,82
+USW00093801,Rome,10,1,55.5,50.4,83
+USW00093801,Rome,10,2,54.8,50.0,84
+USW00093801,Rome,10,3,54.0,49.4,84
+USW00093801,Rome,10,4,53.5,49.1,85
+USW00093801,Rome,10,5,52.9,48.6,85
+USW00093801,Rome,10,6,52.5,48.4,86
+USW00093801,Rome,10,7,52.1,48.0,86
+USW00093801,Rome,10,8,54.7,49.7,83
+USW00093801,Rome,10,9,58.8,51.4,76
+USW00093801,Rome,10,10,63.1,51.8,67
+USW00093801,Rome,10,11,66.8,51.8,58
+USW00093801,Rome,10,12,69.7,51.4,52
+USW00093801,Rome,10,13,71.8,51.0,48
+USW00093801,Rome,10,14,72.9,50.7,46
+USW00093801,Rome,10,15,73.5,50.3,44
+USW00093801,Rome,10,16,73.4,50.2,44
+USW00093801,Rome,10,17,72.3,50.5,46
+USW00093801,Rome,10,18,68.3,51.6,55
+USW00093801,Rome,10,19,64.1,52.3,66
+USW00093801,Rome,10,20,61.5,52.3,72
+USW00093801,Rome,10,21,59.7,52.1,76
+USW00093801,Rome,10,22,58.2,51.6,79
+USW00093801,Rome,10,23,57.0,51.0,80
+USW00093801,Rome,11,0,46.1,39.4,77
+USW00093801,Rome,11,1,45.6,39.3,79
+USW00093801,Rome,11,2,44.7,38.8,80
+USW00093801,Rome,11,3,44.0,38.4,81
+USW00093801,Rome,11,4,43.4,38.1,81
+USW00093801,Rome,11,5,42.9,37.6,82
+USW00093801,Rome,11,6,42.5,37.4,82
+USW00093801,Rome,11,7,42.2,37.3,83
+USW00093801,Rome,11,8,42.9,37.7,82
+USW00093801,Rome,11,9,46.8,39.6,76
+USW00093801,Rome,11,10,50.9,40.4,67
+USW00093801,Rome,11,11,54.7,40.5,59
+USW00093801,Rome,11,12,57.9,40.4,52
+USW00093801,Rome,11,13,60.3,40.4,48
+USW00093801,Rome,11,14,61.5,39.9,45
+USW00093801,Rome,11,15,62.2,39.8,44
+USW00093801,Rome,11,16,62.0,39.6,44
+USW00093801,Rome,11,17,60.4,39.9,47
+USW00093801,Rome,11,18,56.0,40.3,55
+USW00093801,Rome,11,19,53.2,41.1,63
+USW00093801,Rome,11,20,50.9,40.8,68
+USW00093801,Rome,11,21,49.2,40.3,71
+USW00093801,Rome,11,22,48.0,40.0,74
+USW00093801,Rome,11,23,46.9,39.7,76
+USW00093801,Rome,12,0,40.9,34.2,77
+USW00093801,Rome,12,1,40.3,33.9,78
+USW00093801,Rome,12,2,39.8,33.7,79
+USW00093801,Rome,12,3,39.4,33.4,79
+USW00093801,Rome,12,4,39.0,33.2,79
+USW00093801,Rome,12,5,38.7,32.9,80
+USW00093801,Rome,12,6,38.5,32.9,80
+USW00093801,Rome,12,7,38.1,32.6,81
+USW00093801,Rome,12,8,38.1,32.6,80
+USW00093801,Rome,12,9,40.3,33.9,78
+USW00093801,Rome,12,10,43.3,34.8,72
+USW00093801,Rome,12,11,46.3,35.1,65
+USW00093801,Rome,12,12,48.9,35.1,59
+USW00093801,Rome,12,13,50.9,35.2,55
+USW00093801,Rome,12,14,52.2,35.2,52
+USW00093801,Rome,12,15,53.0,35.0,50
+USW00093801,Rome,12,16,52.9,34.8,50
+USW00093801,Rome,12,17,51.7,35.1,53
+USW00093801,Rome,12,18,48.5,35.1,60
+USW00093801,Rome,12,19,46.3,35.5,66
+USW00093801,Rome,12,20,44.6,35.3,70
+USW00093801,Rome,12,21,43.4,35.0,72
+USW00093801,Rome,12,22,42.4,34.7,74
+USW00093801,Rome,12,23,41.5,34.4,76
+USW00003820,Augusta,1,0,42.4,35.2,75
+USW00003820,Augusta,1,1,41.6,35.0,77
+USW00003820,Augusta,1,2,41.0,34.7,78
+USW00003820,Augusta,1,3,40.5,34.6,79
+USW00003820,Augusta,1,4,39.9,34.4,80
+USW00003820,Augusta,1,5,39.4,34.1,81
+USW00003820,Augusta,1,6,39.1,33.9,82
+USW00003820,Augusta,1,7,38.8,33.7,82
+USW00003820,Augusta,1,8,38.8,33.7,82
+USW00003820,Augusta,1,9,42.5,35.6,77
+USW00003820,Augusta,1,10,46.0,35.8,67
+USW00003820,Augusta,1,11,49.6,35.5,58
+USW00003820,Augusta,1,12,52.6,35.2,51
+USW00003820,Augusta,1,13,54.8,34.9,47
+USW00003820,Augusta,1,14,56.2,34.6,44
+USW00003820,Augusta,1,15,57.1,34.5,43
+USW00003820,Augusta,1,16,56.9,34.4,43
+USW00003820,Augusta,1,17,55.6,34.5,45
+USW00003820,Augusta,1,18,51.7,35.4,54
+USW00003820,Augusta,1,19,48.1,36.4,64
+USW00003820,Augusta,1,20,45.7,35.8,68
+USW00003820,Augusta,1,21,45.0,35.9,70
+USW00003820,Augusta,1,22,44.1,35.6,72
+USW00003820,Augusta,1,23,43.3,35.4,74
+USW00003820,Augusta,2,0,45.4,37.8,75
+USW00003820,Augusta,2,1,44.4,37.6,77
+USW00003820,Augusta,2,2,43.7,37.4,78
+USW00003820,Augusta,2,3,42.9,37.2,80
+USW00003820,Augusta,2,4,42.3,36.9,81
+USW00003820,Augusta,2,5,41.8,36.7,82
+USW00003820,Augusta,2,6,41.4,36.6,83
+USW00003820,Augusta,2,7,41.1,36.4,83
+USW00003820,Augusta,2,8,42.1,37.2,83
+USW00003820,Augusta,2,9,46.3,38.6,74
+USW00003820,Augusta,2,10,50.0,38.4,64
+USW00003820,Augusta,2,11,53.6,38.0,55
+USW00003820,Augusta,2,12,56.3,37.5,49
+USW00003820,Augusta,2,13,58.3,37.2,45
+USW00003820,Augusta,2,14,59.7,37.0,43
+USW00003820,Augusta,2,15,60.5,36.9,41
+USW00003820,Augusta,2,16,60.6,36.8,41
+USW00003820,Augusta,2,17,59.8,36.7,42
+USW00003820,Augusta,2,18,57.1,37.2,47
+USW00003820,Augusta,2,19,52.6,38.6,59
+USW00003820,Augusta,2,20,49.0,37.9,65
+USW00003820,Augusta,2,21,48.4,38.7,69
+USW00003820,Augusta,2,22,47.5,38.5,71
+USW00003820,Augusta,2,23,46.7,38.2,72
+USW00003820,Augusta,3,0,51.6,43.3,73
+USW00003820,Augusta,3,1,50.4,43.1,76
+USW00003820,Augusta,3,2,49.3,42.9,78
+USW00003820,Augusta,3,3,48.3,42.6,80
+USW00003820,Augusta,3,4,47.7,42.4,82
+USW00003820,Augusta,3,5,47.0,42.0,83
+USW00003820,Augusta,3,6,46.5,41.8,84
+USW00003820,Augusta,3,7,46.3,41.8,84
+USW00003820,Augusta,3,8,50.0,43.8,79
+USW00003820,Augusta,3,9,54.2,44.1,68
+USW00003820,Augusta,3,10,58.3,43.6,58
+USW00003820,Augusta,3,11,61.6,43.1,51
+USW00003820,Augusta,3,12,63.9,42.6,46
+USW00003820,Augusta,3,13,65.8,42.2,42
+USW00003820,Augusta,3,14,67.1,41.9,40
+USW00003820,Augusta,3,15,67.9,41.7,39
+USW00003820,Augusta,3,16,68.1,41.5,38
+USW00003820,Augusta,3,17,67.5,41.3,39
+USW00003820,Augusta,3,18,65.4,41.7,42
+USW00003820,Augusta,3,19,60.8,43.1,52
+USW00003820,Augusta,3,20,56.8,44.1,62
+USW00003820,Augusta,3,21,55.4,44.1,66
+USW00003820,Augusta,3,22,54.2,43.9,68
+USW00003820,Augusta,3,23,53.0,43.7,71
+USW00003820,Augusta,4,0,58.1,51.4,78
+USW00003820,Augusta,4,1,56.9,51.2,81
+USW00003820,Augusta,4,2,55.7,50.7,83
+USW00003820,Augusta,4,3,54.8,50.4,85
+USW00003820,Augusta,4,4,53.9,50.0,87
+USW00003820,Augusta,4,5,53.1,49.6,88
+USW00003820,Augusta,4,6,52.5,49.4,89
+USW00003820,Augusta,4,7,54.6,51.0,87
+USW00003820,Augusta,4,8,59.2,52.5,78
+USW00003820,Augusta,4,9,63.7,52.5,67
+USW00003820,Augusta,4,10,67.6,52.0,57
+USW00003820,Augusta,4,11,70.5,51.4,51
+USW00003820,Augusta,4,12,72.5,50.8,46
+USW00003820,Augusta,4,13,74.0,50.4,43
+USW00003820,Augusta,4,14,75.1,50.0,41
+USW00003820,Augusta,4,15,75.7,49.7,40
+USW00003820,Augusta,4,16,75.6,49.4,40
+USW00003820,Augusta,4,17,74.8,49.4,41
+USW00003820,Augusta,4,18,73.0,49.8,44
+USW00003820,Augusta,4,19,68.3,51.7,55
+USW00003820,Augusta,4,20,63.5,52.4,67
+USW00003820,Augusta,4,21,61.8,52.4,71
+USW00003820,Augusta,4,22,60.6,52.2,74
+USW00003820,Augusta,4,23,59.5,52.0,76
+USW00003820,Augusta,5,0,65.0,59.7,83
+USW00003820,Augusta,5,1,63.9,59.3,85
+USW00003820,Augusta,5,2,63.0,59.0,87
+USW00003820,Augusta,5,3,62.0,58.6,88
+USW00003820,Augusta,5,4,61.4,58.3,90
+USW00003820,Augusta,5,5,60.7,57.9,90
+USW00003820,Augusta,5,6,60.7,58.0,91
+USW00003820,Augusta,5,7,64.4,60.2,86
+USW00003820,Augusta,5,8,68.5,60.9,77
+USW00003820,Augusta,5,9,72.6,61.0,67
+USW00003820,Augusta,5,10,76.0,60.7,59
+USW00003820,Augusta,5,11,78.4,60.0,53
+USW00003820,Augusta,5,12,80.3,59.5,49
+USW00003820,Augusta,5,13,81.7,59.0,46
+USW00003820,Augusta,5,14,82.4,58.6,44
+USW00003820,Augusta,5,15,82.8,58.4,44
+USW00003820,Augusta,5,16,82.6,58.2,44
+USW00003820,Augusta,5,17,81.7,58.3,45
+USW00003820,Augusta,5,18,80.0,58.8,48
+USW00003820,Augusta,5,19,76.2,60.4,58
+USW00003820,Augusta,5,20,71.1,60.7,70
+USW00003820,Augusta,5,21,69.0,60.8,75
+USW00003820,Augusta,5,22,67.5,60.5,78
+USW00003820,Augusta,5,23,66.4,60.2,81
+USW00003820,Augusta,6,0,71.9,67.7,87
+USW00003820,Augusta,6,1,71.0,67.5,88
+USW00003820,Augusta,6,2,70.2,67.1,90
+USW00003820,Augusta,6,3,69.5,66.8,91
+USW00003820,Augusta,6,4,68.9,66.5,92
+USW00003820,Augusta,6,5,68.5,66.3,93
+USW00003820,Augusta,6,6,68.7,66.5,93
+USW00003820,Augusta,6,7,72.0,68.1,88
+USW00003820,Augusta,6,8,75.5,68.6,79
+USW00003820,Augusta,6,9,79.1,68.6,70
+USW00003820,Augusta,6,10,82.1,68.3,63
+USW00003820,Augusta,6,11,84.4,67.9,58
+USW00003820,Augusta,6,12,86.1,67.3,54
+USW00003820,Augusta,6,13,87.2,66.9,51
+USW00003820,Augusta,6,14,87.8,66.6,50
+USW00003820,Augusta,6,15,87.7,66.4,49
+USW00003820,Augusta,6,16,87.3,66.3,50
+USW00003820,Augusta,6,17,86.4,66.4,51
+USW00003820,Augusta,6,18,84.7,66.9,55
+USW00003820,Augusta,6,19,81.7,68.2,64
+USW00003820,Augusta,6,20,77.2,68.5,75
+USW00003820,Augusta,6,21,75.3,68.6,80
+USW00003820,Augusta,6,22,74.1,68.2,82
+USW00003820,Augusta,6,23,73.0,68.1,84
+USW00003820,Augusta,7,0,74.8,70.9,88
+USW00003820,Augusta,7,1,74.0,70.7,89
+USW00003820,Augusta,7,2,73.3,70.4,91
+USW00003820,Augusta,7,3,72.7,70.2,92
+USW00003820,Augusta,7,4,72.2,70.0,93
+USW00003820,Augusta,7,5,71.8,69.9,93
+USW00003820,Augusta,7,6,71.8,69.9,94
+USW00003820,Augusta,7,7,74.6,71.2,89
+USW00003820,Augusta,7,8,78.0,71.7,81
+USW00003820,Augusta,7,9,81.6,71.9,73
+USW00003820,Augusta,7,10,84.7,71.8,65
+USW00003820,Augusta,7,11,87.1,71.4,60
+USW00003820,Augusta,7,12,88.9,70.8,55
+USW00003820,Augusta,7,13,89.9,70.2,53
+USW00003820,Augusta,7,14,90.3,69.9,51
+USW00003820,Augusta,7,15,90.1,69.7,51
+USW00003820,Augusta,7,16,89.6,69.5,52
+USW00003820,Augusta,7,17,88.4,69.6,54
+USW00003820,Augusta,7,18,86.5,70.1,58
+USW00003820,Augusta,7,19,83.6,71.1,66
+USW00003820,Augusta,7,20,79.6,71.5,76
+USW00003820,Augusta,7,21,77.8,71.5,81
+USW00003820,Augusta,7,22,76.6,71.3,84
+USW00003820,Augusta,7,23,75.7,71.1,86
+USW00003820,Augusta,8,0,73.9,70.9,90
+USW00003820,Augusta,8,1,73.2,70.6,91
+USW00003820,Augusta,8,2,72.6,70.3,92
+USW00003820,Augusta,8,3,72.2,70.0,93
+USW00003820,Augusta,8,4,71.7,69.8,94
+USW00003820,Augusta,8,5,71.4,69.6,94
+USW00003820,Augusta,8,6,71.2,69.5,94
+USW00003820,Augusta,8,7,73.0,70.7,92
+USW00003820,Augusta,8,8,76.1,71.4,85
+USW00003820,Augusta,8,9,79.7,71.7,77
+USW00003820,Augusta,8,10,82.9,71.6,69
+USW00003820,Augusta,8,11,85.4,71.1,62
+USW00003820,Augusta,8,12,87.3,70.5,58
+USW00003820,Augusta,8,13,88.5,70.0,54
+USW00003820,Augusta,8,14,89.1,69.7,53
+USW00003820,Augusta,8,15,89.1,69.4,52
+USW00003820,Augusta,8,16,88.6,69.3,53
+USW00003820,Augusta,8,17,87.3,69.4,55
+USW00003820,Augusta,8,18,85.3,70.2,61
+USW00003820,Augusta,8,19,81.3,71.5,72
+USW00003820,Augusta,8,20,77.5,71.5,82
+USW00003820,Augusta,8,21,76.3,71.5,85
+USW00003820,Augusta,8,22,75.4,71.1,87
+USW00003820,Augusta,8,23,74.6,71.0,88
+USW00003820,Augusta,9,0,68.7,65.5,90
+USW00003820,Augusta,9,1,67.9,65.1,91
+USW00003820,Augusta,9,2,67.3,64.7,91
+USW00003820,Augusta,9,3,66.7,64.3,92
+USW00003820,Augusta,9,4,66.3,64.0,92
+USW00003820,Augusta,9,5,66.0,63.8,92
+USW00003820,Augusta,9,6,65.7,63.5,93
+USW00003820,Augusta,9,7,66.7,64.2,92
+USW00003820,Augusta,9,8,70.4,65.8,85
+USW00003820,Augusta,9,9,74.3,66.1,76
+USW00003820,Augusta,9,10,77.9,66.0,67
+USW00003820,Augusta,9,11,80.8,65.4,60
+USW00003820,Augusta,9,12,82.8,64.9,55
+USW00003820,Augusta,9,13,84.1,64.4,52
+USW00003820,Augusta,9,14,84.8,64.0,50
+USW00003820,Augusta,9,15,85.0,63.8,49
+USW00003820,Augusta,9,16,84.5,63.8,50
+USW00003820,Augusta,9,17,83.2,64.2,53
+USW00003820,Augusta,9,18,79.9,65.8,62
+USW00003820,Augusta,9,19,74.8,66.8,76
+USW00003820,Augusta,9,20,72.0,66.3,82
+USW00003820,Augusta,9,21,71.0,66.4,85
+USW00003820,Augusta,9,22,70.0,66.0,87
+USW00003820,Augusta,9,23,69.2,65.6,88
+USW00003820,Augusta,10,0,58.3,55.0,89
+USW00003820,Augusta,10,1,57.6,54.5,90
+USW00003820,Augusta,10,2,57.0,54.1,90
+USW00003820,Augusta,10,3,56.4,53.7,91
+USW00003820,Augusta,10,4,55.9,53.4,91
+USW00003820,Augusta,10,5,55.6,53.0,91
+USW00003820,Augusta,10,6,55.3,52.9,92
+USW00003820,Augusta,10,7,55.3,52.8,91
+USW00003820,Augusta,10,8,59.4,55.4,87
+USW00003820,Augusta,10,9,63.6,56.2,77
+USW00003820,Augusta,10,10,68.0,56.1,66
+USW00003820,Augusta,10,11,71.5,55.6,57
+USW00003820,Augusta,10,12,73.7,55.1,52
+USW00003820,Augusta,10,13,75.3,54.6,49
+USW00003820,Augusta,10,14,76.2,54.3,47
+USW00003820,Augusta,10,15,76.4,54.1,46
+USW00003820,Augusta,10,16,76.0,54.2,47
+USW00003820,Augusta,10,17,74.2,55.0,51
+USW00003820,Augusta,10,18,68.4,57.3,68
+USW00003820,Augusta,10,19,64.3,57.4,78
+USW00003820,Augusta,10,20,61.7,56.0,82
+USW00003820,Augusta,10,21,61.0,56.2,84
+USW00003820,Augusta,10,22,59.9,55.7,86
+USW00003820,Augusta,10,23,58.9,55.2,87
+USW00003820,Augusta,11,0,48.6,43.9,84
+USW00003820,Augusta,11,1,47.8,43.5,85
+USW00003820,Augusta,11,2,47.2,43.1,86
+USW00003820,Augusta,11,3,46.6,42.8,87
+USW00003820,Augusta,11,4,46.1,42.5,87
+USW00003820,Augusta,11,5,45.7,42.3,88
+USW00003820,Augusta,11,6,45.2,42.0,88
+USW00003820,Augusta,11,7,45.1,41.9,88
+USW00003820,Augusta,11,8,47.3,43.5,87
+USW00003820,Augusta,11,9,52.0,45.1,77
+USW00003820,Augusta,11,10,56.5,45.2,66
+USW00003820,Augusta,11,11,60.4,44.8,56
+USW00003820,Augusta,11,12,63.4,44.4,50
+USW00003820,Augusta,11,13,65.3,44.0,46
+USW00003820,Augusta,11,14,66.4,43.7,44
+USW00003820,Augusta,11,15,66.9,43.4,43
+USW00003820,Augusta,11,16,66.4,43.3,43
+USW00003820,Augusta,11,17,63.8,44.3,49
+USW00003820,Augusta,11,18,57.7,46.1,65
+USW00003820,Augusta,11,19,54.4,46.1,74
+USW00003820,Augusta,11,20,52.4,45.2,77
+USW00003820,Augusta,11,21,51.2,45.1,79
+USW00003820,Augusta,11,22,50.2,44.7,81
+USW00003820,Augusta,11,23,49.2,44.1,82
+USW00003820,Augusta,12,0,43.8,38.4,81
+USW00003820,Augusta,12,1,43.2,38.1,82
+USW00003820,Augusta,12,2,42.7,37.8,83
+USW00003820,Augusta,12,3,42.2,37.6,83
+USW00003820,Augusta,12,4,41.8,37.3,84
+USW00003820,Augusta,12,5,41.4,37.1,85
+USW00003820,Augusta,12,6,41.1,37.0,85
+USW00003820,Augusta,12,7,40.9,36.8,85
+USW00003820,Augusta,12,8,41.2,37.1,85
+USW00003820,Augusta,12,9,45.1,39.2,80
+USW00003820,Augusta,12,10,48.7,39.6,71
+USW00003820,Augusta,12,11,52.4,39.4,61
+USW00003820,Augusta,12,12,55.4,39.0,54
+USW00003820,Augusta,12,13,57.4,38.6,49
+USW00003820,Augusta,12,14,58.7,38.4,47
+USW00003820,Augusta,12,15,59.1,38.3,46
+USW00003820,Augusta,12,16,58.8,38.3,46
+USW00003820,Augusta,12,17,56.7,38.7,51
+USW00003820,Augusta,12,18,51.9,40.0,64
+USW00003820,Augusta,12,19,49.0,40.1,71
+USW00003820,Augusta,12,20,47.1,39.3,74
+USW00003820,Augusta,12,21,46.2,39.2,76
+USW00003820,Augusta,12,22,45.3,38.8,78
+USW00003820,Augusta,12,23,44.4,38.6,80
+USW00003813,Macon,1,0,43.4,36.2,76
+USW00003813,Macon,1,1,42.7,36.0,77
+USW00003813,Macon,1,2,42.1,35.9,79
+USW00003813,Macon,1,3,41.4,35.7,80
+USW00003813,Macon,1,4,40.9,35.4,81
+USW00003813,Macon,1,5,40.3,35.1,82
+USW00003813,Macon,1,6,39.8,34.8,82
+USW00003813,Macon,1,7,39.5,34.7,83
+USW00003813,Macon,1,8,39.4,34.7,83
+USW00003813,Macon,1,9,42.2,36.0,79
+USW00003813,Macon,1,10,45.7,36.6,70
+USW00003813,Macon,1,11,49.2,36.3,61
+USW00003813,Macon,1,12,52.1,36.2,55
+USW00003813,Macon,1,13,54.3,36.0,50
+USW00003813,Macon,1,14,55.8,35.8,47
+USW00003813,Macon,1,15,56.6,35.6,45
+USW00003813,Macon,1,16,56.7,35.5,45
+USW00003813,Macon,1,17,55.7,35.7,47
+USW00003813,Macon,1,18,53.0,35.9,52
+USW00003813,Macon,1,19,50.1,36.4,59
+USW00003813,Macon,1,20,48.0,36.7,65
+USW00003813,Macon,1,21,46.4,36.6,68
+USW00003813,Macon,1,22,45.2,36.4,71
+USW00003813,Macon,1,23,44.2,36.3,74
+USW00003813,Macon,2,0,46.9,39.0,74
+USW00003813,Macon,2,1,46.0,38.8,76
+USW00003813,Macon,2,2,45.1,38.7,78
+USW00003813,Macon,2,3,44.3,38.5,80
+USW00003813,Macon,2,4,43.6,38.3,81
+USW00003813,Macon,2,5,43.1,38.1,82
+USW00003813,Macon,2,6,42.6,37.9,83
+USW00003813,Macon,2,7,42.2,37.7,84
+USW00003813,Macon,2,8,42.7,38.1,84
+USW00003813,Macon,2,9,46.1,39.3,77
+USW00003813,Macon,2,10,49.7,39.3,67
+USW00003813,Macon,2,11,53.1,39.1,59
+USW00003813,Macon,2,12,55.7,38.9,53
+USW00003813,Macon,2,13,57.9,38.8,49
+USW00003813,Macon,2,14,59.4,38.6,46
+USW00003813,Macon,2,15,60.4,38.4,44
+USW00003813,Macon,2,16,60.6,38.2,43
+USW00003813,Macon,2,17,60.0,38.1,44
+USW00003813,Macon,2,18,57.9,38.4,48
+USW00003813,Macon,2,19,55.0,38.6,54
+USW00003813,Macon,2,20,52.4,39.1,60
+USW00003813,Macon,2,21,50.6,39.3,65
+USW00003813,Macon,2,22,49.2,39.4,69
+USW00003813,Macon,2,23,48.0,39.3,72
+USW00003813,Macon,3,0,52.8,44.3,73
+USW00003813,Macon,3,1,51.7,44.2,75
+USW00003813,Macon,3,2,50.8,44.0,77
+USW00003813,Macon,3,3,49.8,43.8,80
+USW00003813,Macon,3,4,48.8,43.4,81
+USW00003813,Macon,3,5,48.1,43.2,83
+USW00003813,Macon,3,6,47.5,43.0,84
+USW00003813,Macon,3,7,47.1,42.9,85
+USW00003813,Macon,3,8,49.8,44.4,82
+USW00003813,Macon,3,9,54.0,45.0,71
+USW00003813,Macon,3,10,57.9,44.7,61
+USW00003813,Macon,3,11,61.0,44.3,54
+USW00003813,Macon,3,12,63.5,43.9,49
+USW00003813,Macon,3,13,65.4,43.6,45
+USW00003813,Macon,3,14,66.8,43.4,43
+USW00003813,Macon,3,15,67.7,43.1,41
+USW00003813,Macon,3,16,67.9,42.8,40
+USW00003813,Macon,3,17,67.4,42.7,41
+USW00003813,Macon,3,18,65.8,42.8,43
+USW00003813,Macon,3,19,62.5,43.0,49
+USW00003813,Macon,3,20,59.3,44.0,57
+USW00003813,Macon,3,21,57.0,44.4,63
+USW00003813,Macon,3,22,55.5,44.5,67
+USW00003813,Macon,3,23,54.1,44.5,70
+USW00003813,Macon,4,0,58.6,51.9,78
+USW00003813,Macon,4,1,57.6,51.7,81
+USW00003813,Macon,4,2,56.6,51.4,83
+USW00003813,Macon,4,3,55.7,51.1,85
+USW00003813,Macon,4,4,54.7,50.8,87
+USW00003813,Macon,4,5,53.9,50.5,88
+USW00003813,Macon,4,6,53.3,50.2,89
+USW00003813,Macon,4,7,54.5,51.1,88
+USW00003813,Macon,4,8,58.8,52.6,80
+USW00003813,Macon,4,9,63.1,52.8,69
+USW00003813,Macon,4,10,66.8,52.3,60
+USW00003813,Macon,4,11,69.7,51.8,53
+USW00003813,Macon,4,12,71.8,51.4,49
+USW00003813,Macon,4,13,73.3,51.0,46
+USW00003813,Macon,4,14,74.5,50.6,43
+USW00003813,Macon,4,15,75.1,50.3,42
+USW00003813,Macon,4,16,75.2,50.1,41
+USW00003813,Macon,4,17,74.6,50.0,42
+USW00003813,Macon,4,18,73.0,50.4,45
+USW00003813,Macon,4,19,69.5,51.1,52
+USW00003813,Macon,4,20,65.5,52.3,62
+USW00003813,Macon,4,21,62.9,52.5,69
+USW00003813,Macon,4,22,61.1,52.5,73
+USW00003813,Macon,4,23,59.8,52.3,76
+USW00003813,Macon,5,0,65.7,59.9,82
+USW00003813,Macon,5,1,64.7,59.6,84
+USW00003813,Macon,5,2,63.8,59.4,85
+USW00003813,Macon,5,3,62.9,59.1,87
+USW00003813,Macon,5,4,62.1,58.7,89
+USW00003813,Macon,5,5,61.5,58.5,90
+USW00003813,Macon,5,6,61.1,58.4,91
+USW00003813,Macon,5,7,63.9,60.0,87
+USW00003813,Macon,5,8,68.1,60.9,78
+USW00003813,Macon,5,9,72.3,60.9,67
+USW00003813,Macon,5,10,75.6,60.4,59
+USW00003813,Macon,5,11,78.2,59.8,53
+USW00003813,Macon,5,12,80.1,59.1,49
+USW00003813,Macon,5,13,81.4,58.8,46
+USW00003813,Macon,5,14,82.3,58.4,44
+USW00003813,Macon,5,15,82.9,58.1,43
+USW00003813,Macon,5,16,82.7,57.9,43
+USW00003813,Macon,5,17,81.9,57.8,44
+USW00003813,Macon,5,18,80.4,58.2,47
+USW00003813,Macon,5,19,77.3,59.3,54
+USW00003813,Macon,5,20,73.0,60.4,65
+USW00003813,Macon,5,21,70.3,60.8,72
+USW00003813,Macon,5,22,68.4,60.7,77
+USW00003813,Macon,5,23,67.1,60.5,79
+USW00003813,Macon,6,0,72.5,67.5,84
+USW00003813,Macon,6,1,71.7,67.3,86
+USW00003813,Macon,6,2,70.9,67.2,88
+USW00003813,Macon,6,3,70.2,66.9,89
+USW00003813,Macon,6,4,69.6,66.8,91
+USW00003813,Macon,6,5,69.1,66.6,92
+USW00003813,Macon,6,6,69.0,66.6,92
+USW00003813,Macon,6,7,71.5,67.7,88
+USW00003813,Macon,6,8,75.0,68.3,80
+USW00003813,Macon,6,9,78.6,68.4,71
+USW00003813,Macon,6,10,81.5,68.1,64
+USW00003813,Macon,6,11,83.8,67.6,58
+USW00003813,Macon,6,12,85.7,67.0,54
+USW00003813,Macon,6,13,86.7,66.6,51
+USW00003813,Macon,6,14,87.4,66.1,49
+USW00003813,Macon,6,15,87.5,65.8,49
+USW00003813,Macon,6,16,87.1,65.7,49
+USW00003813,Macon,6,17,86.1,65.7,51
+USW00003813,Macon,6,18,84.5,66.1,54
+USW00003813,Macon,6,19,82.1,66.8,60
+USW00003813,Macon,6,20,78.6,67.7,69
+USW00003813,Macon,6,21,76.2,68.2,76
+USW00003813,Macon,6,22,74.7,68.1,80
+USW00003813,Macon,6,23,73.6,67.9,83
+USW00003813,Macon,7,0,75.4,70.9,86
+USW00003813,Macon,7,1,74.6,70.7,88
+USW00003813,Macon,7,2,73.9,70.5,89
+USW00003813,Macon,7,3,73.3,70.3,90
+USW00003813,Macon,7,4,72.7,70.1,92
+USW00003813,Macon,7,5,72.3,70.0,92
+USW00003813,Macon,7,6,72.0,69.9,93
+USW00003813,Macon,7,7,73.9,70.8,90
+USW00003813,Macon,7,8,77.2,71.4,82
+USW00003813,Macon,7,9,80.7,71.6,74
+USW00003813,Macon,7,10,83.8,71.4,66
+USW00003813,Macon,7,11,86.3,70.9,60
+USW00003813,Macon,7,12,88.1,70.4,56
+USW00003813,Macon,7,13,89.3,69.9,53
+USW00003813,Macon,7,14,89.8,69.4,51
+USW00003813,Macon,7,15,89.9,69.2,51
+USW00003813,Macon,7,16,89.2,69.0,51
+USW00003813,Macon,7,17,88.1,69.1,53
+USW00003813,Macon,7,18,86.4,69.6,57
+USW00003813,Macon,7,19,84.0,70.2,63
+USW00003813,Macon,7,20,80.7,70.9,72
+USW00003813,Macon,7,21,78.6,71.3,78
+USW00003813,Macon,7,22,77.3,71.2,81
+USW00003813,Macon,7,23,76.3,71.0,84
+USW00003813,Macon,8,0,74.5,70.7,88
+USW00003813,Macon,8,1,73.8,70.5,90
+USW00003813,Macon,8,2,73.1,70.2,91
+USW00003813,Macon,8,3,72.5,70.0,92
+USW00003813,Macon,8,4,72.0,69.8,93
+USW00003813,Macon,8,5,71.6,69.6,93
+USW00003813,Macon,8,6,71.3,69.4,94
+USW00003813,Macon,8,7,72.4,70.2,93
+USW00003813,Macon,8,8,75.6,71.0,86
+USW00003813,Macon,8,9,79.2,71.3,77
+USW00003813,Macon,8,10,82.3,71.2,69
+USW00003813,Macon,8,11,85.0,70.8,63
+USW00003813,Macon,8,12,86.9,70.2,58
+USW00003813,Macon,8,13,88.2,69.7,55
+USW00003813,Macon,8,14,88.8,69.4,53
+USW00003813,Macon,8,15,88.9,69.0,52
+USW00003813,Macon,8,16,88.3,68.9,53
+USW00003813,Macon,8,17,87.3,69.1,55
+USW00003813,Macon,8,18,85.5,69.6,59
+USW00003813,Macon,8,19,82.5,70.5,67
+USW00003813,Macon,8,20,79.2,71.1,76
+USW00003813,Macon,8,21,77.5,71.3,81
+USW00003813,Macon,8,22,76.2,71.1,84
+USW00003813,Macon,8,23,75.3,70.9,86
+USW00003813,Macon,9,0,69.3,65.6,88
+USW00003813,Macon,9,1,68.6,65.2,89
+USW00003813,Macon,9,2,67.9,64.9,90
+USW00003813,Macon,9,3,67.2,64.6,91
+USW00003813,Macon,9,4,66.6,64.2,92
+USW00003813,Macon,9,5,66.2,63.9,92
+USW00003813,Macon,9,6,65.8,63.7,93
+USW00003813,Macon,9,7,66.4,64.0,92
+USW00003813,Macon,9,8,69.9,65.6,86
+USW00003813,Macon,9,9,74.0,66.1,76
+USW00003813,Macon,9,10,77.8,66.0,67
+USW00003813,Macon,9,11,80.5,65.5,60
+USW00003813,Macon,9,12,82.5,64.8,55
+USW00003813,Macon,9,13,83.8,64.4,52
+USW00003813,Macon,9,14,84.7,64.1,50
+USW00003813,Macon,9,15,85.0,63.8,49
+USW00003813,Macon,9,16,84.6,63.8,50
+USW00003813,Macon,9,17,83.5,64.0,52
+USW00003813,Macon,9,18,81.0,64.7,58
+USW00003813,Macon,9,19,76.7,65.8,69
+USW00003813,Macon,9,20,73.9,66.4,78
+USW00003813,Macon,9,21,72.1,66.4,82
+USW00003813,Macon,9,22,70.9,66.1,85
+USW00003813,Macon,9,23,69.9,65.7,86
+USW00003813,Macon,10,0,59.1,55.4,87
+USW00003813,Macon,10,1,58.3,54.9,89
+USW00003813,Macon,10,2,57.6,54.5,89
+USW00003813,Macon,10,3,56.9,54.0,90
+USW00003813,Macon,10,4,56.3,53.7,91
+USW00003813,Macon,10,5,55.8,53.3,91
+USW00003813,Macon,10,6,55.4,53.0,92
+USW00003813,Macon,10,7,55.3,52.9,92
+USW00003813,Macon,10,8,58.5,54.9,88
+USW00003813,Macon,10,9,63.2,56.2,78
+USW00003813,Macon,10,10,67.7,56.1,66
+USW00003813,Macon,10,11,71.2,55.5,58
+USW00003813,Macon,10,12,73.5,55.0,52
+USW00003813,Macon,10,13,75.1,54.7,49
+USW00003813,Macon,10,14,76.1,54.3,47
+USW00003813,Macon,10,15,76.5,54.1,46
+USW00003813,Macon,10,16,76.2,54.0,46
+USW00003813,Macon,10,17,74.7,54.3,49
+USW00003813,Macon,10,18,70.4,55.7,60
+USW00003813,Macon,10,19,66.1,56.8,72
+USW00003813,Macon,10,20,63.6,56.9,79
+USW00003813,Macon,10,21,62.1,56.6,82
+USW00003813,Macon,10,22,60.7,56.1,85
+USW00003813,Macon,10,23,59.7,55.6,86
+USW00003813,Macon,11,0,49.6,44.6,83
+USW00003813,Macon,11,1,48.8,44.2,84
+USW00003813,Macon,11,2,48.0,43.8,85
+USW00003813,Macon,11,3,47.3,43.5,86
+USW00003813,Macon,11,4,46.7,43.1,87
+USW00003813,Macon,11,5,46.2,42.8,88
+USW00003813,Macon,11,6,45.8,42.4,88
+USW00003813,Macon,11,7,45.5,42.2,88
+USW00003813,Macon,11,8,47.1,43.3,87
+USW00003813,Macon,11,9,51.7,45.0,78
+USW00003813,Macon,11,10,56.3,45.4,67
+USW00003813,Macon,11,11,60.2,45.1,57
+USW00003813,Macon,11,12,63.1,44.6,51
+USW00003813,Macon,11,13,65.0,44.2,47
+USW00003813,Macon,11,14,66.3,44.0,44
+USW00003813,Macon,11,15,66.8,43.7,43
+USW00003813,Macon,11,16,66.4,43.7,44
+USW00003813,Macon,11,17,64.6,44.1,47
+USW00003813,Macon,11,18,60.0,45.2,58
+USW00003813,Macon,11,19,56.5,45.9,68
+USW00003813,Macon,11,20,54.3,46.0,73
+USW00003813,Macon,11,21,52.8,45.7,77
+USW00003813,Macon,11,22,51.5,45.3,79
+USW00003813,Macon,11,23,50.4,44.9,81
+USW00003813,Macon,12,0,44.9,39.4,81
+USW00003813,Macon,12,1,44.3,39.1,82
+USW00003813,Macon,12,2,43.6,38.8,83
+USW00003813,Macon,12,3,43.1,38.6,84
+USW00003813,Macon,12,4,42.6,38.3,85
+USW00003813,Macon,12,5,42.1,38.1,85
+USW00003813,Macon,12,6,41.8,37.9,86
+USW00003813,Macon,12,7,41.6,37.7,86
+USW00003813,Macon,12,8,41.7,37.8,86
+USW00003813,Macon,12,9,44.8,39.4,81
+USW00003813,Macon,12,10,48.5,40.1,73
+USW00003813,Macon,12,11,52.0,39.9,63
+USW00003813,Macon,12,12,54.8,39.8,57
+USW00003813,Macon,12,13,56.8,39.5,52
+USW00003813,Macon,12,14,58.2,39.4,50
+USW00003813,Macon,12,15,58.9,39.2,48
+USW00003813,Macon,12,16,58.6,39.2,48
+USW00003813,Macon,12,17,57.1,39.4,52
+USW00003813,Macon,12,18,53.6,39.9,60
+USW00003813,Macon,12,19,50.8,40.4,67
+USW00003813,Macon,12,20,49.0,40.3,72
+USW00003813,Macon,12,21,47.6,40.1,75
+USW00003813,Macon,12,22,46.5,39.9,78
+USW00003813,Macon,12,23,45.6,39.6,79
+USW00013860,"Warner Robins, Robins AFB",1,0,43.9,36.9,76
+USW00013860,"Warner Robins, Robins AFB",1,1,43.2,36.9,78
+USW00013860,"Warner Robins, Robins AFB",1,2,42.4,36.6,80
+USW00013860,"Warner Robins, Robins AFB",1,3,41.9,36.4,81
+USW00013860,"Warner Robins, Robins AFB",1,4,41.4,36.3,82
+USW00013860,"Warner Robins, Robins AFB",1,5,40.8,36.0,83
+USW00013860,"Warner Robins, Robins AFB",1,6,40.5,35.8,83
+USW00013860,"Warner Robins, Robins AFB",1,7,40.0,35.6,84
+USW00013860,"Warner Robins, Robins AFB",1,8,40.1,35.6,84
+USW00013860,"Warner Robins, Robins AFB",1,9,42.6,36.7,79
+USW00013860,"Warner Robins, Robins AFB",1,10,45.8,37.0,71
+USW00013860,"Warner Robins, Robins AFB",1,11,49.4,36.8,62
+USW00013860,"Warner Robins, Robins AFB",1,12,52.5,36.8,55
+USW00013860,"Warner Robins, Robins AFB",1,13,54.6,36.4,50
+USW00013860,"Warner Robins, Robins AFB",1,14,56.2,36.1,47
+USW00013860,"Warner Robins, Robins AFB",1,15,57.1,36.1,45
+USW00013860,"Warner Robins, Robins AFB",1,16,57.1,35.8,45
+USW00013860,"Warner Robins, Robins AFB",1,17,56.1,35.9,47
+USW00013860,"Warner Robins, Robins AFB",1,18,53.3,36.3,52
+USW00013860,"Warner Robins, Robins AFB",1,19,50.3,37.0,60
+USW00013860,"Warner Robins, Robins AFB",1,20,48.2,37.2,65
+USW00013860,"Warner Robins, Robins AFB",1,21,46.7,37.1,69
+USW00013860,"Warner Robins, Robins AFB",1,22,45.5,37.1,72
+USW00013860,"Warner Robins, Robins AFB",1,23,44.7,37.0,74
+USW00013860,"Warner Robins, Robins AFB",2,0,47.4,39.8,75
+USW00013860,"Warner Robins, Robins AFB",2,1,46.6,39.8,77
+USW00013860,"Warner Robins, Robins AFB",2,2,45.6,39.6,79
+USW00013860,"Warner Robins, Robins AFB",2,3,45.0,39.4,81
+USW00013860,"Warner Robins, Robins AFB",2,4,44.3,39.2,82
+USW00013860,"Warner Robins, Robins AFB",2,5,43.7,39.1,83
+USW00013860,"Warner Robins, Robins AFB",2,6,43.3,38.9,84
+USW00013860,"Warner Robins, Robins AFB",2,7,43.0,38.7,85
+USW00013860,"Warner Robins, Robins AFB",2,8,43.4,39.0,84
+USW00013860,"Warner Robins, Robins AFB",2,9,46.5,39.9,78
+USW00013860,"Warner Robins, Robins AFB",2,10,50.0,39.8,68
+USW00013860,"Warner Robins, Robins AFB",2,11,53.5,39.7,59
+USW00013860,"Warner Robins, Robins AFB",2,12,56.3,39.4,53
+USW00013860,"Warner Robins, Robins AFB",2,13,58.4,39.3,49
+USW00013860,"Warner Robins, Robins AFB",2,14,60.0,39.0,46
+USW00013860,"Warner Robins, Robins AFB",2,15,60.9,38.7,44
+USW00013860,"Warner Robins, Robins AFB",2,16,61.2,38.4,43
+USW00013860,"Warner Robins, Robins AFB",2,17,60.5,38.4,44
+USW00013860,"Warner Robins, Robins AFB",2,18,58.5,38.6,47
+USW00013860,"Warner Robins, Robins AFB",2,19,55.3,39.3,55
+USW00013860,"Warner Robins, Robins AFB",2,20,52.9,39.9,61
+USW00013860,"Warner Robins, Robins AFB",2,21,51.1,40.2,66
+USW00013860,"Warner Robins, Robins AFB",2,22,49.7,40.4,70
+USW00013860,"Warner Robins, Robins AFB",2,23,48.5,40.2,73
+USW00013860,"Warner Robins, Robins AFB",3,0,53.7,45.3,73
+USW00013860,"Warner Robins, Robins AFB",3,1,52.7,45.1,75
+USW00013860,"Warner Robins, Robins AFB",3,2,51.7,44.9,78
+USW00013860,"Warner Robins, Robins AFB",3,3,50.8,44.7,79
+USW00013860,"Warner Robins, Robins AFB",3,4,49.9,44.4,81
+USW00013860,"Warner Robins, Robins AFB",3,5,49.2,44.3,83
+USW00013860,"Warner Robins, Robins AFB",3,6,48.6,44.0,84
+USW00013860,"Warner Robins, Robins AFB",3,7,48.2,43.9,85
+USW00013860,"Warner Robins, Robins AFB",3,8,50.6,45.1,81
+USW00013860,"Warner Robins, Robins AFB",3,9,54.4,45.3,71
+USW00013860,"Warner Robins, Robins AFB",3,10,58.3,44.9,61
+USW00013860,"Warner Robins, Robins AFB",3,11,61.6,44.4,53
+USW00013860,"Warner Robins, Robins AFB",3,12,64.1,43.9,48
+USW00013860,"Warner Robins, Robins AFB",3,13,66.0,43.5,44
+USW00013860,"Warner Robins, Robins AFB",3,14,67.5,43.2,41
+USW00013860,"Warner Robins, Robins AFB",3,15,68.4,42.9,40
+USW00013860,"Warner Robins, Robins AFB",3,16,68.7,42.8,39
+USW00013860,"Warner Robins, Robins AFB",3,17,68.0,42.6,40
+USW00013860,"Warner Robins, Robins AFB",3,18,66.5,42.8,42
+USW00013860,"Warner Robins, Robins AFB",3,19,63.0,43.6,49
+USW00013860,"Warner Robins, Robins AFB",3,20,59.9,44.9,58
+USW00013860,"Warner Robins, Robins AFB",3,21,57.9,45.4,63
+USW00013860,"Warner Robins, Robins AFB",3,22,56.3,45.8,68
+USW00013860,"Warner Robins, Robins AFB",3,23,55.0,45.7,71
+USW00013860,"Warner Robins, Robins AFB",4,0,59.2,52.8,79
+USW00013860,"Warner Robins, Robins AFB",4,1,58.4,52.7,81
+USW00013860,"Warner Robins, Robins AFB",4,2,57.4,52.4,83
+USW00013860,"Warner Robins, Robins AFB",4,3,56.4,52.2,86
+USW00013860,"Warner Robins, Robins AFB",4,4,55.5,51.8,87
+USW00013860,"Warner Robins, Robins AFB",4,5,54.8,51.6,89
+USW00013860,"Warner Robins, Robins AFB",4,6,54.3,51.3,89
+USW00013860,"Warner Robins, Robins AFB",4,7,55.4,52.0,88
+USW00013860,"Warner Robins, Robins AFB",4,8,59.2,53.1,80
+USW00013860,"Warner Robins, Robins AFB",4,9,63.3,53.0,69
+USW00013860,"Warner Robins, Robins AFB",4,10,67.2,52.6,59
+USW00013860,"Warner Robins, Robins AFB",4,11,70.1,51.9,52
+USW00013860,"Warner Robins, Robins AFB",4,12,72.2,51.2,48
+USW00013860,"Warner Robins, Robins AFB",4,13,73.8,50.8,44
+USW00013860,"Warner Robins, Robins AFB",4,14,75.1,50.3,42
+USW00013860,"Warner Robins, Robins AFB",4,15,75.9,49.9,40
+USW00013860,"Warner Robins, Robins AFB",4,16,75.9,49.7,40
+USW00013860,"Warner Robins, Robins AFB",4,17,75.3,49.7,41
+USW00013860,"Warner Robins, Robins AFB",4,18,73.8,50.1,43
+USW00013860,"Warner Robins, Robins AFB",4,19,70.1,51.5,52
+USW00013860,"Warner Robins, Robins AFB",4,20,66.0,53.1,63
+USW00013860,"Warner Robins, Robins AFB",4,21,63.5,53.5,70
+USW00013860,"Warner Robins, Robins AFB",4,22,61.9,53.4,74
+USW00013860,"Warner Robins, Robins AFB",4,23,60.6,53.3,77
+USW00013860,"Warner Robins, Robins AFB",5,0,66.4,60.9,83
+USW00013860,"Warner Robins, Robins AFB",5,1,65.3,60.7,85
+USW00013860,"Warner Robins, Robins AFB",5,2,64.4,60.4,87
+USW00013860,"Warner Robins, Robins AFB",5,3,63.5,60.1,89
+USW00013860,"Warner Robins, Robins AFB",5,4,62.7,59.8,90
+USW00013860,"Warner Robins, Robins AFB",5,5,62.1,59.6,91
+USW00013860,"Warner Robins, Robins AFB",5,6,61.8,59.5,92
+USW00013860,"Warner Robins, Robins AFB",5,7,64.3,60.8,88
+USW00013860,"Warner Robins, Robins AFB",5,8,68.1,61.5,79
+USW00013860,"Warner Robins, Robins AFB",5,9,72.4,61.6,69
+USW00013860,"Warner Robins, Robins AFB",5,10,75.7,61.1,61
+USW00013860,"Warner Robins, Robins AFB",5,11,78.4,60.4,54
+USW00013860,"Warner Robins, Robins AFB",5,12,80.3,59.7,49
+USW00013860,"Warner Robins, Robins AFB",5,13,81.8,59.3,47
+USW00013860,"Warner Robins, Robins AFB",5,14,82.7,59.0,45
+USW00013860,"Warner Robins, Robins AFB",5,15,83.2,58.5,43
+USW00013860,"Warner Robins, Robins AFB",5,16,83.2,58.4,43
+USW00013860,"Warner Robins, Robins AFB",5,17,82.3,58.5,44
+USW00013860,"Warner Robins, Robins AFB",5,18,80.7,58.9,48
+USW00013860,"Warner Robins, Robins AFB",5,19,77.5,60.4,56
+USW00013860,"Warner Robins, Robins AFB",5,20,73.3,61.5,66
+USW00013860,"Warner Robins, Robins AFB",5,21,70.9,61.7,73
+USW00013860,"Warner Robins, Robins AFB",5,22,69.1,61.6,77
+USW00013860,"Warner Robins, Robins AFB",5,23,67.8,61.4,80
+USW00013860,"Warner Robins, Robins AFB",6,0,72.8,68.3,86
+USW00013860,"Warner Robins, Robins AFB",6,1,72.0,68.2,88
+USW00013860,"Warner Robins, Robins AFB",6,2,71.2,68.0,90
+USW00013860,"Warner Robins, Robins AFB",6,3,70.6,67.8,91
+USW00013860,"Warner Robins, Robins AFB",6,4,70.0,67.7,92
+USW00013860,"Warner Robins, Robins AFB",6,5,69.5,67.4,93
+USW00013860,"Warner Robins, Robins AFB",6,6,69.4,67.4,93
+USW00013860,"Warner Robins, Robins AFB",6,7,71.7,68.4,89
+USW00013860,"Warner Robins, Robins AFB",6,8,75.2,68.9,81
+USW00013860,"Warner Robins, Robins AFB",6,9,78.6,69.1,73
+USW00013860,"Warner Robins, Robins AFB",6,10,81.5,68.9,66
+USW00013860,"Warner Robins, Robins AFB",6,11,83.9,68.4,60
+USW00013860,"Warner Robins, Robins AFB",6,12,85.7,67.8,55
+USW00013860,"Warner Robins, Robins AFB",6,13,86.9,67.3,52
+USW00013860,"Warner Robins, Robins AFB",6,14,87.5,67.0,51
+USW00013860,"Warner Robins, Robins AFB",6,15,87.7,66.7,50
+USW00013860,"Warner Robins, Robins AFB",6,16,87.3,66.5,50
+USW00013860,"Warner Robins, Robins AFB",6,17,86.3,66.7,52
+USW00013860,"Warner Robins, Robins AFB",6,18,84.6,67.2,56
+USW00013860,"Warner Robins, Robins AFB",6,19,82.1,68.1,63
+USW00013860,"Warner Robins, Robins AFB",6,20,78.6,68.8,72
+USW00013860,"Warner Robins, Robins AFB",6,21,76.4,69.0,78
+USW00013860,"Warner Robins, Robins AFB",6,22,75.1,68.9,81
+USW00013860,"Warner Robins, Robins AFB",6,23,74.0,68.7,84
+USW00013860,"Warner Robins, Robins AFB",7,0,76.0,71.4,86
+USW00013860,"Warner Robins, Robins AFB",7,1,75.2,71.3,88
+USW00013860,"Warner Robins, Robins AFB",7,2,74.5,71.1,89
+USW00013860,"Warner Robins, Robins AFB",7,3,73.8,71.0,91
+USW00013860,"Warner Robins, Robins AFB",7,4,73.3,70.8,92
+USW00013860,"Warner Robins, Robins AFB",7,5,72.9,70.6,93
+USW00013860,"Warner Robins, Robins AFB",7,6,72.7,70.5,93
+USW00013860,"Warner Robins, Robins AFB",7,7,74.4,71.2,90
+USW00013860,"Warner Robins, Robins AFB",7,8,77.7,71.6,82
+USW00013860,"Warner Robins, Robins AFB",7,9,81.0,71.8,74
+USW00013860,"Warner Robins, Robins AFB",7,10,84.0,71.8,67
+USW00013860,"Warner Robins, Robins AFB",7,11,86.5,71.4,61
+USW00013860,"Warner Robins, Robins AFB",7,12,88.3,70.8,56
+USW00013860,"Warner Robins, Robins AFB",7,13,89.5,70.2,53
+USW00013860,"Warner Robins, Robins AFB",7,14,90.2,69.8,51
+USW00013860,"Warner Robins, Robins AFB",7,15,90.2,69.6,51
+USW00013860,"Warner Robins, Robins AFB",7,16,89.6,69.7,52
+USW00013860,"Warner Robins, Robins AFB",7,17,88.5,69.7,54
+USW00013860,"Warner Robins, Robins AFB",7,18,86.7,70.2,58
+USW00013860,"Warner Robins, Robins AFB",7,19,84.4,71.0,64
+USW00013860,"Warner Robins, Robins AFB",7,20,81.1,71.6,73
+USW00013860,"Warner Robins, Robins AFB",7,21,79.3,71.7,78
+USW00013860,"Warner Robins, Robins AFB",7,22,78.0,71.7,81
+USW00013860,"Warner Robins, Robins AFB",7,23,76.9,71.5,84
+USW00013860,"Warner Robins, Robins AFB",8,0,75.0,71.2,88
+USW00013860,"Warner Robins, Robins AFB",8,1,74.2,71.0,90
+USW00013860,"Warner Robins, Robins AFB",8,2,73.6,70.8,91
+USW00013860,"Warner Robins, Robins AFB",8,3,73.0,70.6,92
+USW00013860,"Warner Robins, Robins AFB",8,4,72.5,70.3,93
+USW00013860,"Warner Robins, Robins AFB",8,5,72.1,70.1,93
+USW00013860,"Warner Robins, Robins AFB",8,6,71.9,70.0,94
+USW00013860,"Warner Robins, Robins AFB",8,7,72.9,70.6,92
+USW00013860,"Warner Robins, Robins AFB",8,8,75.7,71.2,86
+USW00013860,"Warner Robins, Robins AFB",8,9,79.2,71.6,78
+USW00013860,"Warner Robins, Robins AFB",8,10,82.4,71.5,70
+USW00013860,"Warner Robins, Robins AFB",8,11,85.0,71.2,63
+USW00013860,"Warner Robins, Robins AFB",8,12,87.0,70.6,58
+USW00013860,"Warner Robins, Robins AFB",8,13,88.4,70.1,55
+USW00013860,"Warner Robins, Robins AFB",8,14,89.1,69.8,53
+USW00013860,"Warner Robins, Robins AFB",8,15,89.2,69.5,52
+USW00013860,"Warner Robins, Robins AFB",8,16,88.6,69.5,53
+USW00013860,"Warner Robins, Robins AFB",8,17,87.5,69.6,56
+USW00013860,"Warner Robins, Robins AFB",8,18,85.8,70.2,60
+USW00013860,"Warner Robins, Robins AFB",8,19,82.6,71.4,69
+USW00013860,"Warner Robins, Robins AFB",8,20,79.4,71.7,77
+USW00013860,"Warner Robins, Robins AFB",8,21,77.9,71.6,81
+USW00013860,"Warner Robins, Robins AFB",8,22,76.7,71.6,84
+USW00013860,"Warner Robins, Robins AFB",8,23,75.7,71.4,86
+USW00013860,"Warner Robins, Robins AFB",9,0,69.7,66.1,89
+USW00013860,"Warner Robins, Robins AFB",9,1,68.9,65.8,90
+USW00013860,"Warner Robins, Robins AFB",9,2,68.2,65.6,91
+USW00013860,"Warner Robins, Robins AFB",9,3,67.6,65.2,92
+USW00013860,"Warner Robins, Robins AFB",9,4,67.0,64.8,93
+USW00013860,"Warner Robins, Robins AFB",9,5,66.6,64.6,93
+USW00013860,"Warner Robins, Robins AFB",9,6,66.3,64.4,94
+USW00013860,"Warner Robins, Robins AFB",9,7,66.7,64.7,93
+USW00013860,"Warner Robins, Robins AFB",9,8,69.7,65.8,87
+USW00013860,"Warner Robins, Robins AFB",9,9,73.6,66.3,78
+USW00013860,"Warner Robins, Robins AFB",9,10,77.4,66.3,69
+USW00013860,"Warner Robins, Robins AFB",9,11,80.2,65.8,61
+USW00013860,"Warner Robins, Robins AFB",9,12,82.2,65.2,56
+USW00013860,"Warner Robins, Robins AFB",9,13,83.7,64.6,53
+USW00013860,"Warner Robins, Robins AFB",9,14,84.5,64.3,51
+USW00013860,"Warner Robins, Robins AFB",9,15,84.8,64.1,50
+USW00013860,"Warner Robins, Robins AFB",9,16,84.5,64.2,51
+USW00013860,"Warner Robins, Robins AFB",9,17,83.4,64.5,53
+USW00013860,"Warner Robins, Robins AFB",9,18,80.7,65.9,61
+USW00013860,"Warner Robins, Robins AFB",9,19,76.3,67.1,73
+USW00013860,"Warner Robins, Robins AFB",9,20,73.8,67.2,80
+USW00013860,"Warner Robins, Robins AFB",9,21,72.4,66.9,83
+USW00013860,"Warner Robins, Robins AFB",9,22,71.2,66.6,85
+USW00013860,"Warner Robins, Robins AFB",9,23,70.3,66.2,87
+USW00013860,"Warner Robins, Robins AFB",10,0,59.8,56.3,88
+USW00013860,"Warner Robins, Robins AFB",10,1,58.8,55.7,89
+USW00013860,"Warner Robins, Robins AFB",10,2,58.2,55.3,90
+USW00013860,"Warner Robins, Robins AFB",10,3,57.4,54.8,91
+USW00013860,"Warner Robins, Robins AFB",10,4,56.9,54.5,92
+USW00013860,"Warner Robins, Robins AFB",10,5,56.4,54.1,92
+USW00013860,"Warner Robins, Robins AFB",10,6,56.1,53.9,92
+USW00013860,"Warner Robins, Robins AFB",10,7,55.9,53.7,92
+USW00013860,"Warner Robins, Robins AFB",10,8,58.7,55.3,89
+USW00013860,"Warner Robins, Robins AFB",10,9,62.7,56.3,80
+USW00013860,"Warner Robins, Robins AFB",10,10,67.2,56.4,68
+USW00013860,"Warner Robins, Robins AFB",10,11,70.8,56.0,60
+USW00013860,"Warner Robins, Robins AFB",10,12,73.3,55.5,54
+USW00013860,"Warner Robins, Robins AFB",10,13,74.9,55.0,50
+USW00013860,"Warner Robins, Robins AFB",10,14,75.9,54.7,48
+USW00013860,"Warner Robins, Robins AFB",10,15,76.3,54.3,47
+USW00013860,"Warner Robins, Robins AFB",10,16,76.0,54.5,47
+USW00013860,"Warner Robins, Robins AFB",10,17,74.5,55.0,51
+USW00013860,"Warner Robins, Robins AFB",10,18,70.1,57.1,64
+USW00013860,"Warner Robins, Robins AFB",10,19,66.1,57.9,75
+USW00013860,"Warner Robins, Robins AFB",10,20,64.0,57.6,80
+USW00013860,"Warner Robins, Robins AFB",10,21,62.4,57.2,83
+USW00013860,"Warner Robins, Robins AFB",10,22,61.4,56.8,85
+USW00013860,"Warner Robins, Robins AFB",10,23,60.3,56.4,87
+USW00013860,"Warner Robins, Robins AFB",11,0,50.3,45.6,84
+USW00013860,"Warner Robins, Robins AFB",11,1,49.4,45.1,85
+USW00013860,"Warner Robins, Robins AFB",11,2,48.6,44.7,86
+USW00013860,"Warner Robins, Robins AFB",11,3,48.1,44.4,87
+USW00013860,"Warner Robins, Robins AFB",11,4,47.5,44.0,88
+USW00013860,"Warner Robins, Robins AFB",11,5,46.9,43.6,88
+USW00013860,"Warner Robins, Robins AFB",11,6,46.5,43.4,89
+USW00013860,"Warner Robins, Robins AFB",11,7,46.1,43.2,89
+USW00013860,"Warner Robins, Robins AFB",11,8,47.6,44.1,88
+USW00013860,"Warner Robins, Robins AFB",11,9,51.6,45.5,80
+USW00013860,"Warner Robins, Robins AFB",11,10,56.0,45.9,69
+USW00013860,"Warner Robins, Robins AFB",11,11,60.2,45.8,59
+USW00013860,"Warner Robins, Robins AFB",11,12,63.3,45.4,52
+USW00013860,"Warner Robins, Robins AFB",11,13,65.2,44.9,48
+USW00013860,"Warner Robins, Robins AFB",11,14,66.5,44.5,45
+USW00013860,"Warner Robins, Robins AFB",11,15,67.1,44.2,44
+USW00013860,"Warner Robins, Robins AFB",11,16,66.7,44.3,44
+USW00013860,"Warner Robins, Robins AFB",11,17,64.8,44.9,48
+USW00013860,"Warner Robins, Robins AFB",11,18,60.0,46.4,61
+USW00013860,"Warner Robins, Robins AFB",11,19,56.8,47.1,70
+USW00013860,"Warner Robins, Robins AFB",11,20,54.8,46.9,75
+USW00013860,"Warner Robins, Robins AFB",11,21,53.3,46.6,78
+USW00013860,"Warner Robins, Robins AFB",11,22,52.1,46.1,80
+USW00013860,"Warner Robins, Robins AFB",11,23,51.0,45.8,82
+USW00013860,"Warner Robins, Robins AFB",12,0,45.6,40.3,82
+USW00013860,"Warner Robins, Robins AFB",12,1,44.8,40.0,83
+USW00013860,"Warner Robins, Robins AFB",12,2,44.4,39.9,84
+USW00013860,"Warner Robins, Robins AFB",12,3,43.8,39.6,85
+USW00013860,"Warner Robins, Robins AFB",12,4,43.4,39.5,86
+USW00013860,"Warner Robins, Robins AFB",12,5,42.8,39.1,87
+USW00013860,"Warner Robins, Robins AFB",12,6,42.5,38.9,87
+USW00013860,"Warner Robins, Robins AFB",12,7,42.3,38.8,87
+USW00013860,"Warner Robins, Robins AFB",12,8,42.5,38.9,87
+USW00013860,"Warner Robins, Robins AFB",12,9,45.2,40.1,82
+USW00013860,"Warner Robins, Robins AFB",12,10,48.5,40.6,74
+USW00013860,"Warner Robins, Robins AFB",12,11,52.2,40.7,65
+USW00013860,"Warner Robins, Robins AFB",12,12,55.2,40.5,58
+USW00013860,"Warner Robins, Robins AFB",12,13,57.4,40.3,53
+USW00013860,"Warner Robins, Robins AFB",12,14,58.8,40.2,50
+USW00013860,"Warner Robins, Robins AFB",12,15,59.5,40.0,48
+USW00013860,"Warner Robins, Robins AFB",12,16,59.3,39.9,48
+USW00013860,"Warner Robins, Robins AFB",12,17,57.7,40.2,52
+USW00013860,"Warner Robins, Robins AFB",12,18,54.2,40.9,61
+USW00013860,"Warner Robins, Robins AFB",12,19,51.5,41.2,68
+USW00013860,"Warner Robins, Robins AFB",12,20,49.7,41.2,72
+USW00013860,"Warner Robins, Robins AFB",12,21,48.3,41.0,76
+USW00013860,"Warner Robins, Robins AFB",12,22,47.3,40.8,78
+USW00013860,"Warner Robins, Robins AFB",12,23,46.3,40.5,80
+USW00093842,Columbus,1,0,45.2,36.0,70
+USW00093842,Columbus,1,1,44.4,35.9,72
+USW00093842,Columbus,1,2,43.6,35.7,74
+USW00093842,Columbus,1,3,43.0,35.5,75
+USW00093842,Columbus,1,4,42.3,35.3,76
+USW00093842,Columbus,1,5,41.8,35.1,77
+USW00093842,Columbus,1,6,41.4,34.9,78
+USW00093842,Columbus,1,7,41.0,34.7,78
+USW00093842,Columbus,1,8,40.8,34.6,78
+USW00093842,Columbus,1,9,42.5,35.2,75
+USW00093842,Columbus,1,10,45.3,35.4,68
+USW00093842,Columbus,1,11,48.3,35.4,61
+USW00093842,Columbus,1,12,51.1,35.5,55
+USW00093842,Columbus,1,13,53.3,35.5,51
+USW00093842,Columbus,1,14,55.0,35.2,47
+USW00093842,Columbus,1,15,56.1,35.0,45
+USW00093842,Columbus,1,16,56.4,34.9,44
+USW00093842,Columbus,1,17,55.9,34.7,45
+USW00093842,Columbus,1,18,54.1,35.1,49
+USW00093842,Columbus,1,19,51.8,35.7,54
+USW00093842,Columbus,1,20,50.0,36.1,59
+USW00093842,Columbus,1,21,48.5,36.1,62
+USW00093842,Columbus,1,22,47.2,36.1,65
+USW00093842,Columbus,1,23,46.1,36.0,68
+USW00093842,Columbus,2,0,48.8,38.7,68
+USW00093842,Columbus,2,1,47.8,38.6,70
+USW00093842,Columbus,2,2,46.9,38.5,73
+USW00093842,Columbus,2,3,46.2,38.4,74
+USW00093842,Columbus,2,4,45.5,38.2,76
+USW00093842,Columbus,2,5,45.0,38.0,76
+USW00093842,Columbus,2,6,44.5,37.9,78
+USW00093842,Columbus,2,7,44.0,37.7,79
+USW00093842,Columbus,2,8,44.0,37.8,79
+USW00093842,Columbus,2,9,46.3,38.1,73
+USW00093842,Columbus,2,10,49.2,38.3,66
+USW00093842,Columbus,2,11,52.4,38.3,59
+USW00093842,Columbus,2,12,55.1,38.2,53
+USW00093842,Columbus,2,13,57.4,38.1,49
+USW00093842,Columbus,2,14,59.0,37.8,45
+USW00093842,Columbus,2,15,60.2,37.6,43
+USW00093842,Columbus,2,16,60.7,37.3,42
+USW00093842,Columbus,2,17,60.5,37.2,42
+USW00093842,Columbus,2,18,59.2,37.3,44
+USW00093842,Columbus,2,19,56.8,38.0,49
+USW00093842,Columbus,2,20,54.6,38.7,55
+USW00093842,Columbus,2,21,52.8,38.9,59
+USW00093842,Columbus,2,22,51.4,38.9,62
+USW00093842,Columbus,2,23,50.1,38.9,65
+USW00093842,Columbus,3,0,54.9,43.7,66
+USW00093842,Columbus,3,1,53.8,43.5,68
+USW00093842,Columbus,3,2,52.7,43.4,71
+USW00093842,Columbus,3,3,51.7,43.3,73
+USW00093842,Columbus,3,4,50.9,43.2,75
+USW00093842,Columbus,3,5,50.2,43.0,76
+USW00093842,Columbus,3,6,49.6,42.8,77
+USW00093842,Columbus,3,7,49.1,42.7,78
+USW00093842,Columbus,3,8,50.6,43.2,76
+USW00093842,Columbus,3,9,53.7,43.6,69
+USW00093842,Columbus,3,10,57.2,43.6,60
+USW00093842,Columbus,3,11,60.3,43.3,53
+USW00093842,Columbus,3,12,62.9,42.9,48
+USW00093842,Columbus,3,13,65.1,42.6,44
+USW00093842,Columbus,3,14,66.7,42.1,41
+USW00093842,Columbus,3,15,67.7,41.8,39
+USW00093842,Columbus,3,16,68.2,41.5,38
+USW00093842,Columbus,3,17,68.0,41.3,38
+USW00093842,Columbus,3,18,66.9,41.4,39
+USW00093842,Columbus,3,19,64.5,42.0,44
+USW00093842,Columbus,3,20,61.9,43.0,50
+USW00093842,Columbus,3,21,59.7,43.6,55
+USW00093842,Columbus,3,22,58.0,43.9,59
+USW00093842,Columbus,3,23,56.4,43.9,63
+USW00093842,Columbus,4,0,61.3,51.7,71
+USW00093842,Columbus,4,1,60.1,51.5,73
+USW00093842,Columbus,4,2,59.0,51.3,76
+USW00093842,Columbus,4,3,58.0,51.3,78
+USW00093842,Columbus,4,4,57.1,51.0,80
+USW00093842,Columbus,4,5,56.4,50.8,81
+USW00093842,Columbus,4,6,55.8,50.6,83
+USW00093842,Columbus,4,7,56.1,50.8,82
+USW00093842,Columbus,4,8,59.0,51.5,76
+USW00093842,Columbus,4,9,62.6,51.7,68
+USW00093842,Columbus,4,10,66.0,51.3,59
+USW00093842,Columbus,4,11,68.9,50.8,52
+USW00093842,Columbus,4,12,71.1,50.4,48
+USW00093842,Columbus,4,13,72.8,49.9,44
+USW00093842,Columbus,4,14,74.2,49.5,42
+USW00093842,Columbus,4,15,75.0,49.2,40
+USW00093842,Columbus,4,16,75.4,48.9,39
+USW00093842,Columbus,4,17,75.1,48.7,39
+USW00093842,Columbus,4,18,74.0,48.9,41
+USW00093842,Columbus,4,19,71.9,49.5,45
+USW00093842,Columbus,4,20,69.0,50.7,52
+USW00093842,Columbus,4,21,66.5,51.6,59
+USW00093842,Columbus,4,22,64.6,51.8,63
+USW00093842,Columbus,4,23,62.9,51.9,67
+USW00093842,Columbus,5,0,68.9,59.9,73
+USW00093842,Columbus,5,1,67.8,59.8,75
+USW00093842,Columbus,5,2,66.7,59.5,78
+USW00093842,Columbus,5,3,65.8,59.4,80
+USW00093842,Columbus,5,4,65.1,59.2,81
+USW00093842,Columbus,5,5,64.4,59.1,83
+USW00093842,Columbus,5,6,63.8,59.0,84
+USW00093842,Columbus,5,7,65.1,59.5,82
+USW00093842,Columbus,5,8,68.1,59.9,75
+USW00093842,Columbus,5,9,71.6,60.2,67
+USW00093842,Columbus,5,10,74.7,60.0,60
+USW00093842,Columbus,5,11,77.3,59.4,54
+USW00093842,Columbus,5,12,79.2,58.9,50
+USW00093842,Columbus,5,13,80.7,58.3,46
+USW00093842,Columbus,5,14,81.8,57.9,44
+USW00093842,Columbus,5,15,82.3,57.6,43
+USW00093842,Columbus,5,16,82.2,57.5,43
+USW00093842,Columbus,5,17,81.8,57.5,44
+USW00093842,Columbus,5,18,80.8,57.8,45
+USW00093842,Columbus,5,19,79.0,58.3,49
+USW00093842,Columbus,5,20,76.5,59.2,55
+USW00093842,Columbus,5,21,74.1,59.9,61
+USW00093842,Columbus,5,22,72.2,60.2,66
+USW00093842,Columbus,5,23,70.6,60.2,70
+USW00093842,Columbus,6,0,75.0,67.1,76
+USW00093842,Columbus,6,1,74.1,67.1,79
+USW00093842,Columbus,6,2,73.2,66.9,81
+USW00093842,Columbus,6,3,72.5,66.8,82
+USW00093842,Columbus,6,4,71.9,66.8,84
+USW00093842,Columbus,6,5,71.3,66.7,85
+USW00093842,Columbus,6,6,71.0,66.7,86
+USW00093842,Columbus,6,7,72.4,67.1,83
+USW00093842,Columbus,6,8,75.0,67.5,78
+USW00093842,Columbus,6,9,77.9,67.7,71
+USW00093842,Columbus,6,10,80.7,67.5,64
+USW00093842,Columbus,6,11,83.1,67.0,58
+USW00093842,Columbus,6,12,84.9,66.4,54
+USW00093842,Columbus,6,13,86.2,65.9,51
+USW00093842,Columbus,6,14,87.0,65.4,49
+USW00093842,Columbus,6,15,87.2,65.1,48
+USW00093842,Columbus,6,16,86.9,65.0,48
+USW00093842,Columbus,6,17,86.1,65.1,50
+USW00093842,Columbus,6,18,85.0,65.3,52
+USW00093842,Columbus,6,19,83.4,65.8,55
+USW00093842,Columbus,6,20,81.1,66.4,61
+USW00093842,Columbus,6,21,79.2,67.0,66
+USW00093842,Columbus,6,22,77.7,67.2,70
+USW00093842,Columbus,6,23,76.3,67.3,74
+USW00093842,Columbus,7,0,77.5,70.3,79
+USW00093842,Columbus,7,1,76.6,70.3,81
+USW00093842,Columbus,7,2,75.8,70.2,83
+USW00093842,Columbus,7,3,75.2,70.2,85
+USW00093842,Columbus,7,4,74.6,70.1,86
+USW00093842,Columbus,7,5,74.2,70.1,87
+USW00093842,Columbus,7,6,73.8,70.0,88
+USW00093842,Columbus,7,7,74.7,70.2,86
+USW00093842,Columbus,7,8,77.2,70.6,80
+USW00093842,Columbus,7,9,80.1,70.8,73
+USW00093842,Columbus,7,10,83.0,70.7,67
+USW00093842,Columbus,7,11,85.4,70.3,61
+USW00093842,Columbus,7,12,87.2,69.7,56
+USW00093842,Columbus,7,13,88.6,69.1,53
+USW00093842,Columbus,7,14,89.2,68.6,51
+USW00093842,Columbus,7,15,89.3,68.4,50
+USW00093842,Columbus,7,16,88.9,68.3,51
+USW00093842,Columbus,7,17,87.9,68.3,52
+USW00093842,Columbus,7,18,86.7,68.6,55
+USW00093842,Columbus,7,19,84.9,69.0,59
+USW00093842,Columbus,7,20,82.8,69.6,64
+USW00093842,Columbus,7,21,81.0,70.1,69
+USW00093842,Columbus,7,22,79.7,70.3,73
+USW00093842,Columbus,7,23,78.5,70.4,76
+USW00093842,Columbus,8,0,77.0,70.0,79
+USW00093842,Columbus,8,1,76.1,69.9,81
+USW00093842,Columbus,8,2,75.4,69.8,83
+USW00093842,Columbus,8,3,74.7,69.7,85
+USW00093842,Columbus,8,4,74.2,69.6,86
+USW00093842,Columbus,8,5,73.7,69.5,87
+USW00093842,Columbus,8,6,73.4,69.4,87
+USW00093842,Columbus,8,7,73.7,69.5,87
+USW00093842,Columbus,8,8,75.9,70.0,82
+USW00093842,Columbus,8,9,78.8,70.3,75
+USW00093842,Columbus,8,10,81.8,70.3,68
+USW00093842,Columbus,8,11,84.4,69.8,62
+USW00093842,Columbus,8,12,86.4,69.2,57
+USW00093842,Columbus,8,13,87.7,68.6,53
+USW00093842,Columbus,8,14,88.6,68.1,51
+USW00093842,Columbus,8,15,88.7,67.9,50
+USW00093842,Columbus,8,16,88.5,67.7,50
+USW00093842,Columbus,8,17,87.6,67.8,52
+USW00093842,Columbus,8,18,86.2,68.1,55
+USW00093842,Columbus,8,19,84.2,68.7,60
+USW00093842,Columbus,8,20,82.0,69.4,66
+USW00093842,Columbus,8,21,80.4,69.8,70
+USW00093842,Columbus,8,22,79.0,69.9,74
+USW00093842,Columbus,8,23,77.9,69.8,76
+USW00093842,Columbus,9,0,72.7,64.6,76
+USW00093842,Columbus,9,1,71.7,64.5,78
+USW00093842,Columbus,9,2,71.0,64.3,80
+USW00093842,Columbus,9,3,70.3,64.2,81
+USW00093842,Columbus,9,4,69.7,64.1,83
+USW00093842,Columbus,9,5,69.2,64.0,84
+USW00093842,Columbus,9,6,68.7,63.9,85
+USW00093842,Columbus,9,7,68.7,63.9,85
+USW00093842,Columbus,9,8,71.0,64.4,80
+USW00093842,Columbus,9,9,74.1,64.8,73
+USW00093842,Columbus,9,10,77.4,64.8,65
+USW00093842,Columbus,9,11,80.1,64.4,59
+USW00093842,Columbus,9,12,82.1,63.8,54
+USW00093842,Columbus,9,13,83.6,63.3,51
+USW00093842,Columbus,9,14,84.6,62.9,48
+USW00093842,Columbus,9,15,85.1,62.6,47
+USW00093842,Columbus,9,16,84.9,62.4,47
+USW00093842,Columbus,9,17,84.2,62.5,48
+USW00093842,Columbus,9,18,82.7,62.9,51
+USW00093842,Columbus,9,19,80.2,63.7,57
+USW00093842,Columbus,9,20,77.9,64.4,63
+USW00093842,Columbus,9,21,76.1,64.6,68
+USW00093842,Columbus,9,22,74.7,64.6,71
+USW00093842,Columbus,9,23,73.4,64.3,73
+USW00093842,Columbus,10,0,62.7,55.1,76
+USW00093842,Columbus,10,1,61.7,54.8,78
+USW00093842,Columbus,10,2,60.9,54.6,80
+USW00093842,Columbus,10,3,60.2,54.4,81
+USW00093842,Columbus,10,4,59.6,54.2,82
+USW00093842,Columbus,10,5,59.1,54.0,83
+USW00093842,Columbus,10,6,58.6,53.7,84
+USW00093842,Columbus,10,7,58.3,53.6,84
+USW00093842,Columbus,10,8,60.1,54.2,81
+USW00093842,Columbus,10,9,63.6,54.8,73
+USW00093842,Columbus,10,10,67.2,54.9,65
+USW00093842,Columbus,10,11,70.3,54.7,58
+USW00093842,Columbus,10,12,72.7,54.4,53
+USW00093842,Columbus,10,13,74.4,54.0,49
+USW00093842,Columbus,10,14,75.6,53.6,46
+USW00093842,Columbus,10,15,76.3,53.3,45
+USW00093842,Columbus,10,16,76.2,53.2,45
+USW00093842,Columbus,10,17,75.4,53.2,46
+USW00093842,Columbus,10,18,73.2,54.0,51
+USW00093842,Columbus,10,19,70.1,55.1,59
+USW00093842,Columbus,10,20,67.8,55.5,65
+USW00093842,Columbus,10,21,66.0,55.5,69
+USW00093842,Columbus,10,22,64.5,55.3,72
+USW00093842,Columbus,10,23,63.4,55.0,74
+USW00093842,Columbus,11,0,52.7,44.7,74
+USW00093842,Columbus,11,1,51.9,44.5,76
+USW00093842,Columbus,11,2,51.1,44.2,77
+USW00093842,Columbus,11,3,50.4,44.0,78
+USW00093842,Columbus,11,4,49.9,43.7,79
+USW00093842,Columbus,11,5,49.4,43.5,80
+USW00093842,Columbus,11,6,49.0,43.4,81
+USW00093842,Columbus,11,7,48.6,43.2,82
+USW00093842,Columbus,11,8,49.2,43.4,80
+USW00093842,Columbus,11,9,52.4,44.1,73
+USW00093842,Columbus,11,10,56.0,44.2,65
+USW00093842,Columbus,11,11,59.4,44.2,57
+USW00093842,Columbus,11,12,62.3,44.2,52
+USW00093842,Columbus,11,13,64.3,43.9,48
+USW00093842,Columbus,11,14,65.6,43.6,45
+USW00093842,Columbus,11,15,66.3,43.4,43
+USW00093842,Columbus,11,16,66.3,43.3,43
+USW00093842,Columbus,11,17,65.2,43.5,45
+USW00093842,Columbus,11,18,62.5,44.5,52
+USW00093842,Columbus,11,19,59.6,45.4,59
+USW00093842,Columbus,11,20,57.5,45.5,64
+USW00093842,Columbus,11,21,55.9,45.3,68
+USW00093842,Columbus,11,22,54.6,45.1,70
+USW00093842,Columbus,11,23,53.5,44.8,72
+USW00093842,Columbus,12,0,47.1,39.4,75
+USW00093842,Columbus,12,1,46.3,39.3,76
+USW00093842,Columbus,12,2,45.6,39.1,78
+USW00093842,Columbus,12,3,45.1,38.9,79
+USW00093842,Columbus,12,4,44.6,38.6,79
+USW00093842,Columbus,12,5,44.2,38.4,80
+USW00093842,Columbus,12,6,43.9,38.2,80
+USW00093842,Columbus,12,7,43.6,38.1,81
+USW00093842,Columbus,12,8,43.5,38.0,81
+USW00093842,Columbus,12,9,45.4,38.6,77
+USW00093842,Columbus,12,10,48.3,38.9,70
+USW00093842,Columbus,12,11,51.3,39.0,63
+USW00093842,Columbus,12,12,53.9,38.9,57
+USW00093842,Columbus,12,13,55.9,39.0,53
+USW00093842,Columbus,12,14,57.4,38.9,50
+USW00093842,Columbus,12,15,58.3,38.6,48
+USW00093842,Columbus,12,16,58.4,38.6,48
+USW00093842,Columbus,12,17,57.5,38.7,49
+USW00093842,Columbus,12,18,55.2,39.3,55
+USW00093842,Columbus,12,19,52.9,40.0,61
+USW00093842,Columbus,12,20,51.1,40.0,66
+USW00093842,Columbus,12,21,49.9,39.9,68
+USW00093842,Columbus,12,22,48.8,39.7,71
+USW00093842,Columbus,12,23,47.8,39.5,73
+USW00013829,"Fort Benning, Lawson Field",1,0,42.3,37.4,82
+USW00013829,"Fort Benning, Lawson Field",1,1,41.7,37.1,84
+USW00013829,"Fort Benning, Lawson Field",1,2,40.9,36.7,85
+USW00013829,"Fort Benning, Lawson Field",1,3,40.5,36.6,86
+USW00013829,"Fort Benning, Lawson Field",1,4,40.1,36.2,86
+USW00013829,"Fort Benning, Lawson Field",1,5,39.7,36.0,87
+USW00013829,"Fort Benning, Lawson Field",1,6,39.3,35.8,87
+USW00013829,"Fort Benning, Lawson Field",1,7,38.9,35.5,87
+USW00013829,"Fort Benning, Lawson Field",1,8,38.8,35.4,88
+USW00013829,"Fort Benning, Lawson Field",1,9,41.7,37.0,83
+USW00013829,"Fort Benning, Lawson Field",1,10,45.4,38.0,75
+USW00013829,"Fort Benning, Lawson Field",1,11,49.2,38.1,65
+USW00013829,"Fort Benning, Lawson Field",1,12,52.4,37.9,58
+USW00013829,"Fort Benning, Lawson Field",1,13,54.8,37.6,52
+USW00013829,"Fort Benning, Lawson Field",1,14,56.4,37.4,49
+USW00013829,"Fort Benning, Lawson Field",1,15,57.5,37.4,47
+USW00013829,"Fort Benning, Lawson Field",1,16,57.6,37.1,46
+USW00013829,"Fort Benning, Lawson Field",1,17,56.7,37.1,48
+USW00013829,"Fort Benning, Lawson Field",1,18,52.9,37.7,56
+USW00013829,"Fort Benning, Lawson Field",1,19,48.7,38.3,67
+USW00013829,"Fort Benning, Lawson Field",1,20,46.4,38.2,73
+USW00013829,"Fort Benning, Lawson Field",1,21,44.9,38.0,77
+USW00013829,"Fort Benning, Lawson Field",1,22,43.8,37.6,79
+USW00013829,"Fort Benning, Lawson Field",1,23,43.1,37.5,81
+USW00013829,"Fort Benning, Lawson Field",2,0,45.3,40.1,82
+USW00013829,"Fort Benning, Lawson Field",2,1,44.6,39.9,84
+USW00013829,"Fort Benning, Lawson Field",2,2,43.9,39.7,85
+USW00013829,"Fort Benning, Lawson Field",2,3,43.3,39.4,86
+USW00013829,"Fort Benning, Lawson Field",2,4,42.9,39.2,87
+USW00013829,"Fort Benning, Lawson Field",2,5,42.4,39.0,88
+USW00013829,"Fort Benning, Lawson Field",2,6,41.8,38.8,89
+USW00013829,"Fort Benning, Lawson Field",2,7,41.5,38.4,89
+USW00013829,"Fort Benning, Lawson Field",2,8,41.9,38.7,88
+USW00013829,"Fort Benning, Lawson Field",2,9,45.6,40.5,82
+USW00013829,"Fort Benning, Lawson Field",2,10,49.6,40.9,72
+USW00013829,"Fort Benning, Lawson Field",2,11,53.5,40.8,62
+USW00013829,"Fort Benning, Lawson Field",2,12,56.5,40.4,55
+USW00013829,"Fort Benning, Lawson Field",2,13,58.8,40.3,50
+USW00013829,"Fort Benning, Lawson Field",2,14,60.5,40.0,47
+USW00013829,"Fort Benning, Lawson Field",2,15,61.5,39.7,45
+USW00013829,"Fort Benning, Lawson Field",2,16,61.8,39.4,44
+USW00013829,"Fort Benning, Lawson Field",2,17,61.3,39.3,44
+USW00013829,"Fort Benning, Lawson Field",2,18,59.1,39.8,49
+USW00013829,"Fort Benning, Lawson Field",2,19,54.0,40.6,61
+USW00013829,"Fort Benning, Lawson Field",2,20,50.9,41.2,69
+USW00013829,"Fort Benning, Lawson Field",2,21,49.0,40.9,74
+USW00013829,"Fort Benning, Lawson Field",2,22,47.6,40.8,77
+USW00013829,"Fort Benning, Lawson Field",2,23,46.7,40.7,80
+USW00013829,"Fort Benning, Lawson Field",3,0,51.2,45.0,79
+USW00013829,"Fort Benning, Lawson Field",3,1,50.3,44.8,81
+USW00013829,"Fort Benning, Lawson Field",3,2,49.2,44.5,84
+USW00013829,"Fort Benning, Lawson Field",3,3,48.4,44.1,85
+USW00013829,"Fort Benning, Lawson Field",3,4,47.6,43.8,86
+USW00013829,"Fort Benning, Lawson Field",3,5,47.0,43.6,88
+USW00013829,"Fort Benning, Lawson Field",3,6,46.5,43.3,88
+USW00013829,"Fort Benning, Lawson Field",3,7,46.0,43.0,89
+USW00013829,"Fort Benning, Lawson Field",3,8,48.9,45.0,86
+USW00013829,"Fort Benning, Lawson Field",3,9,53.4,46.2,76
+USW00013829,"Fort Benning, Lawson Field",3,10,57.9,46.1,65
+USW00013829,"Fort Benning, Lawson Field",3,11,61.4,45.5,56
+USW00013829,"Fort Benning, Lawson Field",3,12,64.1,44.9,50
+USW00013829,"Fort Benning, Lawson Field",3,13,66.2,44.5,45
+USW00013829,"Fort Benning, Lawson Field",3,14,67.8,44.1,42
+USW00013829,"Fort Benning, Lawson Field",3,15,68.8,43.8,40
+USW00013829,"Fort Benning, Lawson Field",3,16,69.2,43.5,39
+USW00013829,"Fort Benning, Lawson Field",3,17,68.6,43.4,40
+USW00013829,"Fort Benning, Lawson Field",3,18,66.9,43.9,43
+USW00013829,"Fort Benning, Lawson Field",3,19,62.1,45.0,54
+USW00013829,"Fort Benning, Lawson Field",3,20,57.8,45.8,64
+USW00013829,"Fort Benning, Lawson Field",3,21,55.4,45.9,70
+USW00013829,"Fort Benning, Lawson Field",3,22,53.8,45.8,74
+USW00013829,"Fort Benning, Lawson Field",3,23,52.6,45.5,77
+USW00013829,"Fort Benning, Lawson Field",4,0,56.6,52.4,86
+USW00013829,"Fort Benning, Lawson Field",4,1,55.6,52.0,88
+USW00013829,"Fort Benning, Lawson Field",4,2,54.6,51.6,89
+USW00013829,"Fort Benning, Lawson Field",4,3,53.8,51.2,91
+USW00013829,"Fort Benning, Lawson Field",4,4,53.1,50.7,92
+USW00013829,"Fort Benning, Lawson Field",4,5,52.8,50.6,92
+USW00013829,"Fort Benning, Lawson Field",4,6,52.4,50.2,92
+USW00013829,"Fort Benning, Lawson Field",4,7,53.3,51.0,92
+USW00013829,"Fort Benning, Lawson Field",4,8,57.8,53.6,86
+USW00013829,"Fort Benning, Lawson Field",4,9,62.2,54.2,75
+USW00013829,"Fort Benning, Lawson Field",4,10,66.5,53.6,63
+USW00013829,"Fort Benning, Lawson Field",4,11,69.5,52.8,55
+USW00013829,"Fort Benning, Lawson Field",4,12,71.7,52.0,50
+USW00013829,"Fort Benning, Lawson Field",4,13,73.5,51.5,46
+USW00013829,"Fort Benning, Lawson Field",4,14,74.8,51.2,44
+USW00013829,"Fort Benning, Lawson Field",4,15,75.6,51.0,42
+USW00013829,"Fort Benning, Lawson Field",4,16,75.9,50.7,41
+USW00013829,"Fort Benning, Lawson Field",4,17,75.4,50.7,42
+USW00013829,"Fort Benning, Lawson Field",4,18,73.7,51.6,46
+USW00013829,"Fort Benning, Lawson Field",4,19,68.7,53.8,59
+USW00013829,"Fort Benning, Lawson Field",4,20,63.4,54.3,72
+USW00013829,"Fort Benning, Lawson Field",4,21,60.8,54.1,78
+USW00013829,"Fort Benning, Lawson Field",4,22,59.1,53.6,82
+USW00013829,"Fort Benning, Lawson Field",4,23,57.8,53.1,84
+USW00013829,"Fort Benning, Lawson Field",5,0,64.1,60.8,89
+USW00013829,"Fort Benning, Lawson Field",5,1,63.3,60.5,90
+USW00013829,"Fort Benning, Lawson Field",5,2,62.4,59.9,92
+USW00013829,"Fort Benning, Lawson Field",5,3,61.5,59.6,93
+USW00013829,"Fort Benning, Lawson Field",5,4,60.9,59.2,94
+USW00013829,"Fort Benning, Lawson Field",5,5,60.4,58.8,94
+USW00013829,"Fort Benning, Lawson Field",5,6,60.1,58.6,95
+USW00013829,"Fort Benning, Lawson Field",5,7,63.1,60.8,92
+USW00013829,"Fort Benning, Lawson Field",5,8,67.5,62.2,83
+USW00013829,"Fort Benning, Lawson Field",5,9,71.7,62.3,72
+USW00013829,"Fort Benning, Lawson Field",5,10,75.3,62.0,63
+USW00013829,"Fort Benning, Lawson Field",5,11,78.0,61.2,56
+USW00013829,"Fort Benning, Lawson Field",5,12,80.0,60.5,52
+USW00013829,"Fort Benning, Lawson Field",5,13,81.5,60.1,48
+USW00013829,"Fort Benning, Lawson Field",5,14,82.5,59.7,46
+USW00013829,"Fort Benning, Lawson Field",5,15,82.9,59.4,45
+USW00013829,"Fort Benning, Lawson Field",5,16,82.9,59.3,45
+USW00013829,"Fort Benning, Lawson Field",5,17,82.1,59.3,46
+USW00013829,"Fort Benning, Lawson Field",5,18,80.5,59.9,49
+USW00013829,"Fort Benning, Lawson Field",5,19,76.6,62.3,61
+USW00013829,"Fort Benning, Lawson Field",5,20,71.1,62.7,75
+USW00013829,"Fort Benning, Lawson Field",5,21,68.4,62.5,81
+USW00013829,"Fort Benning, Lawson Field",5,22,66.8,62.0,85
+USW00013829,"Fort Benning, Lawson Field",5,23,65.5,61.6,87
+USW00013829,"Fort Benning, Lawson Field",6,0,71.3,68.4,91
+USW00013829,"Fort Benning, Lawson Field",6,1,70.4,68.2,93
+USW00013829,"Fort Benning, Lawson Field",6,2,69.7,67.8,94
+USW00013829,"Fort Benning, Lawson Field",6,3,69.1,67.5,95
+USW00013829,"Fort Benning, Lawson Field",6,4,68.6,67.2,95
+USW00013829,"Fort Benning, Lawson Field",6,5,68.2,66.9,96
+USW00013829,"Fort Benning, Lawson Field",6,6,68.1,66.9,96
+USW00013829,"Fort Benning, Lawson Field",6,7,70.9,68.8,93
+USW00013829,"Fort Benning, Lawson Field",6,8,74.5,69.5,84
+USW00013829,"Fort Benning, Lawson Field",6,9,78.1,69.7,75
+USW00013829,"Fort Benning, Lawson Field",6,10,81.3,69.6,68
+USW00013829,"Fort Benning, Lawson Field",6,11,83.7,69.0,62
+USW00013829,"Fort Benning, Lawson Field",6,12,85.5,68.4,57
+USW00013829,"Fort Benning, Lawson Field",6,13,86.8,67.9,54
+USW00013829,"Fort Benning, Lawson Field",6,14,87.5,67.5,52
+USW00013829,"Fort Benning, Lawson Field",6,15,87.7,67.2,51
+USW00013829,"Fort Benning, Lawson Field",6,16,87.2,67.1,51
+USW00013829,"Fort Benning, Lawson Field",6,17,86.3,67.2,53
+USW00013829,"Fort Benning, Lawson Field",6,18,84.8,67.5,56
+USW00013829,"Fort Benning, Lawson Field",6,19,81.9,69.1,65
+USW00013829,"Fort Benning, Lawson Field",6,20,77.3,69.7,77
+USW00013829,"Fort Benning, Lawson Field",6,21,74.8,69.4,83
+USW00013829,"Fort Benning, Lawson Field",6,22,73.4,69.3,87
+USW00013829,"Fort Benning, Lawson Field",6,23,72.3,68.9,89
+USW00013829,"Fort Benning, Lawson Field",7,0,74.1,71.5,92
+USW00013829,"Fort Benning, Lawson Field",7,1,73.4,71.2,93
+USW00013829,"Fort Benning, Lawson Field",7,2,72.7,70.9,94
+USW00013829,"Fort Benning, Lawson Field",7,3,72.1,70.6,95
+USW00013829,"Fort Benning, Lawson Field",7,4,71.7,70.3,95
+USW00013829,"Fort Benning, Lawson Field",7,5,71.3,70.1,96
+USW00013829,"Fort Benning, Lawson Field",7,6,71.1,70.0,96
+USW00013829,"Fort Benning, Lawson Field",7,7,73.2,71.5,94
+USW00013829,"Fort Benning, Lawson Field",7,8,76.4,72.3,87
+USW00013829,"Fort Benning, Lawson Field",7,9,79.9,72.6,78
+USW00013829,"Fort Benning, Lawson Field",7,10,83.3,72.7,70
+USW00013829,"Fort Benning, Lawson Field",7,11,85.8,72.2,64
+USW00013829,"Fort Benning, Lawson Field",7,12,87.6,71.7,59
+USW00013829,"Fort Benning, Lawson Field",7,13,88.9,71.2,56
+USW00013829,"Fort Benning, Lawson Field",7,14,89.4,70.7,54
+USW00013829,"Fort Benning, Lawson Field",7,15,89.5,70.6,54
+USW00013829,"Fort Benning, Lawson Field",7,16,89.0,70.4,54
+USW00013829,"Fort Benning, Lawson Field",7,17,87.9,70.6,57
+USW00013829,"Fort Benning, Lawson Field",7,18,86.3,71.1,61
+USW00013829,"Fort Benning, Lawson Field",7,19,83.5,72.2,69
+USW00013829,"Fort Benning, Lawson Field",7,20,79.4,72.6,80
+USW00013829,"Fort Benning, Lawson Field",7,21,77.2,72.4,85
+USW00013829,"Fort Benning, Lawson Field",7,22,76.0,72.2,88
+USW00013829,"Fort Benning, Lawson Field",7,23,75.0,71.9,90
+USW00013829,"Fort Benning, Lawson Field",8,0,73.5,71.3,93
+USW00013829,"Fort Benning, Lawson Field",8,1,72.8,71.0,94
+USW00013829,"Fort Benning, Lawson Field",8,2,72.2,70.6,95
+USW00013829,"Fort Benning, Lawson Field",8,3,71.7,70.3,95
+USW00013829,"Fort Benning, Lawson Field",8,4,71.3,70.0,96
+USW00013829,"Fort Benning, Lawson Field",8,5,71.0,69.8,96
+USW00013829,"Fort Benning, Lawson Field",8,6,70.8,69.6,96
+USW00013829,"Fort Benning, Lawson Field",8,7,71.9,70.5,95
+USW00013829,"Fort Benning, Lawson Field",8,8,75.1,71.7,89
+USW00013829,"Fort Benning, Lawson Field",8,9,78.7,72.2,81
+USW00013829,"Fort Benning, Lawson Field",8,10,82.1,72.3,72
+USW00013829,"Fort Benning, Lawson Field",8,11,84.9,71.9,65
+USW00013829,"Fort Benning, Lawson Field",8,12,86.9,71.3,60
+USW00013829,"Fort Benning, Lawson Field",8,13,88.3,70.8,56
+USW00013829,"Fort Benning, Lawson Field",8,14,89.0,70.5,54
+USW00013829,"Fort Benning, Lawson Field",8,15,89.2,70.3,54
+USW00013829,"Fort Benning, Lawson Field",8,16,88.7,70.0,54
+USW00013829,"Fort Benning, Lawson Field",8,17,87.7,70.2,56
+USW00013829,"Fort Benning, Lawson Field",8,18,85.9,70.8,61
+USW00013829,"Fort Benning, Lawson Field",8,19,82.1,72.3,72
+USW00013829,"Fort Benning, Lawson Field",8,20,78.0,72.3,83
+USW00013829,"Fort Benning, Lawson Field",8,21,76.2,72.1,87
+USW00013829,"Fort Benning, Lawson Field",8,22,75.1,71.9,90
+USW00013829,"Fort Benning, Lawson Field",8,23,74.2,71.5,91
+USW00013829,"Fort Benning, Lawson Field",9,0,68.5,65.6,91
+USW00013829,"Fort Benning, Lawson Field",9,1,67.8,65.3,92
+USW00013829,"Fort Benning, Lawson Field",9,2,67.2,64.9,93
+USW00013829,"Fort Benning, Lawson Field",9,3,66.7,64.6,93
+USW00013829,"Fort Benning, Lawson Field",9,4,66.2,64.3,93
+USW00013829,"Fort Benning, Lawson Field",9,5,66.0,64.1,94
+USW00013829,"Fort Benning, Lawson Field",9,6,65.7,63.9,94
+USW00013829,"Fort Benning, Lawson Field",9,7,66.0,64.1,93
+USW00013829,"Fort Benning, Lawson Field",9,8,69.6,66.1,89
+USW00013829,"Fort Benning, Lawson Field",9,9,73.8,66.6,78
+USW00013829,"Fort Benning, Lawson Field",9,10,77.8,66.6,69
+USW00013829,"Fort Benning, Lawson Field",9,11,80.8,66.2,61
+USW00013829,"Fort Benning, Lawson Field",9,12,82.9,65.5,56
+USW00013829,"Fort Benning, Lawson Field",9,13,84.4,64.9,52
+USW00013829,"Fort Benning, Lawson Field",9,14,85.2,64.7,50
+USW00013829,"Fort Benning, Lawson Field",9,15,85.7,64.4,49
+USW00013829,"Fort Benning, Lawson Field",9,16,85.4,64.3,49
+USW00013829,"Fort Benning, Lawson Field",9,17,84.5,64.4,51
+USW00013829,"Fort Benning, Lawson Field",9,18,81.9,65.6,58
+USW00013829,"Fort Benning, Lawson Field",9,19,76.3,67.1,73
+USW00013829,"Fort Benning, Lawson Field",9,20,73.0,66.9,81
+USW00013829,"Fort Benning, Lawson Field",9,21,71.5,66.7,85
+USW00013829,"Fort Benning, Lawson Field",9,22,70.2,66.2,87
+USW00013829,"Fort Benning, Lawson Field",9,23,69.1,65.8,89
+USW00013829,"Fort Benning, Lawson Field",10,0,58.4,55.4,90
+USW00013829,"Fort Benning, Lawson Field",10,1,57.6,54.8,90
+USW00013829,"Fort Benning, Lawson Field",10,2,56.9,54.3,91
+USW00013829,"Fort Benning, Lawson Field",10,3,56.3,54.0,92
+USW00013829,"Fort Benning, Lawson Field",10,4,55.9,53.7,92
+USW00013829,"Fort Benning, Lawson Field",10,5,55.6,53.5,93
+USW00013829,"Fort Benning, Lawson Field",10,6,55.5,53.4,93
+USW00013829,"Fort Benning, Lawson Field",10,7,55.2,53.2,93
+USW00013829,"Fort Benning, Lawson Field",10,8,58.1,55.2,90
+USW00013829,"Fort Benning, Lawson Field",10,9,62.4,56.8,82
+USW00013829,"Fort Benning, Lawson Field",10,10,67.1,57.0,70
+USW00013829,"Fort Benning, Lawson Field",10,11,71.1,56.6,60
+USW00013829,"Fort Benning, Lawson Field",10,12,73.7,56.0,54
+USW00013829,"Fort Benning, Lawson Field",10,13,75.6,55.6,50
+USW00013829,"Fort Benning, Lawson Field",10,14,76.6,55.4,48
+USW00013829,"Fort Benning, Lawson Field",10,15,77.1,55.2,47
+USW00013829,"Fort Benning, Lawson Field",10,16,76.9,55.0,47
+USW00013829,"Fort Benning, Lawson Field",10,17,75.6,55.4,50
+USW00013829,"Fort Benning, Lawson Field",10,18,70.4,57.6,64
+USW00013829,"Fort Benning, Lawson Field",10,19,65.3,57.8,77
+USW00013829,"Fort Benning, Lawson Field",10,20,62.9,57.2,82
+USW00013829,"Fort Benning, Lawson Field",10,21,61.2,56.6,85
+USW00013829,"Fort Benning, Lawson Field",10,22,60.0,56.1,87
+USW00013829,"Fort Benning, Lawson Field",10,23,58.9,55.5,88
+USW00013829,"Fort Benning, Lawson Field",11,0,48.5,44.9,87
+USW00013829,"Fort Benning, Lawson Field",11,1,47.8,44.4,88
+USW00013829,"Fort Benning, Lawson Field",11,2,47.0,44.0,89
+USW00013829,"Fort Benning, Lawson Field",11,3,46.6,43.7,90
+USW00013829,"Fort Benning, Lawson Field",11,4,46.2,43.5,90
+USW00013829,"Fort Benning, Lawson Field",11,5,45.8,43.2,90
+USW00013829,"Fort Benning, Lawson Field",11,6,45.5,42.9,91
+USW00013829,"Fort Benning, Lawson Field",11,7,45.2,42.7,91
+USW00013829,"Fort Benning, Lawson Field",11,8,46.4,43.5,90
+USW00013829,"Fort Benning, Lawson Field",11,9,50.9,45.9,83
+USW00013829,"Fort Benning, Lawson Field",11,10,55.5,46.7,72
+USW00013829,"Fort Benning, Lawson Field",11,11,60.1,46.6,61
+USW00013829,"Fort Benning, Lawson Field",11,12,63.3,46.3,54
+USW00013829,"Fort Benning, Lawson Field",11,13,65.5,45.9,49
+USW00013829,"Fort Benning, Lawson Field",11,14,66.9,45.6,46
+USW00013829,"Fort Benning, Lawson Field",11,15,67.4,45.3,45
+USW00013829,"Fort Benning, Lawson Field",11,16,67.1,45.3,45
+USW00013829,"Fort Benning, Lawson Field",11,17,65.2,45.8,50
+USW00013829,"Fort Benning, Lawson Field",11,18,58.8,47.1,65
+USW00013829,"Fort Benning, Lawson Field",11,19,55.0,47.2,75
+USW00013829,"Fort Benning, Lawson Field",11,20,52.8,46.7,80
+USW00013829,"Fort Benning, Lawson Field",11,21,51.3,46.1,82
+USW00013829,"Fort Benning, Lawson Field",11,22,50.1,45.7,85
+USW00013829,"Fort Benning, Lawson Field",11,23,49.1,45.1,86
+USW00013829,"Fort Benning, Lawson Field",12,0,44.0,40.2,86
+USW00013829,"Fort Benning, Lawson Field",12,1,43.5,39.9,87
+USW00013829,"Fort Benning, Lawson Field",12,2,42.9,39.6,88
+USW00013829,"Fort Benning, Lawson Field",12,3,42.5,39.4,89
+USW00013829,"Fort Benning, Lawson Field",12,4,42.3,39.2,89
+USW00013829,"Fort Benning, Lawson Field",12,5,41.9,38.9,89
+USW00013829,"Fort Benning, Lawson Field",12,6,41.7,38.8,89
+USW00013829,"Fort Benning, Lawson Field",12,7,41.5,38.7,90
+USW00013829,"Fort Benning, Lawson Field",12,8,41.4,38.6,90
+USW00013829,"Fort Benning, Lawson Field",12,9,44.4,40.5,86
+USW00013829,"Fort Benning, Lawson Field",12,10,48.1,41.6,78
+USW00013829,"Fort Benning, Lawson Field",12,11,51.8,41.8,69
+USW00013829,"Fort Benning, Lawson Field",12,12,54.9,41.5,61
+USW00013829,"Fort Benning, Lawson Field",12,13,57.3,41.6,56
+USW00013829,"Fort Benning, Lawson Field",12,14,58.8,41.2,52
+USW00013829,"Fort Benning, Lawson Field",12,15,59.4,41.1,51
+USW00013829,"Fort Benning, Lawson Field",12,16,59.3,41.0,51
+USW00013829,"Fort Benning, Lawson Field",12,17,57.7,41.3,54
+USW00013829,"Fort Benning, Lawson Field",12,18,52.8,42.2,67
+USW00013829,"Fort Benning, Lawson Field",12,19,49.6,42.1,75
+USW00013829,"Fort Benning, Lawson Field",12,20,47.7,41.8,80
+USW00013829,"Fort Benning, Lawson Field",12,21,46.5,41.3,82
+USW00013829,"Fort Benning, Lawson Field",12,22,45.4,40.8,84
+USW00013829,"Fort Benning, Lawson Field",12,23,44.7,40.5,85
+USW00013869,Albany,1,0,46.5,39.9,78
+USW00013869,Albany,1,1,45.8,39.7,79
+USW00013869,Albany,1,2,45.0,39.3,80
+USW00013869,Albany,1,3,44.6,39.1,81
+USW00013869,Albany,1,4,44.0,38.8,82
+USW00013869,Albany,1,5,43.5,38.6,83
+USW00013869,Albany,1,6,43.1,38.4,83
+USW00013869,Albany,1,7,42.6,38.0,83
+USW00013869,Albany,1,8,42.5,37.8,83
+USW00013869,Albany,1,9,45.4,39.3,79
+USW00013869,Albany,1,10,48.8,39.6,70
+USW00013869,Albany,1,11,52.5,39.6,62
+USW00013869,Albany,1,12,55.2,39.4,55
+USW00013869,Albany,1,13,57.4,39.1,50
+USW00013869,Albany,1,14,58.7,38.9,48
+USW00013869,Albany,1,15,59.6,38.6,46
+USW00013869,Albany,1,16,59.9,38.8,46
+USW00013869,Albany,1,17,59.0,38.8,47
+USW00013869,Albany,1,18,56.0,39.6,54
+USW00013869,Albany,1,19,52.5,40.4,63
+USW00013869,Albany,1,20,50.4,40.4,69
+USW00013869,Albany,1,21,49.1,40.4,72
+USW00013869,Albany,1,22,48.1,40.0,73
+USW00013869,Albany,1,23,47.4,40.0,75
+USW00013869,Albany,2,0,49.5,42.4,76
+USW00013869,Albany,2,1,48.7,42.3,78
+USW00013869,Albany,2,2,47.9,42.0,80
+USW00013869,Albany,2,3,47.2,41.8,81
+USW00013869,Albany,2,4,46.7,41.5,82
+USW00013869,Albany,2,5,46.2,41.2,83
+USW00013869,Albany,2,6,45.9,41.2,84
+USW00013869,Albany,2,7,45.6,41.0,84
+USW00013869,Albany,2,8,46.0,41.3,84
+USW00013869,Albany,2,9,49.2,42.4,77
+USW00013869,Albany,2,10,53.0,42.6,68
+USW00013869,Albany,2,11,56.3,42.1,59
+USW00013869,Albany,2,12,59.1,41.9,53
+USW00013869,Albany,2,13,61.3,41.8,49
+USW00013869,Albany,2,14,62.6,41.4,46
+USW00013869,Albany,2,15,63.4,41.0,44
+USW00013869,Albany,2,16,63.7,40.9,43
+USW00013869,Albany,2,17,63.1,41.0,44
+USW00013869,Albany,2,18,61.2,41.4,48
+USW00013869,Albany,2,19,57.4,42.6,58
+USW00013869,Albany,2,20,54.6,42.9,64
+USW00013869,Albany,2,21,52.8,43.0,69
+USW00013869,Albany,2,22,51.7,42.9,72
+USW00013869,Albany,2,23,50.7,42.8,74
+USW00013869,Albany,3,0,55.4,47.1,74
+USW00013869,Albany,3,1,54.3,46.9,76
+USW00013869,Albany,3,2,53.3,46.7,78
+USW00013869,Albany,3,3,52.4,46.5,80
+USW00013869,Albany,3,4,51.7,46.3,82
+USW00013869,Albany,3,5,51.0,46.1,83
+USW00013869,Albany,3,6,50.4,45.8,84
+USW00013869,Albany,3,7,50.1,45.8,85
+USW00013869,Albany,3,8,52.7,47.1,81
+USW00013869,Albany,3,9,56.8,47.8,72
+USW00013869,Albany,3,10,60.6,47.3,61
+USW00013869,Albany,3,11,63.9,46.8,54
+USW00013869,Albany,3,12,66.5,46.6,49
+USW00013869,Albany,3,13,68.3,46.2,45
+USW00013869,Albany,3,14,69.5,45.6,42
+USW00013869,Albany,3,15,70.3,45.5,41
+USW00013869,Albany,3,16,70.6,45.3,40
+USW00013869,Albany,3,17,70.2,45.0,40
+USW00013869,Albany,3,18,68.8,45.3,43
+USW00013869,Albany,3,19,65.0,46.2,51
+USW00013869,Albany,3,20,61.6,47.1,59
+USW00013869,Albany,3,21,59.5,47.6,65
+USW00013869,Albany,3,22,58.1,47.6,68
+USW00013869,Albany,3,23,56.8,47.5,71
+USW00013869,Albany,4,0,61.8,54.4,77
+USW00013869,Albany,4,1,60.7,54.2,79
+USW00013869,Albany,4,2,59.6,54.0,82
+USW00013869,Albany,4,3,58.7,53.8,84
+USW00013869,Albany,4,4,57.8,53.4,85
+USW00013869,Albany,4,5,57.2,53.2,86
+USW00013869,Albany,4,6,56.6,52.8,87
+USW00013869,Albany,4,7,57.4,53.5,87
+USW00013869,Albany,4,8,61.4,54.8,79
+USW00013869,Albany,4,9,65.6,54.8,68
+USW00013869,Albany,4,10,69.1,54.1,59
+USW00013869,Albany,4,11,71.8,53.5,52
+USW00013869,Albany,4,12,73.9,53.0,48
+USW00013869,Albany,4,13,75.4,52.5,45
+USW00013869,Albany,4,14,76.6,52.1,42
+USW00013869,Albany,4,15,77.2,51.9,41
+USW00013869,Albany,4,16,77.5,51.6,40
+USW00013869,Albany,4,17,77.0,51.4,41
+USW00013869,Albany,4,18,75.6,51.7,43
+USW00013869,Albany,4,19,72.6,52.8,50
+USW00013869,Albany,4,20,68.5,54.1,60
+USW00013869,Albany,4,21,66.1,54.4,66
+USW00013869,Albany,4,22,64.3,54.7,71
+USW00013869,Albany,4,23,63.1,54.7,74
+USW00013869,Albany,5,0,69.2,61.4,76
+USW00013869,Albany,5,1,68.1,61.4,79
+USW00013869,Albany,5,2,67.0,61.2,82
+USW00013869,Albany,5,3,66.2,61.1,84
+USW00013869,Albany,5,4,65.4,61.0,86
+USW00013869,Albany,5,5,64.7,60.8,87
+USW00013869,Albany,5,6,64.2,60.5,88
+USW00013869,Albany,5,7,66.4,61.8,85
+USW00013869,Albany,5,8,70.3,62.6,77
+USW00013869,Albany,5,9,74.2,62.5,67
+USW00013869,Albany,5,10,77.4,61.9,59
+USW00013869,Albany,5,11,80.0,61.2,53
+USW00013869,Albany,5,12,82.0,60.6,48
+USW00013869,Albany,5,13,83.3,59.9,45
+USW00013869,Albany,5,14,84.2,59.4,43
+USW00013869,Albany,5,15,84.7,59.1,42
+USW00013869,Albany,5,16,84.7,58.8,42
+USW00013869,Albany,5,17,84.1,58.8,42
+USW00013869,Albany,5,18,82.7,59.1,45
+USW00013869,Albany,5,19,80.1,59.9,50
+USW00013869,Albany,5,20,76.2,61.0,59
+USW00013869,Albany,5,21,73.6,61.3,65
+USW00013869,Albany,5,22,71.9,61.6,70
+USW00013869,Albany,5,23,70.6,61.6,73
+USW00013869,Albany,6,0,74.9,69.0,82
+USW00013869,Albany,6,1,74.0,68.9,84
+USW00013869,Albany,6,2,73.2,68.9,86
+USW00013869,Albany,6,3,72.6,68.8,88
+USW00013869,Albany,6,4,72.0,68.8,89
+USW00013869,Albany,6,5,71.6,68.6,90
+USW00013869,Albany,6,6,71.4,68.6,91
+USW00013869,Albany,6,7,73.3,69.5,88
+USW00013869,Albany,6,8,76.4,69.9,80
+USW00013869,Albany,6,9,79.9,70.0,72
+USW00013869,Albany,6,10,82.7,69.7,65
+USW00013869,Albany,6,11,85.0,69.1,59
+USW00013869,Albany,6,12,86.8,68.4,54
+USW00013869,Albany,6,13,87.9,67.8,51
+USW00013869,Albany,6,14,88.3,67.3,50
+USW00013869,Albany,6,15,88.5,67.0,49
+USW00013869,Albany,6,16,88.1,66.9,50
+USW00013869,Albany,6,17,86.9,66.9,51
+USW00013869,Albany,6,18,85.6,67.1,54
+USW00013869,Albany,6,19,83.3,67.8,60
+USW00013869,Albany,6,20,80.2,68.6,68
+USW00013869,Albany,6,21,78.2,68.8,73
+USW00013869,Albany,6,22,77.0,69.0,77
+USW00013869,Albany,6,23,75.9,69.1,80
+USW00013869,Albany,7,0,76.5,71.9,86
+USW00013869,Albany,7,1,75.7,71.7,87
+USW00013869,Albany,7,2,75.1,71.6,89
+USW00013869,Albany,7,3,74.6,71.5,90
+USW00013869,Albany,7,4,74.2,71.4,91
+USW00013869,Albany,7,5,73.9,71.3,92
+USW00013869,Albany,7,6,73.6,71.2,92
+USW00013869,Albany,7,7,74.9,72.0,91
+USW00013869,Albany,7,8,78.0,72.6,84
+USW00013869,Albany,7,9,81.4,72.9,76
+USW00013869,Albany,7,10,84.4,72.7,68
+USW00013869,Albany,7,11,86.7,72.2,62
+USW00013869,Albany,7,12,88.4,71.6,58
+USW00013869,Albany,7,13,89.5,71.1,55
+USW00013869,Albany,7,14,89.9,70.6,53
+USW00013869,Albany,7,15,89.6,70.4,53
+USW00013869,Albany,7,16,88.9,70.3,54
+USW00013869,Albany,7,17,87.8,70.4,56
+USW00013869,Albany,7,18,86.1,70.6,60
+USW00013869,Albany,7,19,84.0,71.2,66
+USW00013869,Albany,7,20,81.2,71.9,73
+USW00013869,Albany,7,21,79.4,72.0,78
+USW00013869,Albany,7,22,78.2,72.0,81
+USW00013869,Albany,7,23,77.3,72.0,84
+USW00013869,Albany,8,0,76.2,71.9,87
+USW00013869,Albany,8,1,75.6,71.8,88
+USW00013869,Albany,8,2,75.0,71.8,90
+USW00013869,Albany,8,3,74.5,71.6,91
+USW00013869,Albany,8,4,74.0,71.5,92
+USW00013869,Albany,8,5,73.7,71.3,92
+USW00013869,Albany,8,6,73.5,71.3,93
+USW00013869,Albany,8,7,74.2,71.7,92
+USW00013869,Albany,8,8,76.8,72.4,86
+USW00013869,Albany,8,9,80.2,72.8,78
+USW00013869,Albany,8,10,83.3,72.7,71
+USW00013869,Albany,8,11,85.9,72.2,64
+USW00013869,Albany,8,12,87.7,71.6,59
+USW00013869,Albany,8,13,88.8,71.1,56
+USW00013869,Albany,8,14,89.2,70.7,54
+USW00013869,Albany,8,15,89.3,70.4,54
+USW00013869,Albany,8,16,88.6,70.2,55
+USW00013869,Albany,8,17,87.4,70.4,57
+USW00013869,Albany,8,18,85.7,70.6,61
+USW00013869,Albany,8,19,83.1,71.3,68
+USW00013869,Albany,8,20,80.5,71.9,75
+USW00013869,Albany,8,21,78.9,72.0,79
+USW00013869,Albany,8,22,77.8,72.0,82
+USW00013869,Albany,8,23,77.0,72.0,85
+USW00013869,Albany,9,0,72.6,67.4,84
+USW00013869,Albany,9,1,71.9,67.3,85
+USW00013869,Albany,9,2,71.2,67.1,87
+USW00013869,Albany,9,3,70.7,66.9,88
+USW00013869,Albany,9,4,70.1,66.6,89
+USW00013869,Albany,9,5,69.7,66.5,90
+USW00013869,Albany,9,6,69.3,66.2,90
+USW00013869,Albany,9,7,69.5,66.4,90
+USW00013869,Albany,9,8,72.3,67.3,84
+USW00013869,Albany,9,9,76.1,67.8,76
+USW00013869,Albany,9,10,79.5,67.7,67
+USW00013869,Albany,9,11,82.2,67.3,61
+USW00013869,Albany,9,12,84.2,66.7,56
+USW00013869,Albany,9,13,85.5,66.2,52
+USW00013869,Albany,9,14,86.3,65.7,50
+USW00013869,Albany,9,15,86.6,65.4,49
+USW00013869,Albany,9,16,86.2,65.2,50
+USW00013869,Albany,9,17,85.1,65.3,52
+USW00013869,Albany,9,18,83.0,65.8,56
+USW00013869,Albany,9,19,79.5,67.0,66
+USW00013869,Albany,9,20,76.9,67.4,72
+USW00013869,Albany,9,21,75.4,67.4,76
+USW00013869,Albany,9,22,74.3,67.4,79
+USW00013869,Albany,9,23,73.3,67.3,81
+USW00013869,Albany,10,0,63.4,57.8,82
+USW00013869,Albany,10,1,62.5,57.5,84
+USW00013869,Albany,10,2,61.8,57.2,85
+USW00013869,Albany,10,3,61.1,56.9,86
+USW00013869,Albany,10,4,60.4,56.6,87
+USW00013869,Albany,10,5,60.0,56.4,88
+USW00013869,Albany,10,6,59.6,56.2,88
+USW00013869,Albany,10,7,59.3,56.0,89
+USW00013869,Albany,10,8,61.9,57.3,85
+USW00013869,Albany,10,9,66.3,58.1,75
+USW00013869,Albany,10,10,70.4,58.1,65
+USW00013869,Albany,10,11,73.8,57.7,57
+USW00013869,Albany,10,12,76.2,57.3,52
+USW00013869,Albany,10,13,77.7,56.8,48
+USW00013869,Albany,10,14,78.7,56.3,46
+USW00013869,Albany,10,15,79.2,56.1,45
+USW00013869,Albany,10,16,79.0,55.8,45
+USW00013869,Albany,10,17,77.7,56.1,47
+USW00013869,Albany,10,18,74.2,57.4,56
+USW00013869,Albany,10,19,70.1,58.3,66
+USW00013869,Albany,10,20,67.8,58.4,72
+USW00013869,Albany,10,21,66.3,58.2,75
+USW00013869,Albany,10,22,65.2,58.0,78
+USW00013869,Albany,10,23,64.0,57.7,80
+USW00013869,Albany,11,0,53.3,47.2,80
+USW00013869,Albany,11,1,52.4,46.8,81
+USW00013869,Albany,11,2,51.7,46.5,82
+USW00013869,Albany,11,3,51.1,46.1,83
+USW00013869,Albany,11,4,50.4,45.9,84
+USW00013869,Albany,11,5,50.0,45.6,85
+USW00013869,Albany,11,6,49.8,45.6,86
+USW00013869,Albany,11,7,49.4,45.3,86
+USW00013869,Albany,11,8,50.8,46.3,85
+USW00013869,Albany,11,9,55.0,47.7,76
+USW00013869,Albany,11,10,59.5,47.9,66
+USW00013869,Albany,11,11,63.2,47.8,57
+USW00013869,Albany,11,12,65.8,47.5,52
+USW00013869,Albany,11,13,67.9,47.2,48
+USW00013869,Albany,11,14,68.9,46.8,45
+USW00013869,Albany,11,15,69.7,46.6,44
+USW00013869,Albany,11,16,69.2,46.4,44
+USW00013869,Albany,11,17,67.6,46.9,47
+USW00013869,Albany,11,18,62.9,48.4,59
+USW00013869,Albany,11,19,59.7,48.9,67
+USW00013869,Albany,11,20,57.6,48.5,72
+USW00013869,Albany,11,21,56.2,48.3,75
+USW00013869,Albany,11,22,55.0,47.8,77
+USW00013869,Albany,11,23,54.1,47.4,78
+USW00013869,Albany,12,0,48.7,43.2,81
+USW00013869,Albany,12,1,47.9,42.9,82
+USW00013869,Albany,12,2,47.3,42.4,83
+USW00013869,Albany,12,3,46.9,42.2,84
+USW00013869,Albany,12,4,46.5,42.0,84
+USW00013869,Albany,12,5,46.0,41.9,85
+USW00013869,Albany,12,6,45.7,41.6,85
+USW00013869,Albany,12,7,45.4,41.3,85
+USW00013869,Albany,12,8,45.5,41.4,85
+USW00013869,Albany,12,9,48.4,42.8,81
+USW00013869,Albany,12,10,52.0,43.4,72
+USW00013869,Albany,12,11,55.3,43.3,64
+USW00013869,Albany,12,12,58.1,43.2,58
+USW00013869,Albany,12,13,60.0,42.9,53
+USW00013869,Albany,12,14,61.3,42.7,50
+USW00013869,Albany,12,15,62.0,42.6,49
+USW00013869,Albany,12,16,61.8,42.7,50
+USW00013869,Albany,12,17,60.4,42.9,52
+USW00013869,Albany,12,18,56.5,44.0,63
+USW00013869,Albany,12,19,53.7,44.3,70
+USW00013869,Albany,12,20,52.0,43.9,74
+USW00013869,Albany,12,21,50.8,43.8,77
+USW00013869,Albany,12,22,49.8,43.3,78
+USW00013869,Albany,12,23,49.3,43.2,80
+USW00093845,Valdosta,1,0,47.6,42.2,82
+USW00093845,Valdosta,1,1,47.0,41.8,82
+USW00093845,Valdosta,1,2,46.4,41.6,83
+USW00093845,Valdosta,1,3,46.1,41.5,84
+USW00093845,Valdosta,1,4,45.5,41.1,84
+USW00093845,Valdosta,1,5,45.3,41.0,85
+USW00093845,Valdosta,1,6,45.0,40.7,85
+USW00093845,Valdosta,1,7,44.5,40.4,85
+USW00093845,Valdosta,1,8,44.7,40.5,85
+USW00093845,Valdosta,1,9,48.2,42.1,79
+USW00093845,Valdosta,1,10,52.0,42.6,70
+USW00093845,Valdosta,1,11,55.3,42.3,62
+USW00093845,Valdosta,1,12,58.2,42.4,56
+USW00093845,Valdosta,1,13,60.2,42.1,51
+USW00093845,Valdosta,1,14,61.5,41.9,49
+USW00093845,Valdosta,1,15,62.2,41.7,47
+USW00093845,Valdosta,1,16,62.0,41.6,47
+USW00093845,Valdosta,1,17,60.8,41.7,49
+USW00093845,Valdosta,1,18,57.1,43.0,59
+USW00093845,Valdosta,1,19,53.2,43.4,69
+USW00093845,Valdosta,1,20,51.3,43.3,74
+USW00093845,Valdosta,1,21,50.2,43.1,77
+USW00093845,Valdosta,1,22,49.3,42.9,79
+USW00093845,Valdosta,1,23,48.4,42.5,80
+USW00093845,Valdosta,2,0,50.7,45.1,81
+USW00093845,Valdosta,2,1,49.9,44.6,82
+USW00093845,Valdosta,2,2,49.2,44.3,83
+USW00093845,Valdosta,2,3,48.7,44.2,84
+USW00093845,Valdosta,2,4,48.1,43.8,85
+USW00093845,Valdosta,2,5,47.8,43.6,85
+USW00093845,Valdosta,2,6,47.5,43.4,86
+USW00093845,Valdosta,2,7,47.2,43.2,86
+USW00093845,Valdosta,2,8,48.4,44.0,85
+USW00093845,Valdosta,2,9,52.1,45.1,77
+USW00093845,Valdosta,2,10,55.8,45.1,67
+USW00093845,Valdosta,2,11,59.1,44.7,59
+USW00093845,Valdosta,2,12,61.7,44.6,54
+USW00093845,Valdosta,2,13,63.7,44.4,49
+USW00093845,Valdosta,2,14,65.1,44.0,46
+USW00093845,Valdosta,2,15,65.8,43.8,45
+USW00093845,Valdosta,2,16,66.0,43.8,45
+USW00093845,Valdosta,2,17,65.0,43.7,46
+USW00093845,Valdosta,2,18,62.4,44.5,52
+USW00093845,Valdosta,2,19,57.9,45.4,63
+USW00093845,Valdosta,2,20,55.5,45.9,70
+USW00093845,Valdosta,2,21,54.0,45.8,74
+USW00093845,Valdosta,2,22,52.7,45.7,77
+USW00093845,Valdosta,2,23,51.8,45.6,79
+USW00093845,Valdosta,3,0,55.6,49.6,80
+USW00093845,Valdosta,3,1,54.6,49.2,82
+USW00093845,Valdosta,3,2,53.8,48.9,83
+USW00093845,Valdosta,3,3,53.2,48.7,84
+USW00093845,Valdosta,3,4,52.5,48.3,85
+USW00093845,Valdosta,3,5,51.9,48.0,86
+USW00093845,Valdosta,3,6,51.5,47.7,87
+USW00093845,Valdosta,3,7,51.4,47.6,87
+USW00093845,Valdosta,3,8,54.9,49.6,82
+USW00093845,Valdosta,3,9,59.2,49.7,71
+USW00093845,Valdosta,3,10,63.1,49.1,60
+USW00093845,Valdosta,3,11,66.3,48.7,53
+USW00093845,Valdosta,3,12,68.8,48.4,48
+USW00093845,Valdosta,3,13,70.5,47.9,45
+USW00093845,Valdosta,3,14,71.6,47.6,42
+USW00093845,Valdosta,3,15,72.2,47.1,41
+USW00093845,Valdosta,3,16,72.2,47.0,41
+USW00093845,Valdosta,3,17,71.3,47.1,42
+USW00093845,Valdosta,3,18,69.2,47.4,46
+USW00093845,Valdosta,3,19,64.7,49.0,57
+USW00093845,Valdosta,3,20,61.4,49.7,65
+USW00093845,Valdosta,3,21,59.4,49.9,71
+USW00093845,Valdosta,3,22,58.0,50.0,75
+USW00093845,Valdosta,3,23,56.8,49.9,78
+USW00093845,Valdosta,4,0,61.1,55.7,82
+USW00093845,Valdosta,4,1,60.0,55.3,85
+USW00093845,Valdosta,4,2,59.1,55.0,86
+USW00093845,Valdosta,4,3,58.4,54.7,88
+USW00093845,Valdosta,4,4,57.7,54.4,89
+USW00093845,Valdosta,4,5,57.2,54.0,89
+USW00093845,Valdosta,4,6,57.0,54.0,90
+USW00093845,Valdosta,4,7,58.6,55.1,88
+USW00093845,Valdosta,4,8,63.1,56.5,79
+USW00093845,Valdosta,4,9,67.3,56.3,68
+USW00093845,Valdosta,4,10,70.9,55.7,59
+USW00093845,Valdosta,4,11,73.5,54.9,52
+USW00093845,Valdosta,4,12,75.4,54.4,48
+USW00093845,Valdosta,4,13,76.8,54.0,45
+USW00093845,Valdosta,4,14,77.8,53.6,43
+USW00093845,Valdosta,4,15,78.4,53.4,42
+USW00093845,Valdosta,4,16,78.2,53.2,42
+USW00093845,Valdosta,4,17,77.5,53.3,43
+USW00093845,Valdosta,4,18,75.8,53.9,47
+USW00093845,Valdosta,4,19,71.4,55.2,57
+USW00093845,Valdosta,4,20,67.3,55.9,67
+USW00093845,Valdosta,4,21,65.3,56.0,72
+USW00093845,Valdosta,4,22,63.8,56.1,76
+USW00093845,Valdosta,4,23,62.5,56.0,79
+USW00093845,Valdosta,5,0,68.0,62.7,83
+USW00093845,Valdosta,5,1,66.8,62.5,86
+USW00093845,Valdosta,5,2,65.8,62.2,88
+USW00093845,Valdosta,5,3,65.1,61.8,89
+USW00093845,Valdosta,5,4,64.4,61.5,90
+USW00093845,Valdosta,5,5,63.9,61.3,91
+USW00093845,Valdosta,5,6,63.8,61.2,91
+USW00093845,Valdosta,5,7,67.0,63.1,87
+USW00093845,Valdosta,5,8,71.3,64.0,78
+USW00093845,Valdosta,5,9,75.2,63.7,67
+USW00093845,Valdosta,5,10,78.3,63.2,60
+USW00093845,Valdosta,5,11,80.9,62.2,53
+USW00093845,Valdosta,5,12,82.6,61.4,49
+USW00093845,Valdosta,5,13,83.8,60.9,46
+USW00093845,Valdosta,5,14,84.7,60.4,44
+USW00093845,Valdosta,5,15,84.9,60.3,43
+USW00093845,Valdosta,5,16,84.6,60.1,44
+USW00093845,Valdosta,5,17,83.8,60.3,45
+USW00093845,Valdosta,5,18,82.1,60.7,48
+USW00093845,Valdosta,5,19,78.5,62.3,58
+USW00093845,Valdosta,5,20,74.4,62.8,67
+USW00093845,Valdosta,5,21,72.3,63.0,73
+USW00093845,Valdosta,5,22,70.8,63.1,77
+USW00093845,Valdosta,5,23,69.5,63.1,80
+USW00093845,Valdosta,6,0,73.6,69.8,88
+USW00093845,Valdosta,6,1,72.8,69.6,90
+USW00093845,Valdosta,6,2,72.1,69.5,92
+USW00093845,Valdosta,6,3,71.5,69.2,92
+USW00093845,Valdosta,6,4,71.1,69.0,93
+USW00093845,Valdosta,6,5,70.7,68.8,94
+USW00093845,Valdosta,6,6,70.7,68.9,94
+USW00093845,Valdosta,6,7,73.6,70.5,90
+USW00093845,Valdosta,6,8,77.2,71.1,82
+USW00093845,Valdosta,6,9,80.6,71.1,73
+USW00093845,Valdosta,6,10,83.4,70.7,66
+USW00093845,Valdosta,6,11,85.5,70.0,60
+USW00093845,Valdosta,6,12,87.0,69.4,56
+USW00093845,Valdosta,6,13,87.9,68.8,53
+USW00093845,Valdosta,6,14,88.3,68.5,52
+USW00093845,Valdosta,6,15,87.9,68.2,52
+USW00093845,Valdosta,6,16,87.1,68.2,54
+USW00093845,Valdosta,6,17,86.0,68.4,56
+USW00093845,Valdosta,6,18,84.3,68.8,60
+USW00093845,Valdosta,6,19,81.6,69.6,67
+USW00093845,Valdosta,6,20,78.3,70.0,76
+USW00093845,Valdosta,6,21,76.6,70.1,80
+USW00093845,Valdosta,6,22,75.5,70.1,83
+USW00093845,Valdosta,6,23,74.6,70.0,86
+USW00093845,Valdosta,7,0,75.5,72.3,90
+USW00093845,Valdosta,7,1,74.8,72.1,91
+USW00093845,Valdosta,7,2,74.2,71.9,93
+USW00093845,Valdosta,7,3,73.8,71.7,93
+USW00093845,Valdosta,7,4,73.4,71.5,94
+USW00093845,Valdosta,7,5,73.0,71.3,94
+USW00093845,Valdosta,7,6,72.9,71.3,95
+USW00093845,Valdosta,7,7,75.3,72.7,92
+USW00093845,Valdosta,7,8,78.9,73.6,84
+USW00093845,Valdosta,7,9,82.4,73.7,75
+USW00093845,Valdosta,7,10,85.2,73.4,68
+USW00093845,Valdosta,7,11,87.3,72.8,62
+USW00093845,Valdosta,7,12,88.7,72.3,59
+USW00093845,Valdosta,7,13,89.4,71.7,56
+USW00093845,Valdosta,7,14,89.6,71.4,55
+USW00093845,Valdosta,7,15,89.2,71.3,56
+USW00093845,Valdosta,7,16,88.3,71.3,57
+USW00093845,Valdosta,7,17,87.0,71.5,60
+USW00093845,Valdosta,7,18,85.0,71.7,65
+USW00093845,Valdosta,7,19,82.5,72.5,72
+USW00093845,Valdosta,7,20,79.5,72.7,80
+USW00093845,Valdosta,7,21,78.0,72.7,84
+USW00093845,Valdosta,7,22,77.1,72.6,86
+USW00093845,Valdosta,7,23,76.3,72.5,88
+USW00093845,Valdosta,8,0,75.4,72.4,91
+USW00093845,Valdosta,8,1,74.8,72.3,92
+USW00093845,Valdosta,8,2,74.2,72.1,93
+USW00093845,Valdosta,8,3,73.8,71.9,94
+USW00093845,Valdosta,8,4,73.4,71.6,94
+USW00093845,Valdosta,8,5,73.2,71.5,94
+USW00093845,Valdosta,8,6,73.0,71.4,95
+USW00093845,Valdosta,8,7,74.4,72.4,93
+USW00093845,Valdosta,8,8,77.8,73.5,87
+USW00093845,Valdosta,8,9,81.3,73.8,78
+USW00093845,Valdosta,8,10,84.3,73.5,70
+USW00093845,Valdosta,8,11,86.5,73.0,64
+USW00093845,Valdosta,8,12,88.1,72.4,60
+USW00093845,Valdosta,8,13,88.9,71.9,57
+USW00093845,Valdosta,8,14,89.2,71.5,56
+USW00093845,Valdosta,8,15,88.8,71.4,57
+USW00093845,Valdosta,8,16,88.0,71.4,58
+USW00093845,Valdosta,8,17,86.7,71.5,61
+USW00093845,Valdosta,8,18,84.8,71.9,66
+USW00093845,Valdosta,8,19,81.8,72.8,74
+USW00093845,Valdosta,8,20,79.1,72.9,81
+USW00093845,Valdosta,8,21,77.8,72.8,84
+USW00093845,Valdosta,8,22,77.0,72.7,87
+USW00093845,Valdosta,8,23,76.1,72.5,89
+USW00093845,Valdosta,9,0,72.1,68.6,89
+USW00093845,Valdosta,9,1,71.4,68.4,90
+USW00093845,Valdosta,9,2,70.9,68.2,91
+USW00093845,Valdosta,9,3,70.5,68.0,92
+USW00093845,Valdosta,9,4,70.0,67.7,92
+USW00093845,Valdosta,9,5,69.7,67.5,93
+USW00093845,Valdosta,9,6,69.4,67.2,93
+USW00093845,Valdosta,9,7,70.0,67.7,92
+USW00093845,Valdosta,9,8,73.4,69.0,86
+USW00093845,Valdosta,9,9,77.2,69.5,77
+USW00093845,Valdosta,9,10,80.5,69.4,69
+USW00093845,Valdosta,9,11,82.9,68.8,63
+USW00093845,Valdosta,9,12,84.5,68.3,58
+USW00093845,Valdosta,9,13,85.6,67.9,56
+USW00093845,Valdosta,9,14,86.3,67.7,54
+USW00093845,Valdosta,9,15,86.1,67.5,54
+USW00093845,Valdosta,9,16,85.4,67.4,55
+USW00093845,Valdosta,9,17,84.1,67.6,58
+USW00093845,Valdosta,9,18,81.8,68.4,64
+USW00093845,Valdosta,9,19,77.8,69.1,75
+USW00093845,Valdosta,9,20,75.8,69.0,80
+USW00093845,Valdosta,9,21,74.5,68.9,83
+USW00093845,Valdosta,9,22,73.6,68.8,85
+USW00093845,Valdosta,9,23,72.7,68.6,87
+USW00093845,Valdosta,10,0,63.5,59.7,87
+USW00093845,Valdosta,10,1,62.8,59.4,89
+USW00093845,Valdosta,10,2,62.2,59.0,89
+USW00093845,Valdosta,10,3,61.7,58.7,90
+USW00093845,Valdosta,10,4,61.3,58.4,90
+USW00093845,Valdosta,10,5,60.8,58.0,91
+USW00093845,Valdosta,10,6,60.5,57.7,91
+USW00093845,Valdosta,10,7,60.5,57.8,91
+USW00093845,Valdosta,10,8,64.0,59.7,86
+USW00093845,Valdosta,10,9,68.2,60.5,76
+USW00093845,Valdosta,10,10,72.2,60.4,66
+USW00093845,Valdosta,10,11,75.1,60.0,59
+USW00093845,Valdosta,10,12,77.1,59.5,55
+USW00093845,Valdosta,10,13,78.6,59.3,52
+USW00093845,Valdosta,10,14,79.4,58.9,50
+USW00093845,Valdosta,10,15,79.6,58.6,49
+USW00093845,Valdosta,10,16,79.1,58.7,50
+USW00093845,Valdosta,10,17,77.3,59.1,53
+USW00093845,Valdosta,10,18,73.0,60.8,66
+USW00093845,Valdosta,10,19,68.9,61.0,76
+USW00093845,Valdosta,10,20,67.2,60.8,80
+USW00093845,Valdosta,10,21,66.0,60.5,82
+USW00093845,Valdosta,10,22,65.0,60.2,84
+USW00093845,Valdosta,10,23,64.1,59.8,86
+USW00093845,Valdosta,11,0,54.3,49.9,85
+USW00093845,Valdosta,11,1,53.3,49.3,86
+USW00093845,Valdosta,11,2,52.9,49.0,87
+USW00093845,Valdosta,11,3,52.4,48.7,87
+USW00093845,Valdosta,11,4,52.1,48.5,88
+USW00093845,Valdosta,11,5,51.6,48.1,88
+USW00093845,Valdosta,11,6,51.2,47.9,88
+USW00093845,Valdosta,11,7,50.9,47.7,89
+USW00093845,Valdosta,11,8,53.3,49.2,86
+USW00093845,Valdosta,11,9,57.7,50.6,77
+USW00093845,Valdosta,11,10,61.9,50.8,67
+USW00093845,Valdosta,11,11,65.5,50.8,59
+USW00093845,Valdosta,11,12,67.9,50.5,54
+USW00093845,Valdosta,11,13,69.5,50.3,50
+USW00093845,Valdosta,11,14,70.5,49.9,48
+USW00093845,Valdosta,11,15,70.9,49.8,47
+USW00093845,Valdosta,11,16,70.3,49.8,48
+USW00093845,Valdosta,11,17,68.0,50.4,53
+USW00093845,Valdosta,11,18,62.6,52.0,68
+USW00093845,Valdosta,11,19,59.4,51.7,76
+USW00093845,Valdosta,11,20,57.9,51.3,79
+USW00093845,Valdosta,11,21,56.7,50.9,81
+USW00093845,Valdosta,11,22,55.7,50.4,82
+USW00093845,Valdosta,11,23,54.9,50.2,84
+USW00093845,Valdosta,12,0,49.9,45.6,85
+USW00093845,Valdosta,12,1,49.4,45.2,86
+USW00093845,Valdosta,12,2,48.8,44.8,86
+USW00093845,Valdosta,12,3,48.5,44.6,86
+USW00093845,Valdosta,12,4,48.0,44.3,87
+USW00093845,Valdosta,12,5,47.7,44.0,87
+USW00093845,Valdosta,12,6,47.4,43.8,87
+USW00093845,Valdosta,12,7,47.2,43.8,88
+USW00093845,Valdosta,12,8,47.8,44.0,87
+USW00093845,Valdosta,12,9,51.2,45.6,81
+USW00093845,Valdosta,12,10,54.8,46.2,73
+USW00093845,Valdosta,12,11,58.1,46.3,65
+USW00093845,Valdosta,12,12,60.9,46.4,59
+USW00093845,Valdosta,12,13,62.9,46.3,55
+USW00093845,Valdosta,12,14,64.1,46.0,52
+USW00093845,Valdosta,12,15,64.4,45.9,51
+USW00093845,Valdosta,12,16,63.9,45.8,52
+USW00093845,Valdosta,12,17,61.9,46.5,57
+USW00093845,Valdosta,12,18,57.4,47.3,69
+USW00093845,Valdosta,12,19,54.5,47.2,76
+USW00093845,Valdosta,12,20,53.1,46.9,80
+USW00093845,Valdosta,12,21,52.0,46.4,81
+USW00093845,Valdosta,12,22,51.2,46.1,83
+USW00093845,Valdosta,12,23,50.4,45.7,84
+USW00003822,Savannah,1,0,46.9,40.0,77
+USW00003822,Savannah,1,1,46.3,39.7,78
+USW00003822,Savannah,1,2,45.8,39.4,78
+USW00003822,Savannah,1,3,45.2,39.2,79
+USW00003822,Savannah,1,4,44.7,39.0,81
+USW00003822,Savannah,1,5,44.3,38.8,81
+USW00003822,Savannah,1,6,43.8,38.6,82
+USW00003822,Savannah,1,7,43.5,38.4,82
+USW00003822,Savannah,1,8,43.8,38.6,82
+USW00003822,Savannah,1,9,46.8,39.8,77
+USW00003822,Savannah,1,10,50.3,40.1,68
+USW00003822,Savannah,1,11,53.7,40.0,60
+USW00003822,Savannah,1,12,56.3,39.8,54
+USW00003822,Savannah,1,13,58.2,39.6,50
+USW00003822,Savannah,1,14,59.3,39.4,48
+USW00003822,Savannah,1,15,59.7,39.4,47
+USW00003822,Savannah,1,16,59.5,39.4,47
+USW00003822,Savannah,1,17,58.1,39.7,50
+USW00003822,Savannah,1,18,54.8,40.3,58
+USW00003822,Savannah,1,19,52.2,40.9,65
+USW00003822,Savannah,1,20,50.5,41.0,70
+USW00003822,Savannah,1,21,49.3,40.8,73
+USW00003822,Savannah,1,22,48.3,40.5,74
+USW00003822,Savannah,1,23,47.5,40.3,76
+USW00003822,Savannah,2,0,49.6,42.9,78
+USW00003822,Savannah,2,1,48.9,42.6,79
+USW00003822,Savannah,2,2,48.3,42.4,80
+USW00003822,Savannah,2,3,47.6,42.1,81
+USW00003822,Savannah,2,4,47.1,41.9,82
+USW00003822,Savannah,2,5,46.6,41.7,83
+USW00003822,Savannah,2,6,46.2,41.4,83
+USW00003822,Savannah,2,7,46.0,41.2,83
+USW00003822,Savannah,2,8,47.0,41.9,82
+USW00003822,Savannah,2,9,50.5,42.7,75
+USW00003822,Savannah,2,10,54.2,42.6,65
+USW00003822,Savannah,2,11,57.4,42.0,56
+USW00003822,Savannah,2,12,59.9,41.6,51
+USW00003822,Savannah,2,13,61.6,41.4,47
+USW00003822,Savannah,2,14,62.6,41.3,45
+USW00003822,Savannah,2,15,63.1,41.2,45
+USW00003822,Savannah,2,16,62.9,41.2,45
+USW00003822,Savannah,2,17,61.7,41.7,48
+USW00003822,Savannah,2,18,59.1,42.3,54
+USW00003822,Savannah,2,19,55.9,43.0,62
+USW00003822,Savannah,2,20,53.9,43.5,68
+USW00003822,Savannah,2,21,52.5,43.6,72
+USW00003822,Savannah,2,22,51.4,43.5,74
+USW00003822,Savannah,2,23,50.5,43.3,76
+USW00003822,Savannah,3,0,55.0,48.0,77
+USW00003822,Savannah,3,1,54.2,47.8,79
+USW00003822,Savannah,3,2,53.5,47.5,80
+USW00003822,Savannah,3,3,52.8,47.2,81
+USW00003822,Savannah,3,4,52.1,46.8,82
+USW00003822,Savannah,3,5,51.6,46.6,83
+USW00003822,Savannah,3,6,51.1,46.3,84
+USW00003822,Savannah,3,7,51.1,46.3,84
+USW00003822,Savannah,3,8,54.1,47.6,79
+USW00003822,Savannah,3,9,58.2,47.8,68
+USW00003822,Savannah,3,10,62.1,47.0,58
+USW00003822,Savannah,3,11,64.8,46.1,51
+USW00003822,Savannah,3,12,66.8,45.6,46
+USW00003822,Savannah,3,13,68.2,45.4,44
+USW00003822,Savannah,3,14,69.0,45.2,42
+USW00003822,Savannah,3,15,69.4,45.2,42
+USW00003822,Savannah,3,16,69.0,45.5,43
+USW00003822,Savannah,3,17,67.8,45.8,45
+USW00003822,Savannah,3,18,65.5,46.3,50
+USW00003822,Savannah,3,19,62.1,47.2,58
+USW00003822,Savannah,3,20,59.8,48.0,65
+USW00003822,Savannah,3,21,58.3,48.5,70
+USW00003822,Savannah,3,22,57.1,48.6,73
+USW00003822,Savannah,3,23,56.1,48.4,75
+USW00003822,Savannah,4,0,61.1,55.1,81
+USW00003822,Savannah,4,1,60.2,54.9,82
+USW00003822,Savannah,4,2,59.5,54.6,84
+USW00003822,Savannah,4,3,58.8,54.3,85
+USW00003822,Savannah,4,4,58.2,54.0,86
+USW00003822,Savannah,4,5,57.7,53.7,87
+USW00003822,Savannah,4,6,57.1,53.4,87
+USW00003822,Savannah,4,7,58.7,54.4,86
+USW00003822,Savannah,4,8,62.7,55.5,77
+USW00003822,Savannah,4,9,66.8,55.0,66
+USW00003822,Savannah,4,10,70.1,54.1,57
+USW00003822,Savannah,4,11,72.5,53.2,51
+USW00003822,Savannah,4,12,74.2,52.6,47
+USW00003822,Savannah,4,13,75.4,52.4,45
+USW00003822,Savannah,4,14,76.1,52.3,44
+USW00003822,Savannah,4,15,76.1,52.3,43
+USW00003822,Savannah,4,16,75.5,52.6,45
+USW00003822,Savannah,4,17,74.2,52.9,47
+USW00003822,Savannah,4,18,72.1,53.1,51
+USW00003822,Savannah,4,19,68.9,54.0,59
+USW00003822,Savannah,4,20,66.2,54.9,67
+USW00003822,Savannah,4,21,64.6,55.5,72
+USW00003822,Savannah,4,22,63.2,55.6,76
+USW00003822,Savannah,4,23,62.2,55.5,79
+USW00003822,Savannah,5,0,68.2,63.0,83
+USW00003822,Savannah,5,1,67.4,62.7,85
+USW00003822,Savannah,5,2,66.6,62.4,86
+USW00003822,Savannah,5,3,65.9,62.1,87
+USW00003822,Savannah,5,4,65.3,61.8,89
+USW00003822,Savannah,5,5,64.8,61.5,89
+USW00003822,Savannah,5,6,64.6,61.6,90
+USW00003822,Savannah,5,7,67.4,63.0,86
+USW00003822,Savannah,5,8,71.2,63.4,77
+USW00003822,Savannah,5,9,74.6,62.9,67
+USW00003822,Savannah,5,10,77.5,62.3,59
+USW00003822,Savannah,5,11,79.6,61.6,54
+USW00003822,Savannah,5,12,81.1,61.1,51
+USW00003822,Savannah,5,13,82.1,60.8,49
+USW00003822,Savannah,5,14,82.5,60.7,48
+USW00003822,Savannah,5,15,82.5,60.8,48
+USW00003822,Savannah,5,16,81.9,60.9,49
+USW00003822,Savannah,5,17,80.7,61.1,51
+USW00003822,Savannah,5,18,78.8,61.5,55
+USW00003822,Savannah,5,19,76.1,62.2,62
+USW00003822,Savannah,5,20,73.3,63.1,70
+USW00003822,Savannah,5,21,71.6,63.5,76
+USW00003822,Savannah,5,22,70.4,63.6,79
+USW00003822,Savannah,5,23,69.4,63.5,82
+USW00003822,Savannah,6,0,74.2,70.2,87
+USW00003822,Savannah,6,1,73.5,69.9,89
+USW00003822,Savannah,6,2,72.9,69.7,90
+USW00003822,Savannah,6,3,72.4,69.5,90
+USW00003822,Savannah,6,4,72.0,69.3,91
+USW00003822,Savannah,6,5,71.6,69.1,92
+USW00003822,Savannah,6,6,71.7,69.2,92
+USW00003822,Savannah,6,7,74.1,70.2,88
+USW00003822,Savannah,6,8,77.2,70.5,80
+USW00003822,Savannah,6,9,80.2,70.3,72
+USW00003822,Savannah,6,10,82.8,69.8,65
+USW00003822,Savannah,6,11,84.8,69.3,60
+USW00003822,Savannah,6,12,86.3,68.9,56
+USW00003822,Savannah,6,13,87.0,68.6,54
+USW00003822,Savannah,6,14,87.1,68.6,54
+USW00003822,Savannah,6,15,86.7,68.7,55
+USW00003822,Savannah,6,16,85.7,68.8,57
+USW00003822,Savannah,6,17,84.4,69.0,60
+USW00003822,Savannah,6,18,82.7,69.4,64
+USW00003822,Savannah,6,19,80.5,69.8,70
+USW00003822,Savannah,6,20,78.2,70.3,77
+USW00003822,Savannah,6,21,76.9,70.5,81
+USW00003822,Savannah,6,22,75.9,70.6,84
+USW00003822,Savannah,6,23,75.1,70.5,86
+USW00003822,Savannah,7,0,76.8,72.9,88
+USW00003822,Savannah,7,1,76.2,72.6,89
+USW00003822,Savannah,7,2,75.6,72.4,90
+USW00003822,Savannah,7,3,75.1,72.2,91
+USW00003822,Savannah,7,4,74.7,72.0,91
+USW00003822,Savannah,7,5,74.4,71.8,92
+USW00003822,Savannah,7,6,74.3,71.9,92
+USW00003822,Savannah,7,7,76.2,72.7,89
+USW00003822,Savannah,7,8,79.3,73.2,81
+USW00003822,Savannah,7,9,82.4,73.2,74
+USW00003822,Savannah,7,10,85.1,72.9,67
+USW00003822,Savannah,7,11,87.2,72.4,62
+USW00003822,Savannah,7,12,88.6,72.0,58
+USW00003822,Savannah,7,13,89.5,71.6,56
+USW00003822,Savannah,7,14,89.7,71.4,55
+USW00003822,Savannah,7,15,89.2,71.5,56
+USW00003822,Savannah,7,16,88.0,71.7,59
+USW00003822,Savannah,7,17,86.7,71.9,62
+USW00003822,Savannah,7,18,84.8,72.3,66
+USW00003822,Savannah,7,19,82.7,72.7,72
+USW00003822,Savannah,7,20,80.5,73.0,78
+USW00003822,Savannah,7,21,79.2,73.2,82
+USW00003822,Savannah,7,22,78.3,73.2,84
+USW00003822,Savannah,7,23,77.6,73.0,86
+USW00003822,Savannah,8,0,76.4,73.0,89
+USW00003822,Savannah,8,1,75.8,72.8,90
+USW00003822,Savannah,8,2,75.3,72.6,91
+USW00003822,Savannah,8,3,74.9,72.3,92
+USW00003822,Savannah,8,4,74.5,72.1,92
+USW00003822,Savannah,8,5,74.1,72.0,93
+USW00003822,Savannah,8,6,73.9,71.8,93
+USW00003822,Savannah,8,7,75.2,72.6,92
+USW00003822,Savannah,8,8,78.2,73.2,85
+USW00003822,Savannah,8,9,81.3,73.3,77
+USW00003822,Savannah,8,10,84.0,73.0,70
+USW00003822,Savannah,8,11,86.0,72.6,64
+USW00003822,Savannah,8,12,87.4,72.2,61
+USW00003822,Savannah,8,13,88.2,71.7,58
+USW00003822,Savannah,8,14,88.3,71.6,58
+USW00003822,Savannah,8,15,87.9,71.7,59
+USW00003822,Savannah,8,16,86.9,71.8,61
+USW00003822,Savannah,8,17,85.6,72.0,64
+USW00003822,Savannah,8,18,83.8,72.4,69
+USW00003822,Savannah,8,19,81.5,72.8,75
+USW00003822,Savannah,8,20,79.7,73.2,81
+USW00003822,Savannah,8,21,78.6,73.3,84
+USW00003822,Savannah,8,22,77.7,73.2,86
+USW00003822,Savannah,8,23,77.0,73.1,88
+USW00003822,Savannah,9,0,72.5,69.0,89
+USW00003822,Savannah,9,1,71.9,68.8,90
+USW00003822,Savannah,9,2,71.4,68.4,90
+USW00003822,Savannah,9,3,70.9,68.1,91
+USW00003822,Savannah,9,4,70.5,67.8,91
+USW00003822,Savannah,9,5,70.2,67.6,92
+USW00003822,Savannah,9,6,69.9,67.4,92
+USW00003822,Savannah,9,7,70.5,67.8,91
+USW00003822,Savannah,9,8,73.4,68.7,85
+USW00003822,Savannah,9,9,76.8,69.0,77
+USW00003822,Savannah,9,10,79.7,68.7,69
+USW00003822,Savannah,9,11,81.8,68.3,64
+USW00003822,Savannah,9,12,83.3,67.8,60
+USW00003822,Savannah,9,13,84.1,67.5,58
+USW00003822,Savannah,9,14,84.3,67.4,57
+USW00003822,Savannah,9,15,84.1,67.4,57
+USW00003822,Savannah,9,16,83.4,67.5,59
+USW00003822,Savannah,9,17,82.1,67.8,62
+USW00003822,Savannah,9,18,79.8,68.4,68
+USW00003822,Savannah,9,19,77.1,69.0,76
+USW00003822,Savannah,9,20,75.7,69.2,81
+USW00003822,Savannah,9,21,74.7,69.3,83
+USW00003822,Savannah,9,22,73.7,69.2,86
+USW00003822,Savannah,9,23,73.0,69.0,87
+USW00003822,Savannah,10,0,63.6,59.7,87
+USW00003822,Savannah,10,1,62.9,59.3,88
+USW00003822,Savannah,10,2,62.3,58.9,89
+USW00003822,Savannah,10,3,61.8,58.6,89
+USW00003822,Savannah,10,4,61.4,58.2,89
+USW00003822,Savannah,10,5,61.0,57.9,90
+USW00003822,Savannah,10,6,60.7,57.7,90
+USW00003822,Savannah,10,7,60.6,57.7,90
+USW00003822,Savannah,10,8,63.6,59.1,85
+USW00003822,Savannah,10,9,67.5,59.7,76
+USW00003822,Savannah,10,10,71.2,59.5,66
+USW00003822,Savannah,10,11,74.0,59.0,59
+USW00003822,Savannah,10,12,75.8,58.6,55
+USW00003822,Savannah,10,13,76.8,58.3,53
+USW00003822,Savannah,10,14,77.3,58.2,52
+USW00003822,Savannah,10,15,77.3,58.1,52
+USW00003822,Savannah,10,16,76.6,58.2,53
+USW00003822,Savannah,10,17,74.9,58.9,58
+USW00003822,Savannah,10,18,71.2,60.2,68
+USW00003822,Savannah,10,19,68.5,60.7,76
+USW00003822,Savannah,10,20,66.8,60.7,81
+USW00003822,Savannah,10,21,65.7,60.4,83
+USW00003822,Savannah,10,22,64.7,60.1,85
+USW00003822,Savannah,10,23,63.9,59.7,86
+USW00003822,Savannah,11,0,54.1,49.5,84
+USW00003822,Savannah,11,1,53.4,49.1,85
+USW00003822,Savannah,11,2,52.9,48.6,85
+USW00003822,Savannah,11,3,52.3,48.2,86
+USW00003822,Savannah,11,4,51.8,47.9,86
+USW00003822,Savannah,11,5,51.4,47.5,87
+USW00003822,Savannah,11,6,51.0,47.3,87
+USW00003822,Savannah,11,7,50.7,47.0,87
+USW00003822,Savannah,11,8,52.7,48.2,85
+USW00003822,Savannah,11,9,56.7,49.3,76
+USW00003822,Savannah,11,10,60.8,49.5,66
+USW00003822,Savannah,11,11,64.2,49.3,58
+USW00003822,Savannah,11,12,66.5,49.1,54
+USW00003822,Savannah,11,13,67.8,48.9,51
+USW00003822,Savannah,11,14,68.6,48.8,49
+USW00003822,Savannah,11,15,68.6,48.8,49
+USW00003822,Savannah,11,16,67.8,48.9,51
+USW00003822,Savannah,11,17,65.5,49.8,57
+USW00003822,Savannah,11,18,61.4,50.9,69
+USW00003822,Savannah,11,19,59.0,51.2,75
+USW00003822,Savannah,11,20,57.4,51.0,79
+USW00003822,Savannah,11,21,56.3,50.6,81
+USW00003822,Savannah,11,22,55.4,50.2,83
+USW00003822,Savannah,11,23,54.6,49.6,83
+USW00003822,Savannah,12,0,49.2,43.9,82
+USW00003822,Savannah,12,1,48.5,43.5,83
+USW00003822,Savannah,12,2,47.9,43.2,83
+USW00003822,Savannah,12,3,47.5,42.9,84
+USW00003822,Savannah,12,4,47.1,42.6,84
+USW00003822,Savannah,12,5,46.7,42.4,85
+USW00003822,Savannah,12,6,46.4,42.2,85
+USW00003822,Savannah,12,7,46.1,42.0,86
+USW00003822,Savannah,12,8,46.5,42.3,85
+USW00003822,Savannah,12,9,49.8,43.6,79
+USW00003822,Savannah,12,10,53.4,44.1,71
+USW00003822,Savannah,12,11,56.7,44.0,62
+USW00003822,Savannah,12,12,59.2,44.0,57
+USW00003822,Savannah,12,13,60.8,43.9,54
+USW00003822,Savannah,12,14,61.8,43.9,52
+USW00003822,Savannah,12,15,62.1,43.8,51
+USW00003822,Savannah,12,16,61.5,43.9,52
+USW00003822,Savannah,12,17,59.5,44.3,57
+USW00003822,Savannah,12,18,56.0,45.1,67
+USW00003822,Savannah,12,19,53.8,45.4,73
+USW00003822,Savannah,12,20,52.3,45.3,77
+USW00003822,Savannah,12,21,51.3,45.0,79
+USW00003822,Savannah,12,22,50.4,44.6,80
+USW00003822,Savannah,12,23,49.7,44.1,81
+USW00013824,"Savannah, Hunter Field",1,0,47.5,41.1,79
+USW00013824,"Savannah, Hunter Field",1,1,46.9,40.9,80
+USW00013824,"Savannah, Hunter Field",1,2,46.3,40.6,81
+USW00013824,"Savannah, Hunter Field",1,3,45.8,40.4,81
+USW00013824,"Savannah, Hunter Field",1,4,45.3,40.2,82
+USW00013824,"Savannah, Hunter Field",1,5,44.9,40.1,83
+USW00013824,"Savannah, Hunter Field",1,6,44.4,39.8,84
+USW00013824,"Savannah, Hunter Field",1,7,44.0,39.5,84
+USW00013824,"Savannah, Hunter Field",1,8,44.5,40.0,84
+USW00013824,"Savannah, Hunter Field",1,9,47.8,41.2,78
+USW00013824,"Savannah, Hunter Field",1,10,51.4,41.5,69
+USW00013824,"Savannah, Hunter Field",1,11,54.6,41.4,61
+USW00013824,"Savannah, Hunter Field",1,12,57.0,41.2,55
+USW00013824,"Savannah, Hunter Field",1,13,58.6,40.8,52
+USW00013824,"Savannah, Hunter Field",1,14,59.6,40.6,49
+USW00013824,"Savannah, Hunter Field",1,15,59.9,40.6,49
+USW00013824,"Savannah, Hunter Field",1,16,59.4,40.6,50
+USW00013824,"Savannah, Hunter Field",1,17,57.6,41.1,54
+USW00013824,"Savannah, Hunter Field",1,18,54.1,41.5,62
+USW00013824,"Savannah, Hunter Field",1,19,51.9,41.9,69
+USW00013824,"Savannah, Hunter Field",1,20,50.5,41.9,72
+USW00013824,"Savannah, Hunter Field",1,21,49.5,41.9,75
+USW00013824,"Savannah, Hunter Field",1,22,48.7,41.6,76
+USW00013824,"Savannah, Hunter Field",1,23,48.0,41.3,78
+USW00013824,"Savannah, Hunter Field",2,0,50.2,44.2,80
+USW00013824,"Savannah, Hunter Field",2,1,49.6,43.9,81
+USW00013824,"Savannah, Hunter Field",2,2,48.9,43.6,82
+USW00013824,"Savannah, Hunter Field",2,3,48.3,43.2,83
+USW00013824,"Savannah, Hunter Field",2,4,47.9,43.1,83
+USW00013824,"Savannah, Hunter Field",2,5,47.5,43.0,84
+USW00013824,"Savannah, Hunter Field",2,6,47.1,42.7,85
+USW00013824,"Savannah, Hunter Field",2,7,46.7,42.4,85
+USW00013824,"Savannah, Hunter Field",2,8,47.9,43.1,83
+USW00013824,"Savannah, Hunter Field",2,9,51.6,44.1,75
+USW00013824,"Savannah, Hunter Field",2,10,55.2,43.9,66
+USW00013824,"Savannah, Hunter Field",2,11,58.4,43.5,58
+USW00013824,"Savannah, Hunter Field",2,12,60.6,43.0,52
+USW00013824,"Savannah, Hunter Field",2,13,62.1,42.8,49
+USW00013824,"Savannah, Hunter Field",2,14,63.0,42.6,47
+USW00013824,"Savannah, Hunter Field",2,15,63.3,42.6,47
+USW00013824,"Savannah, Hunter Field",2,16,62.7,42.8,48
+USW00013824,"Savannah, Hunter Field",2,17,61.2,43.3,52
+USW00013824,"Savannah, Hunter Field",2,18,58.3,43.6,58
+USW00013824,"Savannah, Hunter Field",2,19,55.3,44.3,66
+USW00013824,"Savannah, Hunter Field",2,20,53.7,44.6,71
+USW00013824,"Savannah, Hunter Field",2,21,52.6,44.7,74
+USW00013824,"Savannah, Hunter Field",2,22,51.8,44.7,77
+USW00013824,"Savannah, Hunter Field",2,23,51.0,44.6,78
+USW00013824,"Savannah, Hunter Field",3,0,55.6,49.2,79
+USW00013824,"Savannah, Hunter Field",3,1,54.9,49.0,80
+USW00013824,"Savannah, Hunter Field",3,2,54.3,48.7,81
+USW00013824,"Savannah, Hunter Field",3,3,53.6,48.3,82
+USW00013824,"Savannah, Hunter Field",3,4,53.0,48.1,83
+USW00013824,"Savannah, Hunter Field",3,5,52.5,47.8,84
+USW00013824,"Savannah, Hunter Field",3,6,52.0,47.5,85
+USW00013824,"Savannah, Hunter Field",3,7,52.0,47.6,85
+USW00013824,"Savannah, Hunter Field",3,8,55.4,49.1,79
+USW00013824,"Savannah, Hunter Field",3,9,59.4,49.1,69
+USW00013824,"Savannah, Hunter Field",3,10,62.9,48.2,59
+USW00013824,"Savannah, Hunter Field",3,11,65.6,47.6,52
+USW00013824,"Savannah, Hunter Field",3,12,67.4,47.0,48
+USW00013824,"Savannah, Hunter Field",3,13,68.6,46.7,46
+USW00013824,"Savannah, Hunter Field",3,14,69.1,46.7,45
+USW00013824,"Savannah, Hunter Field",3,15,69.2,46.8,45
+USW00013824,"Savannah, Hunter Field",3,16,68.4,46.9,46
+USW00013824,"Savannah, Hunter Field",3,17,67.0,47.1,49
+USW00013824,"Savannah, Hunter Field",3,18,64.6,47.6,54
+USW00013824,"Savannah, Hunter Field",3,19,61.4,48.5,62
+USW00013824,"Savannah, Hunter Field",3,20,59.5,49.2,69
+USW00013824,"Savannah, Hunter Field",3,21,58.3,49.5,73
+USW00013824,"Savannah, Hunter Field",3,22,57.4,49.8,76
+USW00013824,"Savannah, Hunter Field",3,23,56.5,49.6,78
+USW00013824,"Savannah, Hunter Field",4,0,61.9,56.5,82
+USW00013824,"Savannah, Hunter Field",4,1,61.1,56.2,84
+USW00013824,"Savannah, Hunter Field",4,2,60.5,56.0,85
+USW00013824,"Savannah, Hunter Field",4,3,59.8,55.6,86
+USW00013824,"Savannah, Hunter Field",4,4,59.1,55.3,87
+USW00013824,"Savannah, Hunter Field",4,5,58.6,55.1,88
+USW00013824,"Savannah, Hunter Field",4,6,58.1,54.8,89
+USW00013824,"Savannah, Hunter Field",4,7,60.1,56.1,87
+USW00013824,"Savannah, Hunter Field",4,8,64.2,57.0,77
+USW00013824,"Savannah, Hunter Field",4,9,68.0,56.1,66
+USW00013824,"Savannah, Hunter Field",4,10,70.9,55.2,58
+USW00013824,"Savannah, Hunter Field",4,11,73.0,54.2,52
+USW00013824,"Savannah, Hunter Field",4,12,74.5,53.8,48
+USW00013824,"Savannah, Hunter Field",4,13,75.5,53.6,47
+USW00013824,"Savannah, Hunter Field",4,14,75.9,53.8,46
+USW00013824,"Savannah, Hunter Field",4,15,75.7,54.0,47
+USW00013824,"Savannah, Hunter Field",4,16,74.9,53.9,48
+USW00013824,"Savannah, Hunter Field",4,17,73.5,54.1,51
+USW00013824,"Savannah, Hunter Field",4,18,71.4,54.5,55
+USW00013824,"Savannah, Hunter Field",4,19,68.3,55.4,63
+USW00013824,"Savannah, Hunter Field",4,20,66.2,56.3,70
+USW00013824,"Savannah, Hunter Field",4,21,64.8,56.7,75
+USW00013824,"Savannah, Hunter Field",4,22,63.8,56.9,78
+USW00013824,"Savannah, Hunter Field",4,23,63.0,56.8,80
+USW00013824,"Savannah, Hunter Field",5,0,69.3,64.3,84
+USW00013824,"Savannah, Hunter Field",5,1,68.6,64.1,86
+USW00013824,"Savannah, Hunter Field",5,2,67.8,63.8,87
+USW00013824,"Savannah, Hunter Field",5,3,67.0,63.5,88
+USW00013824,"Savannah, Hunter Field",5,4,66.4,63.2,90
+USW00013824,"Savannah, Hunter Field",5,5,65.8,62.9,91
+USW00013824,"Savannah, Hunter Field",5,6,65.7,62.9,91
+USW00013824,"Savannah, Hunter Field",5,7,68.9,64.5,86
+USW00013824,"Savannah, Hunter Field",5,8,72.6,64.5,76
+USW00013824,"Savannah, Hunter Field",5,9,75.7,63.8,67
+USW00013824,"Savannah, Hunter Field",5,10,78.3,63.1,60
+USW00013824,"Savannah, Hunter Field",5,11,80.2,62.3,55
+USW00013824,"Savannah, Hunter Field",5,12,81.6,62.0,51
+USW00013824,"Savannah, Hunter Field",5,13,82.3,61.8,50
+USW00013824,"Savannah, Hunter Field",5,14,82.4,61.9,50
+USW00013824,"Savannah, Hunter Field",5,15,82.2,62.0,51
+USW00013824,"Savannah, Hunter Field",5,16,81.4,62.2,52
+USW00013824,"Savannah, Hunter Field",5,17,80.1,62.4,55
+USW00013824,"Savannah, Hunter Field",5,18,78.2,62.7,59
+USW00013824,"Savannah, Hunter Field",5,19,75.6,63.5,66
+USW00013824,"Savannah, Hunter Field",5,20,73.4,64.2,73
+USW00013824,"Savannah, Hunter Field",5,21,72.1,64.6,77
+USW00013824,"Savannah, Hunter Field",5,22,71.2,64.7,80
+USW00013824,"Savannah, Hunter Field",5,23,70.3,64.7,82
+USW00013824,"Savannah, Hunter Field",6,0,75.0,71.0,87
+USW00013824,"Savannah, Hunter Field",6,1,74.3,70.9,89
+USW00013824,"Savannah, Hunter Field",6,2,73.7,70.7,90
+USW00013824,"Savannah, Hunter Field",6,3,73.2,70.5,91
+USW00013824,"Savannah, Hunter Field",6,4,72.7,70.3,92
+USW00013824,"Savannah, Hunter Field",6,5,72.3,70.1,93
+USW00013824,"Savannah, Hunter Field",6,6,72.4,70.2,93
+USW00013824,"Savannah, Hunter Field",6,7,75.1,71.5,88
+USW00013824,"Savannah, Hunter Field",6,8,78.3,71.6,80
+USW00013824,"Savannah, Hunter Field",6,9,81.0,71.2,72
+USW00013824,"Savannah, Hunter Field",6,10,83.5,70.9,66
+USW00013824,"Savannah, Hunter Field",6,11,85.3,70.3,61
+USW00013824,"Savannah, Hunter Field",6,12,86.7,70.0,58
+USW00013824,"Savannah, Hunter Field",6,13,87.2,69.9,57
+USW00013824,"Savannah, Hunter Field",6,14,87.0,70.1,57
+USW00013824,"Savannah, Hunter Field",6,15,86.3,70.3,59
+USW00013824,"Savannah, Hunter Field",6,16,85.4,70.3,61
+USW00013824,"Savannah, Hunter Field",6,17,84.1,70.3,63
+USW00013824,"Savannah, Hunter Field",6,18,82.4,70.7,68
+USW00013824,"Savannah, Hunter Field",6,19,80.3,71.0,73
+USW00013824,"Savannah, Hunter Field",6,20,78.4,71.4,79
+USW00013824,"Savannah, Hunter Field",6,21,77.3,71.5,82
+USW00013824,"Savannah, Hunter Field",6,22,76.6,71.5,84
+USW00013824,"Savannah, Hunter Field",6,23,75.8,71.4,86
+USW00013824,"Savannah, Hunter Field",7,0,77.6,73.5,87
+USW00013824,"Savannah, Hunter Field",7,1,76.9,73.3,89
+USW00013824,"Savannah, Hunter Field",7,2,76.3,73.2,90
+USW00013824,"Savannah, Hunter Field",7,3,75.8,72.9,91
+USW00013824,"Savannah, Hunter Field",7,4,75.3,72.7,92
+USW00013824,"Savannah, Hunter Field",7,5,74.9,72.5,92
+USW00013824,"Savannah, Hunter Field",7,6,74.8,72.6,93
+USW00013824,"Savannah, Hunter Field",7,7,77.2,73.7,89
+USW00013824,"Savannah, Hunter Field",7,8,80.3,74.0,81
+USW00013824,"Savannah, Hunter Field",7,9,83.3,73.8,73
+USW00013824,"Savannah, Hunter Field",7,10,85.9,73.4,66
+USW00013824,"Savannah, Hunter Field",7,11,87.8,73.0,62
+USW00013824,"Savannah, Hunter Field",7,12,89.1,72.6,58
+USW00013824,"Savannah, Hunter Field",7,13,89.7,72.4,57
+USW00013824,"Savannah, Hunter Field",7,14,89.7,72.6,57
+USW00013824,"Savannah, Hunter Field",7,15,89.2,72.7,58
+USW00013824,"Savannah, Hunter Field",7,16,87.9,72.8,61
+USW00013824,"Savannah, Hunter Field",7,17,86.5,72.9,64
+USW00013824,"Savannah, Hunter Field",7,18,84.6,73.2,69
+USW00013824,"Savannah, Hunter Field",7,19,82.7,73.5,74
+USW00013824,"Savannah, Hunter Field",7,20,80.8,73.8,79
+USW00013824,"Savannah, Hunter Field",7,21,79.8,73.9,82
+USW00013824,"Savannah, Hunter Field",7,22,79.0,73.8,84
+USW00013824,"Savannah, Hunter Field",7,23,78.3,73.7,86
+USW00013824,"Savannah, Hunter Field",8,0,77.0,73.5,89
+USW00013824,"Savannah, Hunter Field",8,1,76.4,73.3,90
+USW00013824,"Savannah, Hunter Field",8,2,75.9,73.1,91
+USW00013824,"Savannah, Hunter Field",8,3,75.4,72.8,92
+USW00013824,"Savannah, Hunter Field",8,4,75.0,72.6,92
+USW00013824,"Savannah, Hunter Field",8,5,74.6,72.5,93
+USW00013824,"Savannah, Hunter Field",8,6,74.5,72.4,93
+USW00013824,"Savannah, Hunter Field",8,7,76.1,73.4,91
+USW00013824,"Savannah, Hunter Field",8,8,79.1,73.8,84
+USW00013824,"Savannah, Hunter Field",8,9,82.0,73.7,76
+USW00013824,"Savannah, Hunter Field",8,10,84.5,73.3,69
+USW00013824,"Savannah, Hunter Field",8,11,86.4,72.9,64
+USW00013824,"Savannah, Hunter Field",8,12,87.6,72.5,61
+USW00013824,"Savannah, Hunter Field",8,13,88.2,72.3,59
+USW00013824,"Savannah, Hunter Field",8,14,88.2,72.3,59
+USW00013824,"Savannah, Hunter Field",8,15,87.6,72.5,61
+USW00013824,"Savannah, Hunter Field",8,16,86.7,72.5,63
+USW00013824,"Savannah, Hunter Field",8,17,85.3,72.8,66
+USW00013824,"Savannah, Hunter Field",8,18,83.6,73.0,71
+USW00013824,"Savannah, Hunter Field",8,19,81.4,73.4,77
+USW00013824,"Savannah, Hunter Field",8,20,79.9,73.5,81
+USW00013824,"Savannah, Hunter Field",8,21,79.0,73.7,84
+USW00013824,"Savannah, Hunter Field",8,22,78.3,73.7,86
+USW00013824,"Savannah, Hunter Field",8,23,77.7,73.7,87
+USW00013824,"Savannah, Hunter Field",9,0,73.4,69.6,88
+USW00013824,"Savannah, Hunter Field",9,1,72.8,69.4,89
+USW00013824,"Savannah, Hunter Field",9,2,72.2,69.1,90
+USW00013824,"Savannah, Hunter Field",9,3,71.7,68.9,91
+USW00013824,"Savannah, Hunter Field",9,4,71.3,68.6,91
+USW00013824,"Savannah, Hunter Field",9,5,71.0,68.5,92
+USW00013824,"Savannah, Hunter Field",9,6,70.6,68.3,92
+USW00013824,"Savannah, Hunter Field",9,7,71.4,68.8,92
+USW00013824,"Savannah, Hunter Field",9,8,74.4,69.7,85
+USW00013824,"Savannah, Hunter Field",9,9,77.6,69.6,77
+USW00013824,"Savannah, Hunter Field",9,10,80.3,69.2,69
+USW00013824,"Savannah, Hunter Field",9,11,82.1,68.9,64
+USW00013824,"Savannah, Hunter Field",9,12,83.3,68.4,61
+USW00013824,"Savannah, Hunter Field",9,13,84.1,68.5,60
+USW00013824,"Savannah, Hunter Field",9,14,84.1,68.4,59
+USW00013824,"Savannah, Hunter Field",9,15,83.9,68.5,60
+USW00013824,"Savannah, Hunter Field",9,16,83.1,68.6,62
+USW00013824,"Savannah, Hunter Field",9,17,81.8,68.8,65
+USW00013824,"Savannah, Hunter Field",9,18,79.6,69.2,71
+USW00013824,"Savannah, Hunter Field",9,19,77.3,69.5,77
+USW00013824,"Savannah, Hunter Field",9,20,76.2,69.8,81
+USW00013824,"Savannah, Hunter Field",9,21,75.3,69.8,83
+USW00013824,"Savannah, Hunter Field",9,22,74.6,69.7,85
+USW00013824,"Savannah, Hunter Field",9,23,73.9,69.6,86
+USW00013824,"Savannah, Hunter Field",10,0,64.4,60.6,88
+USW00013824,"Savannah, Hunter Field",10,1,63.8,60.3,88
+USW00013824,"Savannah, Hunter Field",10,2,63.3,60.0,89
+USW00013824,"Savannah, Hunter Field",10,3,62.8,59.7,90
+USW00013824,"Savannah, Hunter Field",10,4,62.3,59.4,90
+USW00013824,"Savannah, Hunter Field",10,5,61.9,59.1,90
+USW00013824,"Savannah, Hunter Field",10,6,61.6,58.8,91
+USW00013824,"Savannah, Hunter Field",10,7,61.7,58.9,91
+USW00013824,"Savannah, Hunter Field",10,8,64.7,60.2,85
+USW00013824,"Savannah, Hunter Field",10,9,68.5,60.9,76
+USW00013824,"Savannah, Hunter Field",10,10,72.0,60.6,67
+USW00013824,"Savannah, Hunter Field",10,11,74.5,60.1,61
+USW00013824,"Savannah, Hunter Field",10,12,76.1,59.6,57
+USW00013824,"Savannah, Hunter Field",10,13,77.0,59.4,55
+USW00013824,"Savannah, Hunter Field",10,14,77.4,59.4,54
+USW00013824,"Savannah, Hunter Field",10,15,77.3,59.6,55
+USW00013824,"Savannah, Hunter Field",10,16,76.3,59.7,56
+USW00013824,"Savannah, Hunter Field",10,17,74.4,60.2,61
+USW00013824,"Savannah, Hunter Field",10,18,71.1,60.9,70
+USW00013824,"Savannah, Hunter Field",10,19,68.8,61.4,77
+USW00013824,"Savannah, Hunter Field",10,20,67.5,61.4,81
+USW00013824,"Savannah, Hunter Field",10,21,66.4,61.3,83
+USW00013824,"Savannah, Hunter Field",10,22,65.7,61.1,85
+USW00013824,"Savannah, Hunter Field",10,23,64.8,60.7,86
+USW00013824,"Savannah, Hunter Field",11,0,55.2,50.7,85
+USW00013824,"Savannah, Hunter Field",11,1,54.5,50.2,85
+USW00013824,"Savannah, Hunter Field",11,2,53.9,49.8,86
+USW00013824,"Savannah, Hunter Field",11,3,53.4,49.5,86
+USW00013824,"Savannah, Hunter Field",11,4,53.0,49.1,87
+USW00013824,"Savannah, Hunter Field",11,5,52.5,48.8,87
+USW00013824,"Savannah, Hunter Field",11,6,52.1,48.5,88
+USW00013824,"Savannah, Hunter Field",11,7,51.7,48.2,88
+USW00013824,"Savannah, Hunter Field",11,8,53.8,49.4,85
+USW00013824,"Savannah, Hunter Field",11,9,57.9,50.5,76
+USW00013824,"Savannah, Hunter Field",11,10,61.9,50.6,66
+USW00013824,"Savannah, Hunter Field",11,11,64.9,50.4,59
+USW00013824,"Savannah, Hunter Field",11,12,67.0,50.1,55
+USW00013824,"Savannah, Hunter Field",11,13,68.2,50.1,52
+USW00013824,"Savannah, Hunter Field",11,14,68.7,49.9,51
+USW00013824,"Savannah, Hunter Field",11,15,68.6,50.0,51
+USW00013824,"Savannah, Hunter Field",11,16,67.6,50.2,54
+USW00013824,"Savannah, Hunter Field",11,17,65.1,50.8,60
+USW00013824,"Savannah, Hunter Field",11,18,61.3,51.6,70
+USW00013824,"Savannah, Hunter Field",11,19,59.4,51.7,76
+USW00013824,"Savannah, Hunter Field",11,20,58.1,51.7,79
+USW00013824,"Savannah, Hunter Field",11,21,57.0,51.4,81
+USW00013824,"Savannah, Hunter Field",11,22,56.3,51.1,83
+USW00013824,"Savannah, Hunter Field",11,23,55.6,50.8,84
+USW00013824,"Savannah, Hunter Field",12,0,50.0,45.2,84
+USW00013824,"Savannah, Hunter Field",12,1,49.3,44.9,85
+USW00013824,"Savannah, Hunter Field",12,2,48.8,44.6,85
+USW00013824,"Savannah, Hunter Field",12,3,48.5,44.3,85
+USW00013824,"Savannah, Hunter Field",12,4,48.0,44.0,86
+USW00013824,"Savannah, Hunter Field",12,5,47.7,43.8,86
+USW00013824,"Savannah, Hunter Field",12,6,47.3,43.5,87
+USW00013824,"Savannah, Hunter Field",12,7,46.8,43.2,87
+USW00013824,"Savannah, Hunter Field",12,8,47.5,43.6,86
+USW00013824,"Savannah, Hunter Field",12,9,50.8,44.9,80
+USW00013824,"Savannah, Hunter Field",12,10,54.4,45.5,72
+USW00013824,"Savannah, Hunter Field",12,11,57.6,45.5,64
+USW00013824,"Savannah, Hunter Field",12,12,59.9,45.4,59
+USW00013824,"Savannah, Hunter Field",12,13,61.4,45.4,56
+USW00013824,"Savannah, Hunter Field",12,14,62.3,45.3,54
+USW00013824,"Savannah, Hunter Field",12,15,62.3,45.2,54
+USW00013824,"Savannah, Hunter Field",12,16,61.4,45.3,55
+USW00013824,"Savannah, Hunter Field",12,17,59.1,45.8,61
+USW00013824,"Savannah, Hunter Field",12,18,55.6,46.3,71
+USW00013824,"Savannah, Hunter Field",12,19,53.8,46.4,76
+USW00013824,"Savannah, Hunter Field",12,20,52.8,46.4,79
+USW00013824,"Savannah, Hunter Field",12,21,51.7,46.0,81
+USW00013824,"Savannah, Hunter Field",12,22,51.0,45.7,82
+USW00013824,"Savannah, Hunter Field",12,23,50.4,45.3,83
+USW00013878,Brunswick,1,0,49.9,43.7,79
+USW00013878,Brunswick,1,1,49.3,43.3,80
+USW00013878,Brunswick,1,2,48.8,43.1,81
+USW00013878,Brunswick,1,3,48.4,42.9,81
+USW00013878,Brunswick,1,4,48.0,42.7,82
+USW00013878,Brunswick,1,5,47.5,42.3,82
+USW00013878,Brunswick,1,6,47.3,42.6,84
+USW00013878,Brunswick,1,7,46.9,42.4,84
+USW00013878,Brunswick,1,8,47.2,42.7,84
+USW00013878,Brunswick,1,9,50.0,43.9,79
+USW00013878,Brunswick,1,10,53.0,44.2,72
+USW00013878,Brunswick,1,11,55.5,44.1,66
+USW00013878,Brunswick,1,12,57.2,44.1,61
+USW00013878,Brunswick,1,13,58.3,44.0,59
+USW00013878,Brunswick,1,14,58.8,43.9,58
+USW00013878,Brunswick,1,15,58.7,43.9,58
+USW00013878,Brunswick,1,16,58.0,44.0,60
+USW00013878,Brunswick,1,17,56.7,44.1,63
+USW00013878,Brunswick,1,18,54.5,44.3,68
+USW00013878,Brunswick,1,19,53.1,44.7,73
+USW00013878,Brunswick,1,20,52.2,44.6,75
+USW00013878,Brunswick,1,21,51.6,44.7,77
+USW00013878,Brunswick,1,22,51.0,44.5,78
+USW00013878,Brunswick,1,23,50.3,44.0,79
+USW00013878,Brunswick,2,0,52.5,46.4,80
+USW00013878,Brunswick,2,1,52.0,46.4,81
+USW00013878,Brunswick,2,2,51.6,46.2,82
+USW00013878,Brunswick,2,3,51.1,46.0,82
+USW00013878,Brunswick,2,4,50.5,45.6,83
+USW00013878,Brunswick,2,5,50.1,45.2,83
+USW00013878,Brunswick,2,6,49.7,45.2,84
+USW00013878,Brunswick,2,7,49.3,45.0,85
+USW00013878,Brunswick,2,8,50.3,45.5,83
+USW00013878,Brunswick,2,9,53.3,46.3,77
+USW00013878,Brunswick,2,10,56.1,46.3,69
+USW00013878,Brunswick,2,11,58.3,45.9,63
+USW00013878,Brunswick,2,12,60.0,45.9,60
+USW00013878,Brunswick,2,13,61.0,45.9,58
+USW00013878,Brunswick,2,14,61.3,45.9,57
+USW00013878,Brunswick,2,15,61.2,46.0,57
+USW00013878,Brunswick,2,16,60.6,46.2,59
+USW00013878,Brunswick,2,17,59.6,46.4,62
+USW00013878,Brunswick,2,18,57.7,46.6,66
+USW00013878,Brunswick,2,19,56.1,47.1,72
+USW00013878,Brunswick,2,20,55.1,47.2,75
+USW00013878,Brunswick,2,21,54.5,47.3,77
+USW00013878,Brunswick,2,22,53.8,47.1,78
+USW00013878,Brunswick,2,23,53.2,46.9,79
+USW00013878,Brunswick,3,0,58.0,51.4,79
+USW00013878,Brunswick,3,1,57.4,51.2,80
+USW00013878,Brunswick,3,2,56.8,50.9,81
+USW00013878,Brunswick,3,3,56.2,50.5,81
+USW00013878,Brunswick,3,4,55.6,50.3,82
+USW00013878,Brunswick,3,5,55.1,50.0,83
+USW00013878,Brunswick,3,6,54.6,49.8,84
+USW00013878,Brunswick,3,7,54.5,49.9,84
+USW00013878,Brunswick,3,8,57.1,51.1,80
+USW00013878,Brunswick,3,9,60.2,51.0,72
+USW00013878,Brunswick,3,10,62.8,50.5,64
+USW00013878,Brunswick,3,11,64.8,50.1,59
+USW00013878,Brunswick,3,12,66.1,50.2,56
+USW00013878,Brunswick,3,13,66.7,50.3,56
+USW00013878,Brunswick,3,14,66.9,50.3,55
+USW00013878,Brunswick,3,15,66.8,50.5,56
+USW00013878,Brunswick,3,16,66.0,50.5,57
+USW00013878,Brunswick,3,17,65.1,50.7,60
+USW00013878,Brunswick,3,18,63.4,51.0,64
+USW00013878,Brunswick,3,19,61.6,51.5,69
+USW00013878,Brunswick,3,20,60.6,52.0,73
+USW00013878,Brunswick,3,21,59.9,52.1,75
+USW00013878,Brunswick,3,22,59.3,52.0,77
+USW00013878,Brunswick,3,23,58.7,51.9,78
+USW00013878,Brunswick,4,0,64.8,58.5,80
+USW00013878,Brunswick,4,1,64.1,58.2,81
+USW00013878,Brunswick,4,2,63.5,58.0,82
+USW00013878,Brunswick,4,3,62.8,57.7,83
+USW00013878,Brunswick,4,4,62.2,57.3,84
+USW00013878,Brunswick,4,5,61.5,57.0,85
+USW00013878,Brunswick,4,6,61.0,56.8,86
+USW00013878,Brunswick,4,7,62.2,57.6,85
+USW00013878,Brunswick,4,8,65.3,58.1,77
+USW00013878,Brunswick,4,9,68.0,57.6,69
+USW00013878,Brunswick,4,10,70.2,57.1,63
+USW00013878,Brunswick,4,11,71.7,56.8,60
+USW00013878,Brunswick,4,12,72.6,56.9,58
+USW00013878,Brunswick,4,13,73.2,57.1,57
+USW00013878,Brunswick,4,14,73.2,57.3,57
+USW00013878,Brunswick,4,15,72.9,57.3,58
+USW00013878,Brunswick,4,16,72.3,57.3,59
+USW00013878,Brunswick,4,17,71.4,57.6,62
+USW00013878,Brunswick,4,18,70.0,57.8,65
+USW00013878,Brunswick,4,19,68.2,58.1,70
+USW00013878,Brunswick,4,20,67.2,58.5,74
+USW00013878,Brunswick,4,21,66.6,58.7,76
+USW00013878,Brunswick,4,22,66.1,58.9,78
+USW00013878,Brunswick,4,23,65.5,58.8,79
+USW00013878,Brunswick,5,0,71.9,65.1,79
+USW00013878,Brunswick,5,1,71.3,64.9,80
+USW00013878,Brunswick,5,2,70.6,64.7,81
+USW00013878,Brunswick,5,3,70.1,64.5,83
+USW00013878,Brunswick,5,4,69.5,64.3,84
+USW00013878,Brunswick,5,5,68.9,64.2,85
+USW00013878,Brunswick,5,6,68.7,64.3,86
+USW00013878,Brunswick,5,7,70.7,65.0,82
+USW00013878,Brunswick,5,8,73.3,65.0,75
+USW00013878,Brunswick,5,9,75.8,64.7,69
+USW00013878,Brunswick,5,10,77.7,64.4,64
+USW00013878,Brunswick,5,11,79.2,64.3,60
+USW00013878,Brunswick,5,12,79.9,64.3,59
+USW00013878,Brunswick,5,13,80.2,64.5,59
+USW00013878,Brunswick,5,14,80.2,64.7,59
+USW00013878,Brunswick,5,15,79.7,64.9,61
+USW00013878,Brunswick,5,16,79.0,65.0,62
+USW00013878,Brunswick,5,17,78.0,65.1,64
+USW00013878,Brunswick,5,18,76.7,65.2,68
+USW00013878,Brunswick,5,19,75.2,65.4,72
+USW00013878,Brunswick,5,20,74.1,65.6,75
+USW00013878,Brunswick,5,21,73.6,65.7,76
+USW00013878,Brunswick,5,22,73.2,65.6,77
+USW00013878,Brunswick,5,23,72.7,65.5,78
+USW00013878,Brunswick,6,0,77.0,71.2,82
+USW00013878,Brunswick,6,1,76.5,71.1,83
+USW00013878,Brunswick,6,2,75.9,70.9,85
+USW00013878,Brunswick,6,3,75.4,70.9,86
+USW00013878,Brunswick,6,4,75.0,70.8,87
+USW00013878,Brunswick,6,5,74.5,70.6,88
+USW00013878,Brunswick,6,6,74.5,70.8,88
+USW00013878,Brunswick,6,7,76.3,71.3,85
+USW00013878,Brunswick,6,8,78.6,71.4,79
+USW00013878,Brunswick,6,9,80.9,71.3,73
+USW00013878,Brunswick,6,10,82.8,71.1,68
+USW00013878,Brunswick,6,11,84.3,71.1,65
+USW00013878,Brunswick,6,12,85.0,71.2,63
+USW00013878,Brunswick,6,13,85.1,71.3,63
+USW00013878,Brunswick,6,14,84.8,71.4,64
+USW00013878,Brunswick,6,15,84.3,71.6,66
+USW00013878,Brunswick,6,16,83.4,71.6,68
+USW00013878,Brunswick,6,17,82.4,71.5,70
+USW00013878,Brunswick,6,18,81.2,71.5,72
+USW00013878,Brunswick,6,19,79.9,71.4,75
+USW00013878,Brunswick,6,20,78.9,71.5,78
+USW00013878,Brunswick,6,21,78.4,71.5,79
+USW00013878,Brunswick,6,22,78.1,71.5,80
+USW00013878,Brunswick,6,23,77.6,71.4,81
+USW00013878,Brunswick,7,0,79.1,73.4,83
+USW00013878,Brunswick,7,1,78.6,73.3,84
+USW00013878,Brunswick,7,2,78.1,73.2,85
+USW00013878,Brunswick,7,3,77.6,73.2,86
+USW00013878,Brunswick,7,4,77.2,73.1,87
+USW00013878,Brunswick,7,5,76.8,73.1,88
+USW00013878,Brunswick,7,6,76.6,73.1,89
+USW00013878,Brunswick,7,7,78.2,73.6,86
+USW00013878,Brunswick,7,8,80.6,73.8,80
+USW00013878,Brunswick,7,9,82.9,73.8,74
+USW00013878,Brunswick,7,10,85.0,73.6,69
+USW00013878,Brunswick,7,11,86.7,73.5,65
+USW00013878,Brunswick,7,12,87.6,73.6,63
+USW00013878,Brunswick,7,13,87.7,73.8,64
+USW00013878,Brunswick,7,14,87.4,74.0,65
+USW00013878,Brunswick,7,15,86.7,74.0,66
+USW00013878,Brunswick,7,16,85.7,74.2,69
+USW00013878,Brunswick,7,17,84.6,73.9,70
+USW00013878,Brunswick,7,18,83.4,73.8,73
+USW00013878,Brunswick,7,19,82.1,73.7,76
+USW00013878,Brunswick,7,20,81.1,73.6,78
+USW00013878,Brunswick,7,21,80.6,73.6,79
+USW00013878,Brunswick,7,22,80.0,73.5,80
+USW00013878,Brunswick,7,23,79.6,73.5,82
+USW00013878,Brunswick,8,0,79.1,73.7,84
+USW00013878,Brunswick,8,1,78.7,73.7,85
+USW00013878,Brunswick,8,2,78.1,73.6,86
+USW00013878,Brunswick,8,3,77.7,73.5,87
+USW00013878,Brunswick,8,4,77.2,73.5,88
+USW00013878,Brunswick,8,5,76.8,73.3,89
+USW00013878,Brunswick,8,6,76.6,73.3,90
+USW00013878,Brunswick,8,7,77.6,73.7,88
+USW00013878,Brunswick,8,8,79.8,74.0,83
+USW00013878,Brunswick,8,9,82.1,74.1,77
+USW00013878,Brunswick,8,10,84.2,73.9,71
+USW00013878,Brunswick,8,11,85.6,73.9,68
+USW00013878,Brunswick,8,12,86.5,74.0,66
+USW00013878,Brunswick,8,13,86.7,74.2,66
+USW00013878,Brunswick,8,14,86.5,74.2,67
+USW00013878,Brunswick,8,15,85.9,74.2,68
+USW00013878,Brunswick,8,16,85.1,74.2,70
+USW00013878,Brunswick,8,17,84.1,74.1,72
+USW00013878,Brunswick,8,18,82.9,73.9,74
+USW00013878,Brunswick,8,19,81.5,73.8,77
+USW00013878,Brunswick,8,20,80.7,73.8,80
+USW00013878,Brunswick,8,21,80.3,73.8,81
+USW00013878,Brunswick,8,22,79.9,73.8,82
+USW00013878,Brunswick,8,23,79.5,73.8,83
+USW00013878,Brunswick,9,0,76.5,70.8,83
+USW00013878,Brunswick,9,1,76.0,70.6,83
+USW00013878,Brunswick,9,2,75.5,70.6,85
+USW00013878,Brunswick,9,3,75.0,70.5,86
+USW00013878,Brunswick,9,4,74.4,70.2,87
+USW00013878,Brunswick,9,5,74.0,70.2,88
+USW00013878,Brunswick,9,6,73.6,70.0,89
+USW00013878,Brunswick,9,7,74.0,70.3,88
+USW00013878,Brunswick,9,8,76.4,70.8,83
+USW00013878,Brunswick,9,9,78.8,71.0,77
+USW00013878,Brunswick,9,10,80.7,70.8,72
+USW00013878,Brunswick,9,11,81.9,70.7,69
+USW00013878,Brunswick,9,12,82.7,70.7,67
+USW00013878,Brunswick,9,13,83.1,70.8,66
+USW00013878,Brunswick,9,14,82.9,70.7,67
+USW00013878,Brunswick,9,15,82.6,70.8,68
+USW00013878,Brunswick,9,16,81.8,70.7,69
+USW00013878,Brunswick,9,17,81.0,70.6,71
+USW00013878,Brunswick,9,18,79.7,70.6,74
+USW00013878,Brunswick,9,19,78.4,70.7,77
+USW00013878,Brunswick,9,20,78.0,70.8,79
+USW00013878,Brunswick,9,21,77.6,70.7,79
+USW00013878,Brunswick,9,22,77.3,70.7,80
+USW00013878,Brunswick,9,23,76.8,70.7,81
+USW00013878,Brunswick,10,0,68.1,62.9,83
+USW00013878,Brunswick,10,1,67.5,62.6,84
+USW00013878,Brunswick,10,2,66.9,62.3,85
+USW00013878,Brunswick,10,3,66.5,62.1,86
+USW00013878,Brunswick,10,4,65.9,61.7,86
+USW00013878,Brunswick,10,5,65.6,61.6,87
+USW00013878,Brunswick,10,6,65.2,61.4,87
+USW00013878,Brunswick,10,7,65.2,61.5,88
+USW00013878,Brunswick,10,8,67.8,62.6,83
+USW00013878,Brunswick,10,9,70.9,62.8,76
+USW00013878,Brunswick,10,10,73.4,62.6,69
+USW00013878,Brunswick,10,11,75.1,62.3,64
+USW00013878,Brunswick,10,12,76.0,62.2,62
+USW00013878,Brunswick,10,13,76.5,62.2,61
+USW00013878,Brunswick,10,14,76.5,62.2,61
+USW00013878,Brunswick,10,15,76.1,62.2,62
+USW00013878,Brunswick,10,16,75.4,62.3,64
+USW00013878,Brunswick,10,17,74.2,62.3,67
+USW00013878,Brunswick,10,18,72.1,62.7,72
+USW00013878,Brunswick,10,19,70.8,63.1,76
+USW00013878,Brunswick,10,20,70.2,63.2,78
+USW00013878,Brunswick,10,21,69.6,63.2,80
+USW00013878,Brunswick,10,22,69.0,63.0,81
+USW00013878,Brunswick,10,23,68.4,62.8,82
+USW00013878,Brunswick,11,0,58.7,53.7,83
+USW00013878,Brunswick,11,1,58.1,53.2,84
+USW00013878,Brunswick,11,2,57.7,53.0,84
+USW00013878,Brunswick,11,3,57.2,52.8,85
+USW00013878,Brunswick,11,4,56.7,52.4,86
+USW00013878,Brunswick,11,5,56.1,52.0,86
+USW00013878,Brunswick,11,6,55.8,51.9,87
+USW00013878,Brunswick,11,7,55.6,51.8,87
+USW00013878,Brunswick,11,8,57.4,52.9,85
+USW00013878,Brunswick,11,9,60.7,53.7,78
+USW00013878,Brunswick,11,10,63.7,53.8,70
+USW00013878,Brunswick,11,11,66.0,53.8,65
+USW00013878,Brunswick,11,12,67.1,53.6,62
+USW00013878,Brunswick,11,13,67.8,53.5,60
+USW00013878,Brunswick,11,14,68.1,53.6,60
+USW00013878,Brunswick,11,15,67.7,53.4,60
+USW00013878,Brunswick,11,16,66.8,53.6,63
+USW00013878,Brunswick,11,17,65.1,53.9,67
+USW00013878,Brunswick,11,18,62.8,54.5,74
+USW00013878,Brunswick,11,19,61.6,54.7,78
+USW00013878,Brunswick,11,20,60.8,54.5,80
+USW00013878,Brunswick,11,21,60.2,54.4,81
+USW00013878,Brunswick,11,22,59.5,54.2,83
+USW00013878,Brunswick,11,23,59.0,53.8,83
+USW00013878,Brunswick,12,0,52.7,47.9,84
+USW00013878,Brunswick,12,1,52.1,47.5,84
+USW00013878,Brunswick,12,2,51.7,47.3,85
+USW00013878,Brunswick,12,3,51.3,47.0,85
+USW00013878,Brunswick,12,4,50.9,46.7,85
+USW00013878,Brunswick,12,5,50.7,46.6,86
+USW00013878,Brunswick,12,6,50.4,46.4,86
+USW00013878,Brunswick,12,7,50.2,46.3,87
+USW00013878,Brunswick,12,8,50.5,46.6,86
+USW00013878,Brunswick,12,9,53.2,47.7,81
+USW00013878,Brunswick,12,10,56.1,48.1,74
+USW00013878,Brunswick,12,11,58.4,48.2,69
+USW00013878,Brunswick,12,12,60.1,48.4,65
+USW00013878,Brunswick,12,13,61.0,48.3,63
+USW00013878,Brunswick,12,14,61.3,48.2,62
+USW00013878,Brunswick,12,15,61.1,48.2,63
+USW00013878,Brunswick,12,16,60.3,48.4,65
+USW00013878,Brunswick,12,17,58.6,48.4,69
+USW00013878,Brunswick,12,18,56.5,48.8,75
+USW00013878,Brunswick,12,19,55.4,48.9,79
+USW00013878,Brunswick,12,20,54.7,48.9,81
+USW00013878,Brunswick,12,21,54.2,48.8,82
+USW00013878,Brunswick,12,22,53.6,48.6,83
+USW00013878,Brunswick,12,23,53.0,48.0,83

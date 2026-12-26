@@ -1,0 +1,169 @@
+station_id,station,region,month,avg_temp_F,avg_dew_point_F,avg_rh_pct,rh_6am_pct,rh_3pm_pct,rh_at_75F_pct,rh_at_70F_pct,at_or_over_60_at_75F
+USW00013874,"Atlanta, Hartsfield-Jackson",North,January,44.3,32.4,64,76,48,20.9,24.8,no
+USW00013874,"Atlanta, Hartsfield-Jackson",North,February,48.0,35.0,62,75,47,23.3,27.6,no
+USW00013874,"Atlanta, Hartsfield-Jackson",North,March,55.2,40.0,58,74,43,28.4,33.6,no
+USW00013874,"Atlanta, Hartsfield-Jackson",North,April,63.0,48.1,60,78,43,38.6,45.7,no
+USW00013874,"Atlanta, Hartsfield-Jackson",North,May,70.7,57.5,64,83,48,54.6,64.6,no
+USW00013874,"Atlanta, Hartsfield-Jackson",North,June,77.0,65.0,68,85,51,71.0,84.0,yes
+USW00013874,"Atlanta, Hartsfield-Jackson",North,July,79.6,68.4,70,87,53,80.0,94.8,yes
+USW00013874,"Atlanta, Hartsfield-Jackson",North,August,78.9,67.8,70,86,52,78.3,92.7,yes
+USW00013874,"Atlanta, Hartsfield-Jackson",North,September,73.9,62.1,68,84,50,64.2,76.0,yes
+USW00013874,"Atlanta, Hartsfield-Jackson",North,October,63.7,52.1,67,83,48,44.8,53.0,no
+USW00013874,"Atlanta, Hartsfield-Jackson",North,November,53.5,41.3,65,79,46,29.8,35.3,no
+USW00013874,"Atlanta, Hartsfield-Jackson",North,December,46.6,36.0,67,79,52,24.2,28.7,no
+USW00003888,"Atlanta, Fulton County Airport",North,January,43.3,31.9,65,78,46,20.6,24.3,no
+USW00003888,"Atlanta, Fulton County Airport",North,February,47.0,34.4,63,78,44,22.7,26.9,no
+USW00003888,"Atlanta, Fulton County Airport",North,March,54.2,40.1,61,80,41,28.4,33.7,no
+USW00003888,"Atlanta, Fulton County Airport",North,April,62.2,48.5,63,85,42,39.2,46.4,no
+USW00003888,"Atlanta, Fulton County Airport",North,May,69.8,58.0,68,89,47,55.5,65.7,no
+USW00003888,"Atlanta, Fulton County Airport",North,June,76.5,65.4,70,90,50,72.1,85.3,yes
+USW00003888,"Atlanta, Fulton County Airport",North,July,79.2,68.6,72,90,52,80.5,95.3,yes
+USW00003888,"Atlanta, Fulton County Airport",North,August,78.3,68.1,72,90,51,79.1,93.6,yes
+USW00003888,"Atlanta, Fulton County Airport",North,September,72.7,62.5,72,90,50,65.1,77.1,yes
+USW00003888,"Atlanta, Fulton County Airport",North,October,62.3,52.2,71,88,47,44.9,53.2,no
+USW00003888,"Atlanta, Fulton County Airport",North,November,52.1,41.1,68,84,44,29.6,35.0,no
+USW00003888,"Atlanta, Fulton County Airport",North,December,45.6,35.4,69,81,49,23.7,28.1,no
+USW00013873,Athens,North,January,43.9,31.8,63,78,45,20.5,24.2,no
+USW00013873,Athens,North,February,47.4,34.2,61,77,43,22.5,26.7,no
+USW00013873,Athens,North,March,54.4,39.6,59,78,40,27.9,33.0,no
+USW00013873,Athens,North,April,62.2,48.0,62,84,42,38.5,45.6,no
+USW00013873,Athens,North,May,69.8,57.8,68,89,47,55.2,65.4,no
+USW00013873,Athens,North,June,76.4,65.6,71,91,50,72.5,85.8,yes
+USW00013873,Athens,North,July,79.3,68.9,72,92,51,81.3,96.2,yes
+USW00013873,Athens,North,August,78.0,68.4,74,92,52,80.0,94.7,yes
+USW00013873,Athens,North,September,72.6,62.7,73,91,50,65.7,77.8,yes
+USW00013873,Athens,North,October,62.5,52.4,72,89,48,45.4,53.7,no
+USW00013873,Athens,North,November,52.5,41.2,67,84,44,29.7,35.1,no
+USW00013873,Athens,North,December,45.9,35.4,68,81,48,23.7,28.0,no
+USW00093801,Rome,North,January,41.8,30.7,66,77,48,19.6,23.2,no
+USW00093801,Rome,North,February,45.5,33.2,63,77,45,21.7,25.6,no
+USW00093801,Rome,North,March,53.0,38.9,61,77,41,27.2,32.1,no
+USW00093801,Rome,North,April,61.3,47.4,63,83,40,37.6,44.5,no
+USW00093801,Rome,North,May,69.1,57.4,69,88,46,54.4,64.4,no
+USW00093801,Rome,North,June,76.1,65.2,71,90,49,71.6,84.7,yes
+USW00093801,Rome,North,July,79.0,68.7,73,91,51,80.9,95.8,yes
+USW00093801,Rome,North,August,78.3,67.7,72,90,49,78.0,92.3,yes
+USW00093801,Rome,North,September,72.7,61.4,70,88,46,62.7,74.2,yes
+USW00093801,Rome,North,October,61.6,50.6,69,86,44,42.4,50.2,no
+USW00093801,Rome,North,November,50.6,39.4,67,82,44,27.7,32.8,no
+USW00093801,Rome,North,December,44.1,34.3,69,80,50,22.7,26.8,no
+USW00003820,Augusta,Central,January,46.3,35.0,66,82,43,23.2,27.5,no
+USW00003820,Augusta,Central,February,49.6,37.5,65,83,41,25.7,30.4,no
+USW00003820,Augusta,Central,March,56.6,42.8,62,84,39,31.5,37.3,no
+USW00003820,Augusta,Central,April,64.0,50.9,66,89,40,42.9,50.8,no
+USW00003820,Augusta,Central,May,71.6,59.4,68,91,44,58.5,69.2,no
+USW00003820,Augusta,Central,June,77.9,67.4,72,93,49,77.3,91.6,yes
+USW00003820,Augusta,Central,July,80.6,70.7,74,94,51,86.4,102.3,yes
+USW00003820,Augusta,Central,August,79.3,70.5,76,94,52,85.9,101.7,yes
+USW00003820,Augusta,Central,September,74.2,65.0,75,93,49,71.1,84.2,yes
+USW00003820,Augusta,Central,October,64.2,54.9,74,92,46,49.6,58.8,no
+USW00003820,Augusta,Central,November,54.0,43.9,71,88,43,33.0,39.1,no
+USW00003820,Augusta,Central,December,48.1,38.5,71,85,46,26.7,31.6,no
+USW00003813,Macon,Central,January,46.9,35.9,67,82,45,24.1,28.5,no
+USW00003813,Macon,Central,February,50.5,38.7,66,83,44,26.9,31.8,no
+USW00003813,Macon,Central,March,57.2,43.7,63,84,41,32.7,38.8,no
+USW00003813,Macon,Central,April,64.1,51.4,66,89,42,43.6,51.6,no
+USW00003813,Macon,Central,May,72.0,59.4,67,91,43,58.4,69.1,no
+USW00003813,Macon,Central,June,78.1,67.1,71,92,49,76.5,90.6,yes
+USW00003813,Macon,Central,July,80.6,70.4,73,93,51,85.6,101.4,yes
+USW00003813,Macon,Central,August,79.5,70.2,75,94,52,85.2,100.8,yes
+USW00003813,Macon,Central,September,74.5,65.0,74,93,49,71.0,84.1,yes
+USW00003813,Macon,Central,October,64.6,54.9,73,92,46,49.7,58.8,no
+USW00003813,Macon,Central,November,54.6,44.3,70,88,43,33.4,39.6,no
+USW00003813,Macon,Central,December,48.7,39.2,71,86,48,27.5,32.6,no
+USW00013860,"Warner Robins, Robins AFB",Central,January,47.3,36.5,68,83,45,24.7,29.2,no
+USW00013860,"Warner Robins, Robins AFB",Central,February,51.1,39.3,66,84,44,27.6,32.7,no
+USW00013860,"Warner Robins, Robins AFB",Central,March,58.0,44.3,63,84,40,33.5,39.6,no
+USW00013860,"Warner Robins, Robins AFB",Central,April,64.8,51.8,66,89,40,44.4,52.5,no
+USW00013860,"Warner Robins, Robins AFB",Central,May,72.4,60.2,68,92,43,60.1,71.2,yes
+USW00013860,"Warner Robins, Robins AFB",Central,June,78.3,68.0,73,93,50,78.8,93.3,yes
+USW00013860,"Warner Robins, Robins AFB",Central,July,81.0,70.9,73,93,51,87.1,103.2,yes
+USW00013860,"Warner Robins, Robins AFB",Central,August,79.8,70.7,76,94,52,86.6,102.5,yes
+USW00013860,"Warner Robins, Robins AFB",Central,September,74.6,65.5,76,94,50,72.3,85.6,yes
+USW00013860,"Warner Robins, Robins AFB",Central,October,64.8,55.6,75,92,47,50.9,60.3,no
+USW00013860,"Warner Robins, Robins AFB",Central,November,55.0,45.1,72,89,44,34.5,40.8,no
+USW00013860,"Warner Robins, Robins AFB",Central,December,49.3,40.1,72,87,48,28.5,33.7,no
+USW00093842,Columbus,Central,January,47.7,35.4,64,78,45,23.7,28.0,no
+USW00093842,Columbus,Central,February,51.6,38.1,62,78,43,26.4,31.2,no
+USW00093842,Columbus,Central,March,58.4,42.9,58,77,39,31.7,37.5,no
+USW00093842,Columbus,Central,April,65.5,50.6,61,83,40,42.4,50.2,no
+USW00093842,Columbus,Central,May,73.4,59.1,63,84,43,57.7,68.3,no
+USW00093842,Columbus,Central,June,79.1,66.5,67,86,48,75.0,88.8,yes
+USW00093842,Columbus,Central,July,81.4,69.8,69,88,50,83.8,99.2,yes
+USW00093842,Columbus,Central,August,80.7,69.3,70,87,50,82.4,97.6,yes
+USW00093842,Columbus,Central,September,76.4,63.9,67,85,47,68.5,81.1,yes
+USW00093842,Columbus,Central,October,66.6,54.4,67,84,45,48.7,57.6,no
+USW00093842,Columbus,Central,November,56.4,44.2,65,81,43,33.3,39.4,no
+USW00093842,Columbus,Central,December,49.8,39.0,67,80,48,27.2,32.3,no
+USW00013829,"Fort Benning, Lawson Field",Central,January,46.4,37.2,72,87,47,25.4,30.0,no
+USW00013829,"Fort Benning, Lawson Field",Central,February,50.2,39.9,70,89,45,28.3,33.5,no
+USW00013829,"Fort Benning, Lawson Field",Central,March,56.7,44.6,67,88,40,33.9,40.1,no
+USW00013829,"Fort Benning, Lawson Field",Central,April,63.3,52.1,70,92,42,44.9,53.1,no
+USW00013829,"Fort Benning, Lawson Field",Central,May,71.2,60.6,72,95,45,61.0,72.2,yes
+USW00013829,"Fort Benning, Lawson Field",Central,June,77.5,68.3,76,96,51,79.6,94.3,yes
+USW00013829,"Fort Benning, Lawson Field",Central,July,79.8,71.4,78,96,54,88.6,104.9,yes
+USW00013829,"Fort Benning, Lawson Field",Central,August,79.1,71.0,79,96,54,87.5,103.6,yes
+USW00013829,"Fort Benning, Lawson Field",Central,September,74.4,65.4,76,94,49,72.0,85.3,yes
+USW00013829,"Fort Benning, Lawson Field",Central,October,64.4,55.5,76,93,47,50.7,60.0,no
+USW00013829,"Fort Benning, Lawson Field",Central,November,54.1,45.2,74,91,45,34.6,40.9,no
+USW00013829,"Fort Benning, Lawson Field",Central,December,48.3,40.6,76,89,51,29.0,34.3,no
+USW00013869,Albany,South,January,49.9,39.3,68,83,46,27.5,32.6,no
+USW00013869,Albany,South,February,53.5,41.9,67,84,44,30.5,36.1,no
+USW00013869,Albany,South,March,59.9,46.5,64,84,41,36.3,43.0,no
+USW00013869,Albany,South,April,66.9,53.4,65,87,41,47.0,55.6,no
+USW00013869,Albany,South,May,74.6,60.8,64,88,42,61.3,72.5,yes
+USW00013869,Albany,South,June,79.7,68.5,70,91,49,80.3,95.1,yes
+USW00013869,Albany,South,July,81.2,71.6,74,92,53,89.1,105.4,yes
+USW00013869,Albany,South,August,80.7,71.6,75,93,54,89.0,105.4,yes
+USW00013869,Albany,South,September,77.1,66.7,72,90,49,75.5,89.3,yes
+USW00013869,Albany,South,October,68.2,57.2,70,88,45,53.9,63.8,no
+USW00013869,Albany,South,November,58.0,47.1,69,86,44,37.1,44.0,no
+USW00013869,Albany,South,December,52.1,42.8,72,85,49,31.6,37.4,no
+USW00093845,Valdosta,South,January,51.7,42.0,71,85,47,30.6,36.2,no
+USW00093845,Valdosta,South,February,55.3,44.5,69,86,45,33.7,39.9,no
+USW00093845,Valdosta,South,March,61.0,48.6,66,87,41,39.3,46.5,no
+USW00093845,Valdosta,South,April,67.3,54.9,67,90,42,49.5,58.7,no
+USW00093845,Valdosta,South,May,74.3,62.0,68,91,43,64.0,75.7,yes
+USW00093845,Valdosta,South,June,79.1,69.5,74,94,52,83.1,98.3,yes
+USW00093845,Valdosta,South,July,80.7,72.2,77,95,56,91.0,107.7,yes
+USW00093845,Valdosta,South,August,80.3,72.3,78,95,57,91.3,108.1,yes
+USW00093845,Valdosta,South,September,76.9,68.3,76,93,54,79.7,94.4,yes
+USW00093845,Valdosta,South,October,68.7,59.4,74,91,49,58.4,69.2,no
+USW00093845,Valdosta,South,November,59.2,49.9,73,88,47,41.3,48.9,no
+USW00093845,Valdosta,South,December,54.0,45.6,75,87,51,35.2,41.6,no
+USW00003822,Savannah,South,January,50.4,39.7,68,82,47,28.0,33.2,no
+USW00003822,Savannah,South,February,53.5,42.2,67,83,45,30.9,36.5,no
+USW00003822,Savannah,South,March,59.6,46.9,65,84,42,36.8,43.6,no
+USW00003822,Savannah,South,April,66.3,54.0,67,87,43,48.0,56.9,no
+USW00003822,Savannah,South,May,73.5,62.1,70,90,48,64.3,76.1,yes
+USW00003822,Savannah,South,June,78.9,69.6,75,92,55,83.4,98.7,yes
+USW00003822,Savannah,South,July,81.3,72.4,76,92,56,91.7,108.5,yes
+USW00003822,Savannah,South,August,80.5,72.5,78,93,59,92.0,108.9,yes
+USW00003822,Savannah,South,September,76.4,68.3,77,92,57,79.7,94.4,yes
+USW00003822,Savannah,South,October,67.9,59.1,75,90,52,57.6,68.2,no
+USW00003822,Savannah,South,November,58.4,49.1,73,87,49,40.1,47.5,no
+USW00003822,Savannah,South,December,52.7,43.7,73,85,51,32.7,38.8,no
+USW00013824,"Savannah, Hunter Field",South,January,50.8,40.9,70,84,49,29.4,34.8,no
+USW00013824,"Savannah, Hunter Field",South,February,54.0,43.5,69,85,47,32.4,38.4,no
+USW00013824,"Savannah, Hunter Field",South,March,59.9,48.1,67,85,45,38.7,45.8,no
+USW00013824,"Savannah, Hunter Field",South,April,66.8,55.3,69,89,47,50.4,59.7,no
+USW00013824,"Savannah, Hunter Field",South,May,74.0,63.3,71,91,51,67.1,79.4,yes
+USW00013824,"Savannah, Hunter Field",South,June,79.4,70.7,76,93,59,86.6,102.5,yes
+USW00013824,"Savannah, Hunter Field",South,July,81.8,73.2,76,93,58,94.1,111.4,yes
+USW00013824,"Savannah, Hunter Field",South,August,80.8,73.0,78,93,61,93.7,110.9,yes
+USW00013824,"Savannah, Hunter Field",South,September,76.9,69.1,78,92,60,81.8,96.9,yes
+USW00013824,"Savannah, Hunter Field",South,October,68.5,60.1,76,91,55,59.9,70.9,no
+USW00013824,"Savannah, Hunter Field",South,November,59.1,50.2,74,88,51,41.8,49.4,no
+USW00013824,"Savannah, Hunter Field",South,December,53.3,45.0,75,87,54,34.4,40.7,no
+USW00013878,Brunswick,South,January,52.2,43.7,73,84,58,32.7,38.7,no
+USW00013878,Brunswick,South,February,55.0,46.2,73,84,57,35.9,42.5,no
+USW00013878,Brunswick,South,March,60.6,50.8,71,84,56,42.7,50.6,no
+USW00013878,Brunswick,South,April,67.3,57.7,72,86,58,54.9,65.0,no
+USW00013878,Brunswick,South,May,74.6,64.9,72,86,61,70.8,83.8,yes
+USW00013878,Brunswick,South,June,79.6,71.3,76,88,66,88.2,104.4,yes
+USW00013878,Brunswick,South,July,81.8,73.6,77,89,66,95.3,112.8,yes
+USW00013878,Brunswick,South,August,81.4,73.8,78,90,68,96.2,113.9,yes
+USW00013878,Brunswick,South,September,78.3,70.6,78,89,68,86.3,102.2,yes
+USW00013878,Brunswick,South,October,70.5,62.4,76,87,62,64.9,76.8,yes
+USW00013878,Brunswick,South,November,61.3,53.5,76,87,60,47.1,55.7,no
+USW00013878,Brunswick,South,December,54.9,47.8,78,86,63,38.2,45.3,no
